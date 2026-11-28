@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-11-28T08:27 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-11-28T10:49 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -1352,6 +1352,7 @@ window.JT_I18N.en = {
     tags: 'كيف اصمم متجري في سلة تصميم متجر سلة بنفسي مجاني ثيم جاهز مصمم متاجر سلة اسعار تصميم كيف اسوي متجر',
     h1: 'كيف أصمم متجري في سلة؟ بنفسي، بثيم جاهز، أو مع مصمم', lead: 'جاوب على 4 أسئلة وتقول لك جودي بصراحة وش يناسبك الحين، حتى لو كان الجواب إنك ما تحتاجنا.', say: 'بقول لك الصدق، حتى لو ما تحتاجنا', related: ['theme', 'cost', 'quote'] };
   D.hub.lead = D.hub.lead.replace('15 أداة', '16 أداة');
+  D.hub.groups.start.goalSub = 'الأنسب لك، التكلفة، عرض السعر، الثيم';
   D.fit = {
     facts: ['مجانية', 'بدون تسجيل', '4 أسئلة بس'], jump: 'الأنسب لك الحين:',
     pv: ['بنفسك', 'ثيم جاهز', 'مع مصمم'], pvSub: 'جواب صريح من 4 أسئلة',
@@ -1416,6 +1417,7 @@ window.JT_I18N.en = {
     tags: 'design my salla store myself free ready theme salla store designer design price how to build a store',
     h1: 'How should you design your Salla store? Yourself, a ready theme, or a designer', lead: 'Answer 4 questions and Judy tells you honestly what fits you right now, even when the answer is that you do not need us.', say: "I'll tell you the truth, even if you don't need us", related: ['theme', 'cost', 'quote'] };
   D.hub.lead = D.hub.lead.replace('15 tools', '16 tools');
+  D.hub.groups.start.goalSub = 'Your road, cost, quote, theme';
   D.fit = {
     facts: ['Free', 'No sign-up', 'Just 4 questions'], jump: 'Best for you now:',
     pv: ['Yourself', 'Ready theme', 'Designer'], pvSub: 'An honest answer from 4 questions',
