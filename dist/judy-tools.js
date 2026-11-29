@@ -1842,7 +1842,7 @@ window.JT_THEMES_DATE = '2026-11-22';
     row.classList.add('jt-hidden-host');
     document.body.classList.add('jt-page');
     mounted = app; sig = now;
-    try { watch(app, key); } catch (e) {}
+    try { watch(); } catch (e) {}
   }
   JT.mount = mount;
   /* ---------- usage counter: Clarity custom events (+ GA4 event when gtag is there). Only the tool key and the action, never what the visitor typed ---------- */
@@ -1853,14 +1853,19 @@ window.JT_THEMES_DATE = '2026-11-22';
     try { if (typeof window.clarity === 'function') { window.clarity('event', 'jt_' + action + '_' + key); window.clarity('set', 'jt_tool', key); } } catch (e) {}
     try { if (typeof window.gtag === 'function') window.gtag('event', 'jt_tool', { jt_tool: key, jt_action: action }); } catch (e) {}
   };
-  function watch(app, key) {
-    var done = {};
-    function once(a) { if (done[a]) return; done[a] = 1; JT.track(a, key); }
+  // one set of listeners on the document (the tool parts are not all inside #jt-app); each action counted once per page
+  var seenAct = {}, watching = false;
+  function once(a) { var k = JT.key; if (!k) return; var id = location.pathname + '|' + k + '|' + a; if (seenAct[id]) return; seenAct[id] = 1; JT.track(a, k); }
+  function inTool(t) { return !!(t && t.closest && t.closest('[id^="jt-"], .jt')); }
+  function watch() {
     once('open');
-    app.addEventListener('input', function () { once('use'); }, true);
-    app.addEventListener('change', function () { once('use'); }, true);
-    app.addEventListener('click', function (e) {
-      var el = e.target && e.target.closest ? e.target.closest('a,button') : null;
+    if (watching) return; watching = true;
+    function use(e) { if (inTool(e.target)) once('use'); }
+    document.addEventListener('input', use, true);
+    document.addEventListener('change', use, true);
+    document.addEventListener('click', function (e) {
+      if (!inTool(e.target)) return;
+      var el = e.target.closest('a,button');
       if (!el) return;
       var href = el.getAttribute('href') || '';
       if (/wa\.me|whatsapp/i.test(href)) once('whatsapp');
