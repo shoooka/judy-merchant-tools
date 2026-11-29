@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-11-29T00:48 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-11-29T01:39 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -45,6 +45,14 @@
     diy: S('<path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L4 16.7 7.3 20l5.3-5.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.5-.6-.6-2.5z"/>'),
     pro: S('<circle cx="12" cy="8" r="3.6"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/>'),
     store: S('<path d="M4 9l1.5-5h13L20 9"/><path d="M4 9a2.7 2.7 0 0 0 5.3 0 2.7 2.7 0 0 0 5.4 0A2.7 2.7 0 0 0 20 9"/><path d="M5 11.5V20h14v-8.5"/>'),
+    inf: S('<path d="M3.5 10v4a1.5 1.5 0 0 0 1.5 1.5h2l6 4V4.5l-6 4H5A1.5 1.5 0 0 0 3.5 10z"/><path d="M17 8.5a5 5 0 0 1 0 7"/><path d="M19.6 6a8.5 8.5 0 0 1 0 12"/>'),
+    qr: S('<rect x="3.5" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="14" y="3.5" width="6.5" height="6.5" rx="1.2"/><rect x="3.5" y="14" width="6.5" height="6.5" rx="1.2"/><path d="M14 14h2.5v2.5H14zM18 18h2.5v2.5H18zM18 14h2.5M14 18v2.5"/>'),
+    mic: S('<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0"/><path d="M12 17.5V21"/>'),
+    pf_snap: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.055-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg>',
+    pf_tt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>',
+    pf_ig: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>',
+    pf_yt: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>',
+    pf_x: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>',
     wa: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 0 1 2.2 12C2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9a9.7 9.7 0 0 1 2.9 6.9c0 5.4-4.4 9.8-9.8 9.8zM20.4 3.6A11.8 11.8 0 0 0 12 .2C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.7c1.7.9 3.7 1.4 5.6 1.4 6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6.1-3.4-8.3z"/></svg>'
   };
 })();
@@ -1474,6 +1482,136 @@ window.JT_I18N.en = {
   };
 })();
 
+/* ---- i18n/inf.ar.js ---- */
+/* Arabic words: tool 17 «بريف إعلانك للمشهور» (influencers and UGC creators page, look C «بابين», owner's pick 29 Nov 2026).
+   Facts: Mawthooq licence from الهيئة العامة لتنظيم الإعلام (was المرئي والمسموع; Okaz 2212992, Sabq). Own product on own account is exempt (Sabq 67p9k4mcmt). No fee, no rates, no invented numbers. */
+(function () {
+  var D = window.JT_I18N.ar;
+  D.tools.inf = { name: 'بريف إعلانك للمشهور', short: 'بريف جاهز للمشهور، ولكل مشهور رابط وكود خصم وQR تعرف فيه وش جاب لك', go: 'سو بريف إعلانك', icon: 'inf', badge: 'new',
+    tags: 'مشاهير اعلان مشهور سناب تيك توك انستقرام مؤثرين صناع محتوى ugc بريف رابط تتبع utm كود خصم qr موثوق',
+    h1: 'اعلن مع المشاهير وصناع UGC وتعرف وش جاب لك كل واحد', lead: 'التاجر يكتب بريف إعلانه مرة وحدة، ويطلع لكل مشهور رابط خاص وكود خصم وكود QR. وصانع المحتوى يسجل عندنا عشان يوصل لتجار سلة.', say: 'خلنا نعرف مين جاب لك الطلبات', related: ['seasons', 'whatsapp', 'product'] };
+  D.hub.lead = D.hub.lead.replace('16 أداة', '17 أداة');
+  D.hub.groups.market.goalSub = 'المشاهير، المواسم، الواتساب، البرومبتات';
+  D.inf = {
+    facts: ['مجانية', 'بدون تسجيل', 'لكل مشهور رابطه'],
+    pv: ['نورة', 'ريم', 'سارة'], pvSub: 'رابط وكود وQR لكل مشهور',
+    doors: { aria: 'اختر وش تبي', open: 'مفتوح الحين',
+      m: { t: 'أنا تاجر', p: 'أبي أعلن عند مشهور وأعرف وش جاب لي', li: ['بريف جاهز ترسله واتساب', 'لكل مشهور رابط وكود خصم وQR', 'خمس أشياء تتأكد منها قبل ما تحول'], btn: 'سو بريف إعلانك' },
+      c: { t: 'أنا صانع محتوى', p: 'أبي أشتغل مع متاجر سلة', li: ['التسجيل مجاني', 'أنت تحدد سعرك', 'نراجع بياناتك قبل ما نعرضها للتجار'], btn: 'سجل بياناتك' } },
+    steps: ['المنتج والعرض', 'وش يقول', 'المشاهير والروابط'], stepOf: 'الخطوة {n} من 3',
+    next: 'التالي', back: 'رجوع', toLinks: 'طلع الروابط والبريف',
+    store: 'اسم متجرك', storePh: 'مثال: متجر عطورك',
+    link: 'رابط المنتج أو الصفحة', linkHelp: 'انسخه من متجرك. على هالرابط نركب رابط كل مشهور.', linkErr: 'اكتب رابط كامل يبدأ بـ https://',
+    product: 'وش تعلن عنه؟', productPh: 'مثال: عطر عود الملكي',
+    offer: 'العرض', offers: { pct: 'خصم', ship: 'شحن مجاني', gift: 'هدية', none: 'بدون عرض' },
+    pct: 'نسبة الخصم', gift: 'وش الهدية؟', giftPh: 'مثال: عينة عطر مع كل طلب',
+    say: 'وش تبيه يقول؟', sayHelp: 'أهم 3 أشياء عن منتجك، كل وحدة في سطر.', sayPh: ['مثال: ريحته تثبت طول اليوم', 'مثال: العبوة تجي جاهزة هدية', 'مثال: الشحن خلال يومين'],
+    nosay: 'وش ما تبيه يقول؟ (اختياري)', nosayPh: 'مثال: لا يقارن بمتاجر ثانية، ولا يذكر السعر قبل الخصم',
+    types: 'نوع الإعلان', typesL: { story: 'سناب ستوري', reel: 'ريلز', tiktok: 'تيك توك', ugc: 'فيديو UGC بدون نشر', post: 'بوست' },
+    count: 'كم مقطع تبي؟', countPh: 'مثال: 3 سنابات وريل واحد',
+    rights: 'تقدر تستخدم مقطعه في إعلاناتك المدفوعة؟', rightsL: { no: 'لا', m1: 'شهر', m3: '3 شهور', m6: '6 شهور' },
+    rightsHelp: 'اتفق عليها معه قبل الدفع. صانع UGC غالبا يسلمك المقطع لإعلاناتك.',
+    dates: 'المواعيد (اختياري)', d1: 'يستلم المنتج', d2: 'يرسل لك المسودة', d3: 'ينشر',
+    errEmpty: 'هذي الخانة مطلوبة',
+    crT: 'مشاهير حملتك', crP: 'أضف كل مشهور ومنصته، ويطلع له رابطه الخاص وكود خصم باسمه وكود QR.',
+    crName: 'اسم المشهور أو معرفه', crNamePh: 'مثال: نورة', crPf: 'المنصة', add: 'أضف مشهور', remove: 'احذف', max: 'وصلت 10 مشاهير، هذا أكثر عدد.',
+    pf: { snap: 'سناب', tt: 'تيك توك', ig: 'انستقرام', yt: 'يوتيوب', x: 'اكس' },
+    camp: 'اسم الحملة في الرابط', campHelp: 'حروف إنجليزية وأرقام بس. يطلع لك في تقارير الزيارات.',
+    thName: 'المشهور', thLink: 'رابطه', thCode: 'كود الخصم', thQr: 'QR',
+    codeHelp: 'سو الكود بنفس الاسم من لوحة تحكم متجرك في سلة: التسويق ثم الكوبونات ثم «كوبون جديد».',
+    copyLink: 'انسخ الرابط', copyCode: 'انسخ الكود', qrDl: 'نزل QR', edit: 'عدل',
+    noCr: 'أضف أول مشهور وتطلع روابطه هنا.',
+    briefT: 'البريف', briefFor: 'البريف لـ', briefCopy: 'انسخ البريف', briefWa: 'أرسله واتساب',
+    briefNoName: 'المشهور',
+    b: { hi: 'هلا {n}،', intro: 'هذا بريف إعلان {p} من {s}.', product: 'المنتج', link: 'رابطك الخاص', code: 'كود الخصم باسمك', offer: 'العرض',
+      pct: 'خصم {v}% لمتابعينك بكودك', ship: 'شحن مجاني', gift: 'هدية: {v}', say: 'قول في الإعلان:', nosay: 'لا تقول:', what: 'المطلوب', rights: 'نستخدم مقطعك في إعلاناتنا المدفوعة', rightsNo: 'ما نستخدم المقطع في إعلانات مدفوعة',
+      dates: 'المواعيد', d1: 'تستلم المنتج', d2: 'ترسل المسودة', d3: 'تنشر', must: 'مهم: اكتب «إعلان» بوضوح في المقطع، وأرسل لنا رقم رخصة موثوق قبل النشر.', thanks: 'شكرا لك، ونتمنى لك إعلان موفق.' },
+    track: { t: 'بعد الإعلان، كيف تعرف مين جاب لك؟', li: ['الزيارات: كل رابط فيه اسم المشهور، فتعرف زياراته من قوقل أناليتكس.', 'الطلبات: كل مشهور له كود خصم باسمه، فتعرف طلباته من لوحة سلة: التقارير ثم «مبيعات الكوبونات».', 'قارن المشاهير بالطلبات، مو بعدد المشاهدات.'] },
+    checkT: 'قبل ما تحول له', check: [['رخصة موثوق سارية', 'اطلب رقم رخصته من الهيئة العامة لتنظيم الإعلام وتأكد إنها سارية.'], ['جمهوره من بلدك', 'اطلب صورة من إحصائيات حسابه: الدول والمدن والأعمار.'], ['إعلانات سابقة', 'تصفح إعلاناته لمنتجات تشبه منتجك وتعليقات الناس عليها.'], ['اتفاق مكتوب', 'وش ينشر، ومتى، وكم مقطع، وهل يحق لك تستخدم المقطع في إعلاناتك.'], ['كلمة «إعلان» واضحة', 'الإعلان المخفي يضرك قدام عميلك.']],
+    leadT: 'خذ البريف وروابط المشاهير PDF', leadP: 'اكتب رقم واتسابك أو إيميلك، وينزل لك ملف فيه البريف وكل الروابط والأكواد.', leadBtn: 'نزل الملف',
+    pdfT: 'بريف إعلانك وروابط المشاهير', pdfNext: 'تبي فيديو UGC لمنتجك بدون ما تدور مشاهير؟ جودي تسويه لك من صور منتجك أو بتصوير منتجك.',
+    sumT: 'بريف إعلان',
+    saved: 'محفوظ في جهازك، ترجع تلقاه هنا.',
+    // creator registration
+    reg: { t: 'سجل بياناتك', p: 'نجمع صناع المحتوى والمشاهير اللي يبون يشتغلون مع متاجر سلة. سجل بياناتك، ولما تكتمل القائمة ونراجعها نعرضها للتجار. التسجيل ما يعني إن عندنا شغل لك الحين.',
+      name: 'اسمك', namePh: 'الاسم اللي تشتغل فيه', pfs: 'منصاتك', pfsHelp: 'اختر منصاتك، واكتب معرفك وعدد متابعينك في كل وحدة.', handle: 'المعرف', handlePh: '@اسمك', fol: 'المتابعين', folPh: 'مثال: 48 ألف',
+      field: 'مجالك', fields: { beauty: 'جمال', fashion: 'أزياء وعبايات', perfume: 'عطور', food: 'أكل', kids: 'أطفال', home: 'بيت ومطبخ', tech: 'تقنية', other: 'ثاني' },
+      city: 'مدينتك ودولتك', cityPh: 'مثال: الرياض، السعودية', lic: 'رقم رخصة موثوق (اختياري)', licHelp: 'إذا تعلن في حسابك، الرخصة مطلوبة في السعودية.',
+      work: 'نوع شغلك', works: { ad: 'إعلان في حسابي', ugc: 'تصوير UGC بدون نشر', both: 'الاثنين' },
+      price: 'سعرك يبدأ من (ريال)', priceHelp: 'أنت تحدد سعرك. نعرضه للتاجر مثل ما كتبته.', samples: 'روابط أعمال سابقة (حتى 3)', samplePh: 'https://',
+      wa: 'رقم واتسابك', waPh: '05xxxxxxxx', waErr: 'اكتب رقم واتساب صحيح', pfErr: 'اختر منصة وحدة على الأقل', okErr: 'لازم توافق عشان نقدر نتواصل معك',
+      ok: 'أوافق إن جودي ماركتينج تتواصل معي وتعرض بياناتي للتجار بعد المراجعة',
+      send: 'سجل بياناتي', sending: 'جاري الإرسال…', orWa: 'أو أرسلها واتساب', done: 'وصلتنا بياناتك. نراجعها ونتواصل معك على الواتساب.', fail: 'ما وصلت. جرب مرة ثانية أو أرسلها واتساب.',
+      waIntro: 'هلا جودي، أبي أسجل كصانع محتوى:' },
+    nextT: 'ما عندك وقت للمشاهير؟ خل جودي تسوي لك فيديو UGC لمنتجك', nextP: 'فيديو UGC بالذكاء الاصطناعي من صور منتجك، أو تصوير حقيقي بعد ما ترسل المنتج. نكتب النص، وتستلمه بمقاس السوشيال خلال يومين من استلام المتطلبات.', nextBtn: 'تصفح خدمة تصوير UGC', nextWa: 'هلا جودي، أبي فيديو UGC لمنتجي',
+    live: { step: 'الخطوة {n}: {t}', added: 'انضاف {n}', removed: 'انحذف', door: 'انفتح: {t}' }
+  };
+})();
+
+/* ---- i18n/inf.en.js ---- */
+/* English words: tool 17 «Your influencer ad brief» (influencers and UGC creators page). */
+(function () {
+  var D = window.JT_I18N.en; if (!D) return;
+  D.tools.inf = { name: 'Your influencer ad brief', short: 'A ready brief for the creator, plus a link, a discount code and a QR for each one, so you know who sold', go: 'Write your ad brief', icon: 'inf', badge: 'new',
+    tags: 'influencer creator ugc brief tracking link utm discount code qr snapchat tiktok instagram mawthooq',
+    h1: 'Advertise with influencers and UGC creators, and know what each one brought you', lead: 'Merchants write the ad brief once and get a personal link, discount code and QR code for every creator. Creators sign up with us to reach Salla merchants.', say: 'Let us find out who brought you the orders', related: ['seasons', 'whatsapp', 'product'] };
+  D.hub.lead = D.hub.lead.replace('16 tools', '17 tools');
+  D.hub.groups.market.goalSub = 'Influencers, seasons, WhatsApp, prompts';
+  D.inf = {
+    facts: ['Free', 'No sign-up', 'A link per creator'],
+    pv: ['Noura', 'Reem', 'Sara'], pvSub: 'Link, code and QR per creator',
+    doors: { aria: 'Choose what you need', open: 'Open now',
+      m: { t: 'I am a merchant', p: 'I want to advertise with a creator and know what it brought me', li: ['A ready brief to send on WhatsApp', 'A link, discount code and QR per creator', 'Five things to check before you pay'], btn: 'Write your ad brief' },
+      c: { t: 'I am a creator', p: 'I want to work with Salla stores', li: ['Signing up is free', 'You set your own price', 'We review your details before merchants see them'], btn: 'Sign up' } },
+    steps: ['Product and offer', 'What to say', 'Creators and links'], stepOf: 'Step {n} of 3',
+    next: 'Next', back: 'Back', toLinks: 'Get the links and the brief',
+    store: 'Your store name', storePh: 'e.g. Oud House',
+    link: 'Product or page link', linkHelp: 'Copy it from your store. Every creator link is built on it.', linkErr: 'Write a full link that starts with https://',
+    product: 'What are you advertising?', productPh: 'e.g. Royal Oud perfume',
+    offer: 'Offer', offers: { pct: 'Discount', ship: 'Free shipping', gift: 'Gift', none: 'No offer' },
+    pct: 'Discount percent', gift: 'What is the gift?', giftPh: 'e.g. a perfume sample with every order',
+    say: 'What should they say?', sayHelp: 'The 3 most important things about your product, one per line.', sayPh: ['e.g. the scent lasts all day', 'e.g. it comes gift wrapped', 'e.g. delivery within two days'],
+    nosay: 'What should they not say? (optional)', nosayPh: 'e.g. no comparing with other stores, no price before the discount',
+    types: 'Ad type', typesL: { story: 'Snapchat story', reel: 'Reels', tiktok: 'TikTok', ugc: 'UGC video, not posted', post: 'Post' },
+    count: 'How many clips?', countPh: 'e.g. 3 snaps and one reel',
+    rights: 'Can you use their clip in your paid ads?', rightsL: { no: 'No', m1: '1 month', m3: '3 months', m6: '6 months' },
+    rightsHelp: 'Agree on it before you pay. UGC creators usually hand you the clip for your ads.',
+    dates: 'Dates (optional)', d1: 'Gets the product', d2: 'Sends the draft', d3: 'Posts',
+    errEmpty: 'This field is required',
+    crT: 'Your campaign creators', crP: 'Add each creator and platform to get their own link, a discount code in their name and a QR code.',
+    crName: 'Creator name or handle', crNamePh: 'e.g. Noura', crPf: 'Platform', add: 'Add a creator', remove: 'Remove', max: 'You reached 10 creators, the most allowed.',
+    pf: { snap: 'Snapchat', tt: 'TikTok', ig: 'Instagram', yt: 'YouTube', x: 'X' },
+    camp: 'Campaign name in the link', campHelp: 'English letters and numbers only. It shows in your visit reports.',
+    thName: 'Creator', thLink: 'Their link', thCode: 'Discount code', thQr: 'QR',
+    codeHelp: 'Create the code with the same name in your Salla dashboard: Marketing, then Coupons, then «New coupon».',
+    copyLink: 'Copy link', copyCode: 'Copy code', qrDl: 'Download QR', edit: 'Edit',
+    noCr: 'Add your first creator and their links show here.',
+    briefT: 'The brief', briefFor: 'Brief for', briefCopy: 'Copy the brief', briefWa: 'Send on WhatsApp',
+    briefNoName: 'the creator',
+    b: { hi: 'Hi {n},', intro: 'Here is the ad brief for {p} from {s}.', product: 'Product', link: 'Your personal link', code: 'Your discount code', offer: 'Offer',
+      pct: '{v}% off for your followers with your code', ship: 'Free shipping', gift: 'Gift: {v}', say: 'Say in the ad:', nosay: 'Do not say:', what: 'What we need', rights: 'We use your clip in our paid ads for', rightsNo: 'We do not use the clip in paid ads',
+      dates: 'Dates', d1: 'You get the product', d2: 'You send the draft', d3: 'You post', must: 'Important: label the clip clearly as an ad, and send us your Mawthooq licence number before posting.', thanks: 'Thank you, we wish you a great ad.' },
+    track: { t: 'After the ad, how do you know who brought what?', li: ['Visits: every link carries the creator name, so you see their visits in Google Analytics.', 'Orders: every creator has a discount code in their name, so your Salla dashboard shows their orders under Reports, then Coupon sales.', 'Compare creators by orders, not by views.'] },
+    checkT: 'Before you pay them', check: [['A valid Mawthooq licence', 'Ask for their licence number from the General Authority for Media Regulation and check it is valid.'], ['Their audience is in your country', 'Ask for a screenshot of their account stats: countries, cities and ages.'], ['Past ads', 'Look at their ads for products like yours and what people commented.'], ['A written agreement', 'What they post, when, how many clips, and whether you may use the clip in your ads.'], ['A clear «ad» label', 'A hidden ad hurts you with your customers.']],
+    leadT: 'Get the brief and the creator links as a PDF', leadP: 'Write your WhatsApp number or email, and a file with the brief and every link and code downloads.', leadBtn: 'Download the file',
+    pdfT: 'Your ad brief and creator links', pdfNext: 'Want a UGC video for your product without finding creators? Judy makes it from your product photos or by filming your product.',
+    sumT: 'Ad brief',
+    saved: 'Saved on your device, you will find it here next time.',
+    reg: { t: 'Sign up', p: 'We are gathering creators and influencers who want to work with Salla stores. Sign up, and once the list is complete and reviewed we show it to merchants. Signing up does not mean we have work for you now.',
+      name: 'Your name', namePh: 'The name you work under', pfs: 'Your platforms', pfsHelp: 'Pick your platforms, then write your handle and follower count for each.', handle: 'Handle', handlePh: '@yourname', fol: 'Followers', folPh: 'e.g. 48K',
+      field: 'Your field', fields: { beauty: 'Beauty', fashion: 'Fashion and abayas', perfume: 'Perfume', food: 'Food', kids: 'Kids', home: 'Home and kitchen', tech: 'Tech', other: 'Other' },
+      city: 'City and country', cityPh: 'e.g. Riyadh, Saudi Arabia', lic: 'Mawthooq licence number (optional)', licHelp: 'If you advertise on your own account, Saudi Arabia requires the licence.',
+      work: 'Type of work', works: { ad: 'Ads on my account', ugc: 'UGC filming, not posted', both: 'Both' },
+      price: 'Your price starts at (SAR)', priceHelp: 'You set your price. We show it to merchants as you wrote it.', samples: 'Links to past work (up to 3)', samplePh: 'https://',
+      wa: 'Your WhatsApp number', waPh: '05xxxxxxxx', waErr: 'Write a valid WhatsApp number', pfErr: 'Pick at least one platform', okErr: 'Please agree so we can contact you',
+      ok: 'I agree that Judy Marketing may contact me and show my details to merchants after review',
+      send: 'Send my details', sending: 'Sending…', orWa: 'Or send on WhatsApp', done: 'We got your details. We will review them and contact you on WhatsApp.', fail: 'It did not go through. Try again or send it on WhatsApp.',
+      waIntro: 'Hi Judy, I want to sign up as a creator:' },
+    nextT: 'No time for influencers? Let Judy make a UGC video for your product', nextP: 'An AI UGC video from your product photos, or real filming after you send the product. We write the script, and you get it in social sizes within two days of receiving what we need.', nextBtn: 'Browse the UGC video service', nextWa: 'Hi Judy, I want a UGC video for my product',
+    live: { step: 'Step {n}: {t}', added: '{n} added', removed: 'Removed', door: 'Opened: {t}' }
+  };
+})();
+
 /* ---- src/data/themes.js ---- */
 /* Salla theme store data, read 2026-11-22 from salla.com/themes (research/facts-20261122.md). [id, name, developer, shown price SAR, rating, ratings count, demo store categories, by Salla] */
 window.JT_THEMES = [[1375036016, "رائد", "سلة", 0, 4.5, 2, ["electronics"], 1], [946727618, "كليك", "سلة", 0, 4.9, 1140, ["home"], 1], [1661298851, "عطاء", "سلة", 0, 4.9, 28, ["charity"], 1], [1046112065, "وسام", "سلة", 228, 4.9, 166, ["home"], 1], [1355517291, "ماركت", "سلة", 228, 4.9, 20, ["grocery"], 1], [1307231275, "منيو", "سلة", 228, 4.9, 11, ["food"], 1], [1587789257, "رقمي", "سلة", 228, 5, 11, ["digital"], 1], [1248180887, "موعد", "سلة", 228, 4.5, 4, ["clinic"], 1], [520022191, "مُختلف", "سلة", 228, 4.9, 34, ["grocery"], 1], [170177462, "زين", "سلة", 228, 4.9, 45, ["electronics"], 1], [546250460, "امتياز", "سلة", 228, 4.6, 90, ["electronics"], 1], [3401524, "عالي", "مؤسسة عادل الجهمي لتقنية المعلومات", 296.4, 5, 1560, ["digital"], 0], [1777895842, "اروماتك", "أحمد عبدالغني", 330.6, 5, 4, ["beauty"], 0], [1399399001, "سيليا", "Selia Tech", 395.58, 5, 1391, ["fashion"], 0], [1499917793, "ملاك", "أفتر أدز", 342, 4.9, 1048, ["electronics"], 0], [137195413, "جلامور", "Madar Technical Solutions FZC", 285, 4.7, 815, ["gifts", "beauty", "home"], 0], [468249652, "لوفيزا", "Madar Technical Solutions FZC", 285, 4.8, 282, ["home"], 0], [1556551807, "فخامة", "الشريف بونعاس", 285, 4.7, 262, ["fashion", "electronics", "beauty", "home"], 0], [188267752, "ساجي", "Ahmed Abdel Hamid", 395.58, 5, 200, ["fashion", "gifts", "beauty", "digital"], 0], [1948506485, "متجر", "باسم تركي", 296.4, 4.9, 192, ["grocery", "gifts", "home"], 0], [1894386675, "يافا", "BAYO LTD", 285, 4.2, 152, ["electronics", "digital"], 0], [491378254, "بريستيج", "كرافو لتقنية المعلومات", 285, 4.6, 113, ["fashion", "electronics", "jewelry", "beauty"], 0], [1248491026, "بلور", "Madar Technical Solutions FZC", 285, 4.6, 101, ["electronics"], 0], [1448593138, "رناواي", "Madar Technical Solutions FZC", 467.4, 4.7, 88, ["fashion"], 0], [85911406, "علا", "كرافو لتقنية المعلومات", 296.4, 4.6, 85, ["fashion", "jewelry", "beauty", "home"], 0], [471614860, "قصص", "Madar Technical Solutions FZC", 285, 4.8, 77, ["books"], 0], [71816946, "كيان", "كرافو لتقنية المعلومات", 296.4, 4.7, 71, ["fashion", "electronics", "jewelry", "beauty"], 0]];
@@ -1499,6 +1637,9 @@ window.JT_THEMES_DATE = '2026-11-22';
     leadUrl: window.JT_LEAD_URL || 'https://docs.google.com/forms/d/e/1FAIpQLSdp8TMXQUKh5foox1UkUDV9mpG1iBHlwAlq54Eq9R13wKxUUw/formResponse',
     // form field ids (read from the published form 23 Nov 2026)
     leadMap: window.JT_LEAD_MAP || { tool: 335397886, contact: 1118644901, type: 980066915, updates: 1743040491, lang: 1460158235, page: 272572458, summary: 858798890 },
+    // Google Form «صناع المحتوى والمشاهير» (Judy account, 29 Nov 2026) -> linked sheet «صناع المحتوى والمشاهير (الردود)», for tool 17 sign-ups
+    creatorUrl: window.JT_CREATOR_URL || 'https://docs.google.com/forms/d/e/1FAIpQLSfobg6zLzv9leV4JAuAifIw3UJwBrf0zrI7eM-Oc7QgJd6vcg/formResponse',
+    creatorMap: window.JT_CREATOR_MAP || { name: 335397886, wa: 1118644901, platforms: 980066915, field: 1743040491, city: 1460158235, licence: 272572458, work: 858798890, price: 545955891, samples: 1862558430, lang: 6213687 },
     // Google PageSpeed Insights API key: Judy Google Cloud project «judy-merchant-tools», key «judy-tools-pagespeed-2» (24 Nov 2026),
     // restricted to referrer https://judymarketing.com/* and the PSI API only (no billing). The value lives only in the store loader block (publish-work/psi-key.txt -> make-loader.py), never in this public repo.
     psiKey: window.JT_PSI_KEY || '',
@@ -1510,7 +1651,7 @@ window.JT_THEMES_DATE = '2026-11-22';
       hub: 'point-both', season: 'idea-bulb', know: 'microphone', cta: 'thumbs-up', done: 'clapping',
       profit: 'calculator', ads: 'tablet-chart', offers: 'box-surprise', cost: 'blueprint',
       colors: 'painter', theme: 'idea-bulb', seasons: 'megaphone', check: 'magnifier', whatsapp: 'headset',
-      prompts: 'vr', google: 'chart-board', vat: 'card-pay', policy: 'umbrella', quote: 'cart', product: 'wand', fit: 'clipboard',
+      prompts: 'vr', google: 'chart-board', vat: 'card-pay', policy: 'umbrella', quote: 'cart', product: 'wand', fit: 'clipboard', inf: 'megaphone',
       g_start: 'blueprint', g_ready: 'painter', g_price: 'calculator', g_market: 'megaphone', g_google: 'magnifier'
     },
     // her real services (prices read from the store 2026-11-22)
@@ -1751,7 +1892,7 @@ window.JT_THEMES_DATE = '2026-11-22';
     var t = T('tools.' + key), tool = JT.tools[key];
     var title = h1 || h('h1', { text: t.h1 || t.name });
     title.className = 'jt-h1';
-    var hero = h('header', { class: 'jt-thero' }, [
+    var hero = tool && tool.hero ? tool.hero(t, title) : h('header', { class: 'jt-thero' }, [
       h('div', { class: 'jt-wrap jt-thero__in' }, [
         h('div', { class: 'jt-thero__txt' }, [
           h('a', { class: 'jt-back', href: JT.pageUrl('hub') }, [h('span', { class: 'jt-arr jt-arr--back', html: JT.svg('arrow'), 'aria-hidden': 'true' }), T('common.allTools')]),
@@ -1999,7 +2140,7 @@ window.JT_THEMES_DATE = '2026-11-22';
     { k: 'start', tools: ['fit', 'cost', 'quote', 'theme'] },
     { k: 'ready', tools: ['colors', 'policy', 'vat'] },
     { k: 'price', tools: ['profit', 'ads', 'offers'] },
-    { k: 'market', tools: ['seasons', 'whatsapp', 'prompts'] },
+    { k: 'market', tools: ['inf', 'seasons', 'whatsapp', 'prompts'] },
     { k: 'google', tools: ['check', 'product', 'google'] }
   ];
   // the store check needs the free PageSpeed key (keyless quota is blocked); hide it until the key is set
@@ -4794,6 +4935,470 @@ window.JT_THEMES_DATE = '2026-11-22';
         return h('div', { class: 'jt-fit__card' }, [h('p', { class: 'jt-fit__ct', text: t }), h('dl', {}, rows.reduce(function (a, r) { a.push(h('dt', { text: r[0] })); a.push(h('dd', { text: r[i + 1] || '' })); return a; }, []))]);
       }));
       tb.parentNode.insertBefore(cards, tb.nextSibling);
+    }
+  };
+})();
+
+/* ---- src/tools/inf.js ---- */
+/* tool 17 «بريف إعلانك للمشهور»: influencers and UGC creators page, look C «بابين» (owner's pick 29 Nov 2026).
+   Two doors in the hero: the merchant writes one brief in 3 steps and gets, per creator, a tracking link (utm), a discount code
+   and a QR; the creator door is a sign-up form saved to her Google Form (falls back to the tools lead form). */
+(function () {
+  var JT = window.JT, h = JT.h, T = JT.T;
+  var QR_LIB = 'https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js';
+  var PF = ['snap', 'tt', 'ig', 'yt', 'x'];
+  var TYPES = ['story', 'reel', 'tiktok', 'ugc', 'post'];
+  var FIELDS = ['beauty', 'fashion', 'perfume', 'food', 'kids', 'home', 'tech', 'other'];
+  var MAX = 10;
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- names to Latin (utm_source + coupon code); the merchant can still edit the code ---------- */
+  var AR = { 'ا': 'a', 'أ': 'a', 'إ': 'e', 'آ': 'a', 'ء': '', 'ئ': 'e', 'ؤ': 'o', 'ب': 'b', 'ت': 't', 'ث': 'th', 'ج': 'j', 'ح': 'h', 'خ': 'kh', 'د': 'd', 'ذ': 'th', 'ر': 'r', 'ز': 'z', 'س': 's', 'ش': 'sh', 'ص': 's', 'ض': 'd', 'ط': 't', 'ظ': 'z', 'ع': 'a', 'غ': 'gh', 'ف': 'f', 'ق': 'q', 'ك': 'k', 'ل': 'l', 'م': 'm', 'ن': 'n', 'ه': 'h', 'ة': 'a', 'ى': 'a' };
+  function latin(s) {
+    s = String(s || '').trim().replace(/^@+/, '').replace(/[ً-ْـ]/g, '');
+    var out = '';
+    Array.prototype.forEach.call(s, function (c, i) {
+      var last = out.slice(-1);
+      if (/[a-z0-9]/i.test(c)) out += c.toLowerCase();
+      else if (c === 'و') out += (!out || /[aoie]/.test(last)) ? 'w' : 'o';
+      else if (c === 'ي') out += !out ? 'y' : 'i';
+      else if (AR[c] != null) out += AR[c];
+      else if (/[\s_.\-]/.test(c)) out += '-';
+    });
+    return out.replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 24);
+  }
+  JT.infSlug = function (s) { return latin(s) || 'creator'; };
+  JT.infCode = function (name, pct) {
+    var b = latin(name).replace(/-/g, '').toUpperCase().slice(0, 10) || 'CODE';
+    return b + (pct ? String(pct) : '');
+  };
+  JT.infLink = function (url, src, camp) {
+    try {
+      var u = new URL(url);
+      u.searchParams.set('utm_source', src); u.searchParams.set('utm_medium', 'influencer'); u.searchParams.set('utm_campaign', camp || 'influencers');
+      return u.toString();
+    } catch (e) { return ''; }
+  };
+  function okUrl(v) { try { var u = new URL(v); return /^https?:$/.test(u.protocol) && /\./.test(u.hostname); } catch (e) { return false; } }
+  function campSlug(v) { return String(v || '').toLowerCase().replace(/[^a-z0-9-]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '').slice(0, 30); }
+  function defCamp() { var m = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'], d = new Date(); return 'ad-' + m[d.getMonth()] + String(d.getFullYear()).slice(2); }
+  var DF;
+  function day(v) {
+    if (!v) return '';
+    var d = new Date(v + 'T12:00:00'); if (isNaN(d)) return v;
+    DF = DF || new Intl.DateTimeFormat(JT.lang === 'ar' ? 'ar-SA-u-ca-gregory-nu-latn' : 'en-GB', { day: 'numeric', month: 'long' });
+    return DF.format(d);
+  }
+
+  /* ---------- QR (qrcode-generator 1.4.4, MIT, loaded on the merchant's step 3 only) ---------- */
+  var qrLoading;
+  function loadQr() {
+    if (window.qrcode) return Promise.resolve();
+    qrLoading = qrLoading || new Promise(function (ok, bad) { var sc = h('script', { src: QR_LIB, crossorigin: 'anonymous', referrerpolicy: 'no-referrer' }); sc.onload = ok; sc.onerror = function () { qrLoading = null; bad(); }; document.head.appendChild(sc); });
+    return qrLoading;
+  }
+  // one QR drawn on a canvas: cell size px, white quiet zone; optional name under it (for the parcel card / story)
+  function qrCanvas(text, cell, label) {
+    var q = window.qrcode(0, 'M'); q.addData(text); q.make();
+    var n = q.getModuleCount(), pad = cell * 4, size = n * cell + pad * 2, lh = label ? Math.round(cell * 7) : 0;
+    var c = document.createElement('canvas'); c.width = size; c.height = size + lh;
+    var x = c.getContext('2d'); x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height); x.fillStyle = '#191744';
+    for (var r = 0; r < n; r++) for (var k = 0; k < n; k++) if (q.isDark(r, k)) x.fillRect(pad + k * cell, pad + r * cell, cell, cell);
+    if (label) { x.font = '800 ' + Math.round(cell * 3.4) + 'px Almarai, Tahoma, sans-serif'; x.textAlign = 'center'; x.direction = JT.lang === 'ar' ? 'rtl' : 'ltr'; x.fillText(label, size / 2, size + lh * .45); }
+    return c;
+  }
+  function download(canvas, file) {
+    var go = function (url) { var a = h('a', { href: url, download: file }); document.body.appendChild(a); a.click(); setTimeout(function () { a.remove(); if (/^blob:/.test(url)) URL.revokeObjectURL(url); }, 400); };
+    if (canvas.toBlob) canvas.toBlob(function (b) { go(b ? URL.createObjectURL(b) : canvas.toDataURL('image/png')); }, 'image/png'); else go(canvas.toDataURL('image/png'));
+  }
+
+  /* ---------- the brief, as one message ---------- */
+  function briefText(st, cr) {
+    var B = T('inf.b'), L = [], name = cr && cr.n ? cr.n.trim() : T('inf.briefNoName');
+    var link = cr ? JT.infLink(st.link, JT.infSlug(cr.n), campSlug(st.camp) || defCamp()) : '';
+    L.push(T('inf.b.hi', { n: name }));
+    L.push(T('inf.b.intro', { p: st.product || '…', s: st.store || '…' }));
+    L.push('');
+    if (link) L.push(B.link + ': ' + link);
+    if (cr && cr.code && st.offer === 'pct') L.push(B.code + ': ' + cr.code);
+    var off = st.offer === 'pct' && st.pct ? T('inf.b.pct', { v: st.pct }) : st.offer === 'ship' ? B.ship : st.offer === 'gift' && st.gift ? T('inf.b.gift', { v: st.gift }) : '';
+    if (off) L.push(B.offer + ': ' + off);
+    var say = (st.say || []).filter(function (s) { return s && s.trim(); });
+    if (say.length) { L.push(''); L.push(B.say); say.forEach(function (s) { L.push('• ' + s.trim()); }); }
+    if (st.nosay && st.nosay.trim()) { L.push(''); L.push(B.nosay); st.nosay.split(/\n|،|,/).forEach(function (s) { if (s.trim()) L.push('• ' + s.trim()); }); }
+    var types = (st.types || []).map(function (k) { return T('inf.typesL.' + k); });
+    var what = types.join(JT.lang === 'ar' ? '، ' : ', ') + (st.count && st.count.trim() ? (types.length ? ' · ' : '') + st.count.trim() : '');
+    if (what) { L.push(''); L.push(B.what + ': ' + what); }
+    if (st.rights && st.rights !== 'no') L.push(B.rights + ': ' + T('inf.rightsL.' + st.rights));
+    else if (st.rights === 'no') L.push(B.rightsNo);
+    var ds = [['d1', st.d1], ['d2', st.d2], ['d3', st.d3]].filter(function (d) { return d[1]; });
+    if (ds.length) { L.push(''); L.push(B.dates + ':'); ds.forEach(function (d) { L.push('• ' + B[d[0]] + ': ' + day(d[1])); }); }
+    L.push(''); L.push(B.must); L.push(B.thanks);
+    return L.join('\n');
+  }
+  JT.infBrief = briefText;
+
+  function post(url, map, data) {
+    try {
+      var body = new URLSearchParams();
+      Object.keys(map).forEach(function (k) { body.append('entry.' + map[k], String(data[k] == null ? '' : data[k]).slice(0, 1500)); });
+      var go = fetch(url, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' }, body: body.toString(), keepalive: true }).then(function () { return true; }, function () { return false; });
+      return Promise.race([go, new Promise(function (r) { setTimeout(function () { r(true); }, 4000); })]);
+    } catch (e) { return Promise.resolve(false); }
+  }
+
+  var api = {};
+
+  JT.tools.inf = {
+    noLead: true,
+    preview: function () {
+      return h('div', { class: 'jt-pv__inf' }, T('inf.pv').map(function (n, i) {
+        return h('span', {}, [h('i', { class: 'jt-pf jt-pf--' + PF[i], html: JT.svg('pf_' + PF[i]), 'aria-hidden': 'true' }), n, h('b', { html: JT.svg('qr'), 'aria-hidden': 'true' })]);
+      }).concat([h('p', { class: 'jt-pv__s', text: T('inf.pvSub') })]));
+    },
+    // the hero: title in the middle, then two doors (merchant / creator)
+    hero: function (t, title) {
+      var door = function (k, pose) {
+        var D = T('inf.doors.' + k), btn = JT.btn(D.btn, { kind: k === 'm' ? 'gold' : 'p', cls: 'jt-door__btn' });
+        btn.setAttribute('aria-controls', 'jt-inf-' + k); btn.setAttribute('aria-expanded', 'false');
+        var el = h('div', { class: 'jt-door jt-door--' + k, 'data-door': k }, [
+          h('span', { class: 'jt-door__open', text: T('inf.doors.open') }),
+          h('div', { class: 'jt-door__txt' }, [h('h2', { class: 'jt-door__t', text: D.t }), h('p', { class: 'jt-door__p', text: D.p }), h('ul', { class: 'jt-door__li' }, D.li.map(function (x) { return h('li', { text: x }); })), btn]),
+          JT.img(pose, 'jt-door__img')
+        ]);
+        el.addEventListener('click', function (e) { if (api.open) api.open(k, true, e.target.closest('button') === btn); });
+        return el;
+      };
+      return h('header', { class: 'jt-thero jt-ihero' }, [
+        h('div', { class: 'jt-wrap' }, [
+          h('div', { class: 'jt-ihero__t' }, [
+            h('a', { class: 'jt-back', href: JT.pageUrl('hub') }, [h('span', { class: 'jt-arr jt-arr--back', html: JT.svg('arrow'), 'aria-hidden': 'true' }), T('common.allTools')]),
+            title, h('p', { class: 'jt-lead', text: t.lead }),
+            h('ul', { class: 'jt-facts' }, T('inf.facts').map(function (f) { return h('li', {}, [h('span', { class: 'jt-ic', html: JT.svg('check'), 'aria-hidden': 'true' }), f]); }))
+          ]),
+          h('div', { class: 'jt-doors', role: 'group', 'aria-label': T('inf.doors.aria') }, [door('m', 'megaphone'), door('c', 'microphone')])
+        ])
+      ]);
+    },
+    render: function (el) {
+      var st = JT.store.get('inf') || {};
+      st.say = st.say || ['', '', '']; st.types = st.types || ['story', 'reel']; st.offer = st.offer || 'pct'; st.rights = st.rights || 'no';
+      st.cr = st.cr && st.cr.length ? st.cr : [{ n: '', pf: 'snap', code: '' }];
+      st.link = st.link || 'https://'; if (st.pct == null) st.pct = 10;
+      function save() { JT.store.set('inf', st); }
+
+      /* ===== merchant door ===== */
+      var step = Math.min(3, Math.max(1, st.step || 1));
+      var stepBtns = T('inf.steps').map(function (s, i) {
+        var b = h('button', { type: 'button', class: 'jt-st', 'data-n': i + 1 }, [h('i', { class: 'jt-st__n', 'aria-hidden': 'true' }), h('span', { class: 'jt-st__t', text: s })]);
+        b.addEventListener('click', function () { go(i + 1); });
+        return b;
+      });
+      var stepsNav = h('ol', { class: 'jt-steps', 'aria-label': T('inf.stepOf', { n: '' }).replace(/\s*\S*$/, '') }, stepBtns.map(function (b) { return h('li', {}, [b]); }));
+
+      // step 1
+      var fStore = JT.textField({ id: 'inf-store', label: T('inf.store'), value: st.store || '', placeholder: T('inf.storePh'), onInput: function () { st.store = fStore.get(); upd(); } });
+      var fLink = JT.textField({ id: 'inf-link', label: T('inf.link'), value: st.link, dir: 'ltr', help: T('inf.linkHelp'), onInput: function () { st.link = fLink.get(); upd(); } });
+      fLink.input.setAttribute('inputmode', 'url'); fLink.input.setAttribute('autocomplete', 'url');
+      var fProd = JT.textField({ id: 'inf-prod', label: T('inf.product'), value: st.product || '', placeholder: T('inf.productPh'), onInput: function () { st.product = fProd.get(); upd(); } });
+      [fStore, fLink, fProd].forEach(function (f) { f.err = h('p', { class: 'jt-err', role: 'alert' }); f.el.appendChild(f.err); });
+      var fPct = JT.field({ id: 'inf-pct', label: T('inf.pct'), unit: '%', value: st.pct || 10, min: 1, max: 90, onInput: function () { st.pct = fPct.get(); upd(); } });
+      var fGift = JT.textField({ id: 'inf-gift', label: T('inf.gift'), value: st.gift || '', placeholder: T('inf.giftPh'), onInput: function () { st.gift = fGift.get(); upd(); } });
+      var sOffer = JT.seg({ id: 'inf-offer', label: T('inf.offer'), value: st.offer, options: ['pct', 'ship', 'gift', 'none'].map(function (k) { return [k, T('inf.offers.' + k)]; }), onChange: function (v) { st.offer = v; showOffer(); upd(); } });
+      function showOffer() { fPct.el.hidden = st.offer !== 'pct'; fGift.el.hidden = st.offer !== 'gift'; }
+      showOffer();
+      var p1 = h('div', { class: 'jt-card jt-inf__card', 'data-step': 1 }, [h('h2', { class: 'jt-card__t', tabindex: '-1', text: T('inf.steps')[0] }), fStore.el, fLink.el, fProd.el, sOffer.el, fPct.el, fGift.el,
+        h('div', { class: 'jt-inf__nav' }, [JT.btn(T('inf.next'), { onclick: function () { go(2); } })])]);
+
+      // step 2
+      var sayF = [0, 1, 2].map(function (i) {
+        var f = JT.textField({ id: 'inf-say' + i, label: i === 0 ? T('inf.say') : T('inf.say') + ' ' + (i + 1), value: st.say[i] || '', placeholder: T('inf.sayPh')[i], onInput: function () { st.say[i] = f.get(); upd(); } });
+        if (i) f.el.querySelector('label').classList.add('jt-sr-only');
+        return f;
+      });
+      var sayBox = h('div', { class: 'jt-inf__say' }, sayF.map(function (f) { return f.el; }).concat([h('p', { class: 'jt-help', text: T('inf.sayHelp') })]));
+      var fNo = JT.textField({ id: 'inf-nosay', label: T('inf.nosay'), area: true, rows: 2, value: st.nosay || '', placeholder: T('inf.nosayPh'), onInput: function () { st.nosay = fNo.get(); upd(); } });
+      var typeBox = h('fieldset', { class: 'jt-chips' }, [h('legend', { class: 'jt-lab', text: T('inf.types') })].concat(TYPES.map(function (k) {
+        var i = h('input', { type: 'checkbox', class: 'jt-sr', value: k }); i.checked = st.types.indexOf(k) >= 0;
+        i.addEventListener('change', function () { st.types = TYPES.filter(function (x) { var c = typeBox.querySelector('input[value="' + x + '"]'); return c && c.checked; }); upd(); });
+        return h('label', { class: 'jt-chip' }, [i, h('span', { text: T('inf.typesL.' + k) })]);
+      })));
+      var fCount = JT.textField({ id: 'inf-count', label: T('inf.count'), value: st.count || '', placeholder: T('inf.countPh'), onInput: function () { st.count = fCount.get(); upd(); } });
+      var sRights = JT.seg({ id: 'inf-rights', label: T('inf.rights'), value: st.rights, options: ['no', 'm1', 'm3', 'm6'].map(function (k) { return [k, T('inf.rightsL.' + k)]; }), help: T('inf.rightsHelp'), onChange: function (v) { st.rights = v; upd(); } });
+      var dates = h('fieldset', { class: 'jt-inf__dates' }, [h('legend', { class: 'jt-lab', text: T('inf.dates') })].concat(['d1', 'd2', 'd3'].map(function (k) {
+        var id = 'jt-f-inf-' + k, i = h('input', { id: id, type: 'date', class: 'jt-in jt-in--date' }); if (st[k]) i.value = st[k];
+        i.addEventListener('change', function () { st[k] = i.value; upd(); });
+        return h('div', { class: 'jt-field' }, [h('label', { for: id, class: 'jt-lab jt-lab--s', text: T('inf.' + k) }), i]);
+      })));
+      var p2 = h('div', { class: 'jt-card jt-inf__card', 'data-step': 2 }, [h('h2', { class: 'jt-card__t', tabindex: '-1', text: T('inf.steps')[1] }), sayBox, fNo.el, typeBox, fCount.el, sRights.el, dates,
+        h('div', { class: 'jt-inf__nav' }, [JT.btn(T('inf.back'), { kind: 'soft', onclick: function () { go(1); } }), JT.btn(T('inf.toLinks'), { onclick: function () { go(3); } })])]);
+
+      // step 3: creators, each one with its link, code and QR
+      var list = h('ol', { class: 'jt-crs' });
+      var addBtn = JT.btn(T('inf.add'), { kind: 'soft', icon: 'plus', cls: 'jt-crs__add', onclick: function () {
+        if (st.cr.length >= MAX) { JT.announce(T('inf.max')); return; }
+        st.cr.push({ n: '', pf: 'snap', code: '' }); save(); drawRows(); var ins = list.querySelectorAll('.jt-cr__name input'); if (ins.length) ins[ins.length - 1].focus();
+      } });
+      var maxNote = h('p', { class: 'jt-help', hidden: true, text: T('inf.max') });
+      var fCamp = JT.textField({ id: 'inf-camp', label: T('inf.camp'), value: st.camp || defCamp(), dir: 'ltr', help: T('inf.campHelp'), onInput: function () { st.camp = campSlug(fCamp.get()); upd(); } });
+      fCamp.input.addEventListener('blur', function () { fCamp.set(campSlug(fCamp.get()) || defCamp()); st.camp = fCamp.get(); upd(); });
+      var track = h('div', { class: 'jt-inf__track' }, [h('h3', { class: 'jt-mini-t', text: T('inf.track.t') }), h('ul', { class: 'jt-inf__tl' }, T('inf.track.li').map(function (x) { return h('li', { text: x }); }))]);
+      var p3 = h('div', { class: 'jt-card jt-inf__card', 'data-step': 3 }, [h('h2', { class: 'jt-card__t', tabindex: '-1', text: T('inf.crT') }), h('p', { class: 'jt-inf__sub', text: T('inf.crP') }), list, h('div', { class: 'jt-crs__foot' }, [addBtn, maxNote]), fCamp.el, h('p', { class: 'jt-help jt-inf__code', text: T('inf.codeHelp') }), track,
+        h('div', { class: 'jt-inf__nav' }, [JT.btn(T('inf.back'), { kind: 'soft', onclick: function () { go(2); } })])]);
+
+      var qrTimer;
+      function drawRows() {
+        list.innerHTML = '';
+        st.cr.forEach(function (c, i) {
+          var idn = 'jt-f-inf-cn' + i, idp = 'jt-f-inf-cp' + i, idc = 'jt-f-inf-cc' + i;
+          var nIn = h('input', { id: idn, class: 'jt-in', type: 'text', autocomplete: 'off', placeholder: T('inf.crNamePh') }); nIn.value = c.n || '';
+          var pSel = h('select', { id: idp, class: 'jt-in jt-sel' }, PF.map(function (p) { var o = h('option', { value: p, text: T('inf.pf.' + p) }); if (p === c.pf) o.selected = true; return o; }));
+          var cIn = h('input', { id: idc, class: 'jt-in jt-cr__code', type: 'text', autocomplete: 'off', dir: 'ltr', maxlength: 20 });
+          var linkBox = h('p', { class: 'jt-cr__link', dir: 'ltr' });
+          var ic = h('span', { class: 'jt-pf jt-pf--' + c.pf, html: JT.svg('pf_' + c.pf), 'aria-hidden': 'true' });
+          var qrImg = h('img', { class: 'jt-cr__qrimg', alt: '', width: 96, height: 96 });
+          var qrBtn = JT.btn(T('inf.qrDl'), { kind: 'soft', icon: 'download', cls: 'jt-btn--s' });
+          var cpL = JT.btn(T('inf.copyLink'), { kind: 'soft', icon: 'copy', cls: 'jt-btn--s' }), cpC = JT.btn(T('inf.copyCode'), { kind: 'soft', icon: 'copy', cls: 'jt-btn--s' });
+          var rm = h('button', { type: 'button', class: 'jt-cr__rm', 'aria-label': T('inf.remove') + ' ' + (c.n || i + 1), html: JT.svg('trash') });
+          function link() { return JT.infLink(st.link, JT.infSlug(c.n), campSlug(st.camp) || defCamp()); }
+          function sync(first) {
+            ic.className = 'jt-pf jt-pf--' + c.pf; ic.innerHTML = JT.svg('pf_' + c.pf);
+            if (!c.touched) { c.code = JT.infCode(c.n, st.offer === 'pct' ? st.pct : ''); cIn.value = c.code; }
+            var l = link(); linkBox.textContent = l ? decodeURI(l) : T('inf.linkErr');
+            linkBox.classList.toggle('is-bad', !l);
+            cIn.closest('.jt-cr__c').hidden = st.offer !== 'pct';
+            if (!first) { clearTimeout(qrTimer); qrTimer = setTimeout(drawQrs, 260); }
+          }
+          var row = h('li', { class: 'jt-cr' }, [
+            h('div', { class: 'jt-cr__head' }, [ic, h('div', { class: 'jt-field jt-cr__name' }, [h('label', { for: idn, class: 'jt-lab jt-lab--s', text: T('inf.crName') }), nIn]),
+              h('div', { class: 'jt-field jt-cr__pf' }, [h('label', { for: idp, class: 'jt-lab jt-lab--s', text: T('inf.crPf') }), pSel]), rm]),
+            h('div', { class: 'jt-cr__out' }, [
+              h('div', { class: 'jt-cr__l' }, [h('p', { class: 'jt-lab jt-lab--s', text: T('inf.thLink') }), linkBox, cpL]),
+              h('div', { class: 'jt-cr__c' }, [h('label', { for: idc, class: 'jt-lab jt-lab--s', text: T('inf.thCode') }), cIn, cpC]),
+              h('div', { class: 'jt-cr__qr' }, [qrImg, qrBtn])
+            ])
+          ]);
+          row.sync = sync; row.qrImg = qrImg; row.link = link; row.c = c;
+          nIn.addEventListener('input', function () { c.n = nIn.value; sync(); upd(true); });
+          pSel.addEventListener('change', function () { c.pf = pSel.value; sync(); upd(true); });
+          cIn.addEventListener('input', function () { c.touched = true; c.code = cIn.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 20); upd(true); });
+          cIn.addEventListener('blur', function () { cIn.value = c.code; });
+          cpL.addEventListener('click', function () { var l = link(); if (l) JT.copy(l, cpL); });
+          cpC.addEventListener('click', function () { JT.copy(c.code, cpC); });
+          qrBtn.addEventListener('click', function () {
+            var l = link(); if (!l) return;
+            loadQr().then(function () { download(qrCanvas(l, 14, c.n || ''), 'qr-' + JT.infSlug(c.n) + '.png'); }, function () { qrBtn.querySelector('.jt-bl').textContent = T('lead.fail'); });
+          });
+          rm.addEventListener('click', function () {
+            st.cr.splice(i, 1); if (!st.cr.length) st.cr.push({ n: '', pf: 'snap', code: '' });
+            save(); drawRows(); JT.announce(T('inf.live.removed')); addBtn.focus();
+          });
+          sync(true);
+          list.appendChild(row);
+        });
+        addBtn.hidden = st.cr.length >= MAX; maxNote.hidden = st.cr.length < MAX;
+        drawQrs(); drawPick();
+      }
+      function drawQrs() {
+        if (step !== 3) return;
+        loadQr().then(function () {
+          [].forEach.call(list.children, function (row) { var l = row.link(); if (l) row.qrImg.src = qrCanvas(l, 4).toDataURL('image/png'); else row.qrImg.removeAttribute('src'); });
+        }, function () { });
+      }
+
+      // side: the brief (navy card), one per creator
+      var pick = 0;
+      var briefOut = h('pre', { class: 'jt-inf__msg', dir: JT.lang === 'ar' ? 'rtl' : 'ltr' });
+      var picks = h('div', { class: 'jt-inf__picks', role: 'group', 'aria-label': T('inf.briefFor') });
+      var bCopy = JT.btn(T('inf.briefCopy'), { kind: 'gold', icon: 'copy' }), bWa = JT.btn(T('inf.briefWa'), { kind: 'wa', icon: 'wa', blank: true, href: '#' });
+      bCopy.addEventListener('click', function () { JT.copy(briefText(st, st.cr[pick]), bCopy); });
+      var side = h('aside', { class: 'jt-inf__brief', 'aria-label': T('inf.briefT') }, [
+        h('div', { class: 'jt-inf__bh' }, [h('h2', { class: 'jt-inf__bt', text: T('inf.briefT') }), picks]),
+        briefOut, h('div', { class: 'jt-inf__bbtns' }, [bCopy, bWa]), h('p', { class: 'jt-inf__saved', text: T('inf.saved') })
+      ]);
+      function drawPick() {
+        picks.innerHTML = '';
+        if (pick >= st.cr.length) pick = 0;
+        var named = st.cr.filter(function (c) { return c.n && c.n.trim(); });
+        if (named.length < 2) return;
+        st.cr.forEach(function (c, i) {
+          if (!c.n || !c.n.trim()) return;
+          var b = h('button', { type: 'button', class: 'jt-inf__pk', 'aria-pressed': i === pick ? 'true' : 'false', text: c.n.trim() });
+          b.addEventListener('click', function () { pick = i; drawPick(); brief(); });
+          picks.appendChild(b);
+        });
+      }
+      function brief() {
+        var txt = briefText(st, step === 3 ? st.cr[pick] : (st.cr[pick] && st.cr[pick].n ? st.cr[pick] : null));
+        briefOut.textContent = txt;
+        bWa.setAttribute('href', 'https://wa.me/?text=' + encodeURIComponent(txt));
+      }
+
+      var lead = JT.leadBox('inf', { title: T('inf.leadT'), text: T('inf.leadP'), btn: T('inf.leadBtn'), img: 'inf',
+        summary: function () { return [st.store, st.product, st.cr.filter(function (c) { return c.n; }).length + ' creators'].join(' | '); },
+        pdf: function () { return JT.makePdf('inf', { title: T('inf.pdfT'), sub: st.store || '', rows: [], node: pdfNode(), extra: [h('h3', { text: T('inf.checkT') }), h('ul', {}, T('inf.check').map(function (c) { return h('li', { text: c[0] + ': ' + c[1] }); }))], nextText: T('inf.pdfNext'), file: 'judy-influencer-brief', resT: T('inf.briefT') }); }
+      });
+      function pdfNode() {
+        var rows = st.cr.filter(function (c) { return c.n && c.n.trim(); });
+        return h('div', {}, [h('p', { class: 'jt-inf__pdfmsg', text: briefText(st, null) }),
+          rows.length ? h('table', { class: 'jt-pdf__tbl' }, [h('tr', {}, [h('th', { text: T('inf.thName') }), h('th', { text: T('inf.thLink') }), h('th', { text: T('inf.thCode') }), h('th', { text: T('inf.thQr') })])].concat(rows.map(function (c) {
+            var l = JT.infLink(st.link, JT.infSlug(c.n), campSlug(st.camp) || defCamp()), q = null;
+            try { if (window.qrcode && l) q = h('img', { src: qrCanvas(l, 3).toDataURL('image/png'), width: 72, height: 72, alt: '' }); } catch (e) { }
+            return h('tr', {}, [h('td', { text: c.n + ' · ' + T('inf.pf.' + c.pf) }), h('td', { dir: 'ltr', class: 'jt-inf__pdfl', text: l ? decodeURI(l) : '' }), h('td', { dir: 'ltr', text: st.offer === 'pct' ? c.code : '—' }), h('td', {}, [q])]);
+          }))) : null]);
+      }
+      var check = h('div', { class: 'jt-inf__check' }, [h('h3', { class: 'jt-mini-t', text: T('inf.checkT') }), h('ol', { class: 'jt-inf__ck' }, T('inf.check').map(function (c, i) { return h('li', {}, [h('i', { text: String(i + 1) }), h('div', {}, [h('b', { text: c[0] }), h('span', { text: c[1] })])]); }))]);
+      var after3 = h('div', { class: 'jt-inf__after' }, [check, lead]);
+
+      var mPanel = h('section', { class: 'jt-inf__m', id: 'jt-inf-m', 'aria-label': T('inf.doors.m.t') }, [
+        stepsNav,
+        h('div', { class: 'jt-inf__grid' }, [h('div', { class: 'jt-inf__main' }, [p1, p2, p3]), side]),
+        after3
+      ]);
+
+      function valid1(show, noFocus) {
+        var bad = [];
+        [[fStore, !!(st.store || '').trim(), 'inf.errEmpty'], [fLink, okUrl((st.link || '').trim()), 'inf.linkErr'], [fProd, !!(st.product || '').trim(), 'inf.errEmpty']].forEach(function (x) {
+          if (show) { x[0].err.textContent = x[1] ? '' : T(x[2]); x[0].el.classList.toggle('is-bad', !x[1]); x[0].input.setAttribute('aria-invalid', x[1] ? 'false' : 'true'); }
+          if (!x[1]) bad.push(x[0]);
+        });
+        if (show && !noFocus && bad.length) bad[0].input.focus();
+        return !bad.length;
+      }
+      // errors clear while typing (not on blur: a blur-time layout shift made the «التالي» click miss)
+      [fStore, fLink, fProd].forEach(function (f) { f.input.addEventListener('input', function () { if (f.el.classList.contains('is-bad')) valid1(true, true); }); });
+      function go(n, quiet) {
+        if (n > 1 && !valid1(!quiet)) { n = 1; if (quiet) n = 1; }
+        step = n; st.step = n; save();
+        [p1, p2, p3].forEach(function (p, i) { p.hidden = i + 1 !== n; });
+        after3.hidden = n !== 3;
+        stepBtns.forEach(function (b, i) {
+          var k = i + 1; b.classList.toggle('jt-st--on', k === n); b.classList.toggle('jt-st--done', k < n);
+          b.querySelector('.jt-st__n').innerHTML = k < n ? JT.svg('check') : String(k);
+          if (k === n) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current');
+        });
+        if (n === 3) drawQrs();
+        brief();
+        if (!quiet) {
+          JT.announce(T('inf.live.step', { n: n, t: T('inf.steps')[n - 1] }));
+          var top = mPanel.getBoundingClientRect().top;
+          if (top < 0 || top > window.innerHeight * .6) mPanel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+          var hd = [p1, p2, p3][n - 1].querySelector('.jt-card__t'); if (hd) hd.focus({ preventScroll: true });
+        }
+      }
+      function upd(rowOnly) {
+        save();
+        if (!rowOnly) [].forEach.call(list.children, function (r) { if (r.sync) r.sync(); });
+        drawPick(); brief();
+      }
+
+      /* ===== creator door: sign-up ===== */
+      var R = T('inf.reg');
+      var cName = JT.textField({ id: 'inf-rn', label: R.name, placeholder: R.namePh });
+      var cWa = JT.textField({ id: 'inf-rw', label: R.wa, placeholder: R.waPh, dir: 'ltr' }); cWa.input.setAttribute('inputmode', 'tel'); cWa.input.setAttribute('autocomplete', 'tel');
+      [cName, cWa].forEach(function (f) { f.err = h('p', { class: 'jt-err', role: 'alert' }); f.el.appendChild(f.err); f.input.addEventListener('input', function () { if (f.el.classList.contains('is-bad')) { f.err.textContent = ''; f.el.classList.remove('is-bad'); f.input.setAttribute('aria-invalid', 'false'); } }); });
+      var pfRows = h('div', { class: 'jt-rg__pfrows' }), pfErr = h('p', { class: 'jt-err', role: 'alert' }), pfOn = {};
+      var pfBox = h('fieldset', { class: 'jt-chips' }, [h('legend', { class: 'jt-lab', text: R.pfs })].concat(PF.map(function (p) {
+        var i = h('input', { type: 'checkbox', class: 'jt-sr', value: p });
+        i.addEventListener('change', function () { pfOn[p] = i.checked; drawPf(); });
+        return h('label', { class: 'jt-chip' }, [i, h('span', {}, [h('i', { class: 'jt-pf jt-pf--' + p, html: JT.svg('pf_' + p), 'aria-hidden': 'true' }), T('inf.pf.' + p)])]);
+      })).concat([h('p', { class: 'jt-help', text: R.pfsHelp }), pfErr]));
+      var pfVals = {};
+      function drawPf() {
+        pfRows.innerHTML = '';
+        PF.forEach(function (p) {
+          if (!pfOn[p]) return;
+          pfVals[p] = pfVals[p] || { h: '', f: '' };
+          var a = h('input', { id: 'jt-f-rh-' + p, class: 'jt-in', type: 'text', dir: 'ltr', autocomplete: 'off', placeholder: R.handlePh }); a.value = pfVals[p].h;
+          var b = h('input', { id: 'jt-f-rf-' + p, class: 'jt-in', type: 'text', autocomplete: 'off', placeholder: R.folPh }); b.value = pfVals[p].f;
+          a.addEventListener('input', function () { pfVals[p].h = a.value; }); b.addEventListener('input', function () { pfVals[p].f = b.value; });
+          pfRows.appendChild(h('div', { class: 'jt-rg__pf' }, [h('span', { class: 'jt-pf jt-pf--' + p, html: JT.svg('pf_' + p), 'aria-hidden': 'true' }),
+            h('div', { class: 'jt-field' }, [h('label', { for: 'jt-f-rh-' + p, class: 'jt-lab jt-lab--s', text: T('inf.pf.' + p) + ': ' + R.handle }), a]),
+            h('div', { class: 'jt-field' }, [h('label', { for: 'jt-f-rf-' + p, class: 'jt-lab jt-lab--s', text: R.fol }), b])]));
+        });
+        if (Object.keys(pfOn).some(function (k) { return pfOn[k]; })) pfErr.textContent = '';
+      }
+      var sField = JT.seg({ id: 'inf-rfield', label: R.field, value: '', options: FIELDS.map(function (k) { return [k, R.fields[k]]; }) });
+      sField.el.classList.add('jt-seg--wrap');
+      var cCity = JT.textField({ id: 'inf-rc', label: R.city, placeholder: R.cityPh });
+      var sWork = JT.seg({ id: 'inf-rwk', label: R.work, value: 'ad', options: ['ad', 'ugc', 'both'].map(function (k) { return [k, R.works[k]]; }) });
+      var cPrice = JT.field({ id: 'inf-rp', label: R.price, unit: T('common.sar'), optional: true, min: 0, help: R.priceHelp });
+      var cLic = JT.textField({ id: 'inf-rl', label: R.lic, dir: 'ltr', help: R.licHelp });
+      var samples = [0, 1, 2].map(function (i) { var f = JT.textField({ id: 'inf-rs' + i, label: R.samples + (i ? ' ' + (i + 1) : ''), placeholder: R.samplePh, dir: 'ltr' }); if (i) f.el.querySelector('label').classList.add('jt-sr-only'); f.input.setAttribute('inputmode', 'url'); return f; });
+      var okIn = h('input', { type: 'checkbox', id: 'jt-f-rok', class: 'jt-cb' }), okErr = h('p', { class: 'jt-err', role: 'alert' });
+      okIn.addEventListener('change', function () { if (okIn.checked) okErr.textContent = ''; });
+      var okL = h('label', { class: 'jt-cbl jt-cbl--s', for: 'jt-f-rok' }, [okIn, h('span', { class: 'jt-cbl__box', html: JT.svg('check'), 'aria-hidden': 'true' }), h('span', { class: 'jt-cbl__t', text: R.ok })]);
+      var sendB = JT.btn(R.send, { kind: 'gold' }); sendB.type = 'submit';
+      var waB = JT.btn(R.orWa, { kind: 'wa', icon: 'wa', blank: true, href: '#' });
+      var stat = h('p', { class: 'jt-lead__st', role: 'status' });
+      function regData() {
+        var pf = PF.filter(function (p) { return pfOn[p]; }).map(function (p) { var v = pfVals[p] || {}; return T('inf.pf.' + p) + ' ' + (v.h || '').trim() + (v.f ? ' (' + v.f.trim() + ')' : ''); });
+        var c = JT.parseContact(cWa.get());
+        return { name: cName.get(), wa: c ? c.value : cWa.get(), platforms: pf.join(' ؛ '), field: sField.get() ? R.fields[sField.get()] : '', city: cCity.get(), licence: cLic.get(), work: R.works[sWork.get()], price: cPrice.raw().trim(), samples: samples.map(function (f) { return f.get(); }).filter(Boolean).join(' ؛ '), lang: JT.lang };
+      }
+      function waText() {
+        var d = regData();
+        return [R.waIntro, R.name + ': ' + d.name, R.pfs + ': ' + d.platforms, R.field + ': ' + d.field, R.city + ': ' + d.city, R.work + ': ' + d.work, R.price + ': ' + d.price, R.lic + ': ' + d.licence, R.samples + ': ' + d.samples].filter(function (l) { return !/:\s*$/.test(l); }).join('\n');
+      }
+      waB.addEventListener('click', function () { waB.setAttribute('href', JT.waUrl(waText())); });
+      var regForm = h('form', { class: 'jt-card jt-rg', novalidate: true }, [
+        h('h2', { class: 'jt-card__t', text: R.t }),
+        h('div', { class: 'jt-fields' }, [cName.el, cWa.el]),
+        pfBox, pfRows, sField.el,
+        h('div', { class: 'jt-fields' }, [cCity.el, cPrice.el]),
+        sWork.el, cLic.el,
+        h('div', { class: 'jt-rg__samples' }, samples.map(function (f) { return f.el; })),
+        okL, okErr,
+        h('div', { class: 'jt-inf__nav jt-inf__nav--start' }, [sendB, waB]), stat
+      ]);
+      regForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var bad = null, set = function (f, ok, msg) { f.err.textContent = ok ? '' : msg; f.el.classList.toggle('is-bad', !ok); f.input.setAttribute('aria-invalid', ok ? 'false' : 'true'); if (!ok && !bad) bad = f.input; };
+        set(cName, !!cName.get(), T('inf.errEmpty'));
+        set(cWa, !!JT.parseContact(cWa.get()) && JT.parseContact(cWa.get()).type === 'whatsapp', R.waErr);
+        var anyPf = PF.some(function (p) { return pfOn[p]; }); pfErr.textContent = anyPf ? '' : R.pfErr; if (!anyPf && !bad) bad = pfBox.querySelector('input');
+        okErr.textContent = okIn.checked ? '' : R.okErr; if (!okIn.checked && !bad) bad = okIn;
+        if (bad) { bad.focus(); return; }
+        sendB.disabled = true; sendB.querySelector('.jt-bl').textContent = R.sending; stat.textContent = ''; stat.className = 'jt-lead__st';
+        var d = regData(), C = JT.CFG;
+        var p = C.creatorUrl ? post(C.creatorUrl, C.creatorMap, d)
+          : JT.sendLead({ tool: 'inf-creator', contact: d.wa, type: 'creator', updates: true, lang: JT.lang, page: location.href.split('#')[0], summary: [d.name, d.platforms, d.field, d.city, d.work, d.price, d.licence, d.samples].join(' | ') });
+        Promise.resolve(p).then(function (ok) {
+          if (ok === false) throw 0;
+          JT.track('signup', 'inf');
+          regForm.replaceWith(h('div', { class: 'jt-card jt-rg jt-rg--done', role: 'status' }, [JT.img('done', 'jt-rg__judy'), h('h2', { class: 'jt-card__t', text: R.done })]));
+          JT.announce(R.done);
+        }).catch(function () {
+          stat.textContent = R.fail; stat.className = 'jt-lead__st is-bad';
+          sendB.disabled = false; sendB.querySelector('.jt-bl').textContent = R.send;
+        });
+      });
+      var cPanel = h('section', { class: 'jt-inf__c', id: 'jt-inf-c', 'aria-label': T('inf.doors.c.t') }, [
+        h('div', { class: 'jt-inf__cgrid' }, [regForm, h('aside', { class: 'jt-rg__side' }, [JT.img('microphone', 'jt-rg__img'), h('p', { class: 'jt-rg__p', text: R.p })])])
+      ]);
+
+      el.appendChild(mPanel); el.appendChild(cPanel);
+      el.appendChild(JT.nextStep({ title: T('inf.nextT'), text: T('inf.nextP'), btn: T('inf.nextBtn'), svc: 'ugc', href: JT.prod('ugc'), wa: T('inf.nextWa') }));
+
+      /* ===== doors ===== */
+      api.open = function (k, user, viaBtn) {
+        var app = el.closest('#jt-app') || document;
+        mPanel.hidden = k !== 'm'; cPanel.hidden = k !== 'c';
+        [].forEach.call(app.querySelectorAll('.jt-door'), function (d) {
+          var on = d.getAttribute('data-door') === k;
+          d.classList.toggle('jt-door--on', on);
+          var b = d.querySelector('.jt-door__btn'); if (b) b.setAttribute('aria-expanded', on ? 'true' : 'false');
+        });
+        if (!user) return;
+        try { history.replaceState(null, '', location.pathname + location.search + (k === 'c' ? '#creators' : '')); } catch (e) { }
+        JT.announce(T('inf.live.door', { t: T('inf.doors.' + k + '.t') }));
+        var panel = k === 'm' ? mPanel : cPanel;
+        panel.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        if (viaBtn) { var f = panel.querySelector(k === 'm' ? '[data-step="' + step + '"] .jt-card__t' : 'input'); if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, reduce ? 0 : 450); }
+      };
+      drawRows();
+      go(step, true);
+      api.open(/creator|register|sign/i.test(location.hash) ? 'c' : 'm', false);
     }
   };
 })();
