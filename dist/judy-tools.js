@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-11-29T01:39 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-11-29T02:45 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -1544,6 +1544,20 @@ window.JT_I18N.en = {
       send: 'سجل بياناتي', sending: 'جاري الإرسال…', orWa: 'أو أرسلها واتساب', done: 'وصلتنا بياناتك. نراجعها ونتواصل معك على الواتساب.', fail: 'ما وصلت. جرب مرة ثانية أو أرسلها واتساب.',
       waIntro: 'هلا جودي، أبي أسجل كصانع محتوى:' },
     nextT: 'ما عندك وقت للمشاهير؟ خل جودي تسوي لك فيديو UGC لمنتجك', nextP: 'فيديو UGC بالذكاء الاصطناعي من صور منتجك، أو تصوير حقيقي بعد ما ترسل المنتج. نكتب النص، وتستلمه بمقاس السوشيال خلال يومين من استلام المتطلبات.', nextBtn: 'تصفح خدمة تصوير UGC', nextWa: 'هلا جودي، أبي فيديو UGC لمنتجي',
+    dir: { aria: 'دليل صناع المحتوى', t: 'اختر صناع المحتوى لإعلانك، وأرسل القائمة لجودي مرة وحدة',
+      lead: 'أضف اللي يناسب متجرك لقائمتك، وبضغطة توصل القائمة لجودي ماركتينج على الواتساب. نرجع لك بالأسعار النهائية والمواعيد، وننسق معهم بدالك.',
+      pfL: 'المنصة', fL: 'المجال', priceL: 'السعر', workL: 'نوع الشغل', allPf: 'كل المنصات', allF: 'الكل', all: 'الكل',
+      price: { b1: 'أقل من 1,000', b2: 'من 1,000 إلى 3,000', b3: 'فوق 3,000', ask: 'السعر عند الطلب' },
+      both: 'إعلان + UGC', lic: 'رخصة موثوق', from: 'يبدأ من', sar: 'ر.س', ask: 'السعر عند الطلب',
+      add: 'أضف لقائمتي', inList: 'في قائمتك', more: 'اعرض الباقين ({n})', none: 'ما فيه أحد بهالفلاتر.', clear: 'رجع كل الفلاتر',
+      listT: 'قائمتك', listP: 'اللي اخترتهم يوصلون لجودي في رسالة وحدة.', empty: 'ما اخترت أحد للحين. اضغط «أضف لقائمتي» عند اللي يناسبك.',
+      sum: 'مجموع الأسعار تبدأ من', send: 'أرسل القائمة لجودي واتساب', toBrief: 'أضفهم لبريف إعلانك',
+      msgT: 'الرسالة اللي توصل جودي', msgEmpty: 'تطلع هنا الرسالة بأسماء اللي تختارهم.',
+      note: 'أرقام صناع المحتوى ما نعرضها. جودي هي اللي تتواصل معهم وتتابع الإعلان لين ينزل.',
+      rm: 'شيل {n} من القائمة', barN: 'اخترت {n}', barBtn: 'أرسلهم لجودي',
+      waHi: 'السلام عليكم، أبي أعلن مع:', waStore: 'متجري:', waProd: 'المنتج:', waEnd: 'وصلتكم من دليل صناع المحتوى في موقعكم.',
+      liveAdd: 'انضاف {n} لقائمتك', liveRm: 'انشال {n} من قائمتك', liveBrief: 'انضافوا لبريفك. كمل بيانات متجرك ومنتجك.',
+      soonTag: 'قريبا', soonT: 'دليل صناع المحتوى والمشاهير', soonP: 'نجمع صناع محتوى ومشاهير يشتغلون مع متاجر سلة. قريب تختار منهم هنا وترسل القائمة لجودي مرة وحدة.', soonBtn: 'أنت صانع محتوى؟ سجل بياناتك' },
     live: { step: 'الخطوة {n}: {t}', added: 'انضاف {n}', removed: 'انحذف', door: 'انفتح: {t}' }
   };
 })();
@@ -1608,6 +1622,20 @@ window.JT_I18N.en = {
       send: 'Send my details', sending: 'Sending…', orWa: 'Or send on WhatsApp', done: 'We got your details. We will review them and contact you on WhatsApp.', fail: 'It did not go through. Try again or send it on WhatsApp.',
       waIntro: 'Hi Judy, I want to sign up as a creator:' },
     nextT: 'No time for influencers? Let Judy make a UGC video for your product', nextP: 'An AI UGC video from your product photos, or real filming after you send the product. We write the script, and you get it in social sizes within two days of receiving what we need.', nextBtn: 'Browse the UGC video service', nextWa: 'Hi Judy, I want a UGC video for my product',
+    dir: { aria: 'Creator directory', t: 'Pick creators for your ad and send the list to Judy in one go',
+      lead: 'Add the ones that fit your store to your list, and one tap sends it to Judy Marketing on WhatsApp. We come back with final prices and dates, and coordinate with them for you.',
+      pfL: 'Platform', fL: 'Field', priceL: 'Price', workL: 'Work type', allPf: 'All platforms', allF: 'All', all: 'All',
+      price: { b1: 'Under 1,000', b2: '1,000 to 3,000', b3: 'Over 3,000', ask: 'Price on request' },
+      both: 'Ad + UGC', lic: 'Mawthooq licence', from: 'From', sar: 'SAR', ask: 'Price on request',
+      add: 'Add to my list', inList: 'In your list', more: 'Show the rest ({n})', none: 'No one matches these filters.', clear: 'Clear all filters',
+      listT: 'Your list', listP: 'Everyone you pick reaches Judy in one message.', empty: 'No one picked yet. Tap «Add to my list» on the ones that fit.',
+      sum: 'Prices add up from', send: 'Send the list to Judy on WhatsApp', toBrief: 'Add them to your ad brief',
+      msgT: 'The message Judy gets', msgEmpty: 'The message with the names you pick shows here.',
+      note: 'We never show the creators’ numbers. Judy contacts them and follows the ad until it goes live.',
+      rm: 'Remove {n} from the list', barN: '{n} picked', barBtn: 'Send to Judy',
+      waHi: 'Hello, I want to advertise with:', waStore: 'My store:', waProd: 'Product:', waEnd: 'Sent from the creator directory on your site.',
+      liveAdd: '{n} added to your list', liveRm: '{n} removed from your list', liveBrief: 'Added to your brief. Fill in your store and product.',
+      soonTag: 'Soon', soonT: 'Creator and influencer directory', soonP: 'We are gathering creators and influencers who work with Salla stores. Soon you can pick from them here and send the list to Judy in one go.', soonBtn: 'A creator? Sign up' },
     live: { step: 'Step {n}: {t}', added: '{n} added', removed: 'Removed', door: 'Opened: {t}' }
   };
 })();
@@ -1640,6 +1668,8 @@ window.JT_THEMES_DATE = '2026-11-22';
     // Google Form «صناع المحتوى والمشاهير» (Judy account, 29 Nov 2026) -> linked sheet «صناع المحتوى والمشاهير (الردود)», for tool 17 sign-ups
     creatorUrl: window.JT_CREATOR_URL || 'https://docs.google.com/forms/d/e/1FAIpQLSfobg6zLzv9leV4JAuAifIw3UJwBrf0zrI7eM-Oc7QgJd6vcg/formResponse',
     creatorMap: window.JT_CREATOR_MAP || { name: 335397886, wa: 1118644901, platforms: 980066915, field: 1743040491, city: 1460158235, licence: 272572458, work: 858798890, price: 545955891, samples: 1862558430, lang: 6213687 },
+    // tool 17 directory: the published CSV of the sheet tab «الدليل» (approved rows only, no phone numbers). Empty = «قريبا» strip.
+    dirUrl: window.JT_DIR_URL || 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRy67Ln0N-1FMGpl6rebabzDBzewmgC3eCN8T0Y7TlY0BAHzmGHEfhpOdDToe_pHHSvrSwphOlwBEdu/pub?gid=623950979&single=true&output=csv',
     // Google PageSpeed Insights API key: Judy Google Cloud project «judy-merchant-tools», key «judy-tools-pagespeed-2» (24 Nov 2026),
     // restricted to referrer https://judymarketing.com/* and the PSI API only (no billing). The value lives only in the store loader block (publish-work/psi-key.txt -> make-loader.py), never in this public repo.
     psiKey: window.JT_PSI_KEY || '',
@@ -5047,6 +5077,214 @@ window.JT_THEMES_DATE = '2026-11-22';
     } catch (e) { return Promise.resolve(false); }
   }
 
+  /* ---------- the directory (look B «قائمتي», owner's pick 29 Nov 2026) ----------
+     Rows come from the published CSV of the sheet tab «الدليل» (approved rows only, never phone numbers or handles).
+     Columns by position: 0 name | 1 city | 2 fields | 3 work | 4-8 followers snap,tt,ig,yt,x | 9 price from | 10 Mawthooq | 11 show.
+     The merchant adds several to «قائمتك» and sends the list to Judy on WhatsApp in one message, or drops them into the brief. */
+  var DIR_MIN = 8, DIR_PAGE = 8;
+  var XSVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
+  var SHIELD = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>';
+  function csvRows(txt) {
+    var rows = [], row = [], cell = '', q = false;
+    txt = String(txt || '').replace(/^﻿/, '');
+    for (var i = 0; i < txt.length; i++) {
+      var c = txt[i];
+      if (q) { if (c === '"') { if (txt[i + 1] === '"') { cell += '"'; i++; } else q = false; } else cell += c; }
+      else if (c === '"') q = true;
+      else if (c === ',') { row.push(cell); cell = ''; }
+      else if (c === '\n' || c === '\r') { if (c === '\r' && txt[i + 1] === '\n') i++; row.push(cell); rows.push(row); row = []; cell = ''; }
+      else cell += c;
+    }
+    if (cell || row.length) { row.push(cell); rows.push(row); }
+    return rows;
+  }
+  function digits(s) { return String(s || '').replace(/[٠-٩]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.indexOf(d); }).replace(/[^\d.]/g, ''); }
+  function dirParse(txt) {
+    var arF = (window.JT_I18N && window.JT_I18N.ar && window.JT_I18N.ar.inf.reg.fields) || {};
+    return csvRows(txt).map(function (r) { return r.map(function (x) { return String(x || '').trim(); }); }).filter(function (r) {
+      return r[0] && r[0] !== 'الاسم' && !/^name$/i.test(r[0]) && (!r[11] || /^(نعم|yes|y|1|true)$/i.test(r[11]));
+    }).map(function (r, i) {
+      var fl = r[2].split(/[،,\/]+/).map(function (x) { return x.trim(); }).filter(Boolean).map(function (x) {
+        for (var k in arF) if (arF[k] === x || k === x.toLowerCase()) return k;
+        return 'other';
+      }).filter(function (k, j, a) { return a.indexOf(k) === j; });
+      var w = r[3].toLowerCase(), work = /اثنين|كلها|both|\+/.test(w) ? 'both' : /ugc|تصوير|يو جي/.test(w) ? 'ugc' : 'ad';
+      var pfs = PF.map(function (p, j) { return [p, r[4 + j]]; }).filter(function (p) { return p[1] && p[1] !== '0' && p[1] !== '-'; });
+      var price = parseFloat(digits(r[9]));
+      return { id: r[0] + '|' + i, n: r[0], city: r[1], f: fl.length ? fl : ['other'], w: work, pf: pfs, p: isFinite(price) ? price : null, lic: /^(نعم|yes|y|1|true|موجود|موجودة)/i.test(r[10]), av: i % 4 };
+    });
+  }
+  function fmtN(n) { return Number(n).toLocaleString('en-US'); }
+
+  function makeDir(ctx) {
+    var st = ctx.st, D = T('inf.dir'), SEP = JT.lang === 'ar' ? '، ' : ', ';
+    st.dirPick = st.dirPick || [];
+    var sec = h('section', { class: 'jt-dir', id: 'jt-inf-dir', 'aria-label': D.aria });
+    var all = [], shown = DIR_PAGE, fl = { pf: 'all', f: 'all', p: 'all', w: 'all' };
+    var force = /[?&]jtdir=1\b/.test(location.search);
+
+    function strip() {
+      sec.className = 'jt-dir jt-dir--soon';
+      sec.innerHTML = '';
+      sec.appendChild(h('div', { class: 'jt-dir__soon' }, [
+        h('span', { class: 'jt-tag jt-tag--new', text: D.soonTag }),
+        h('div', { class: 'jt-dir__soonx' }, [h('h2', { class: 'jt-dir__soont', text: D.soonT }), h('p', { class: 'jt-dir__soonp', text: D.soonP })]),
+        JT.btn(D.soonBtn, { kind: 'soft', cls: 'jt-dir__soonb', onclick: function () { if (api.open) api.open('c', true, true); } })
+      ]));
+    }
+    strip();
+    var url = JT.CFG.dirUrl;
+    if (!url) return sec;
+    fetch(url, { credentials: 'omit' }).then(function (r) { if (!r.ok) throw 0; return r.text(); }).then(function (txt) {
+      all = dirParse(txt);
+      if (all.length >= DIR_MIN || (force && all.length)) full();
+    }).catch(function () { });
+
+    function pick(id) { return st.dirPick.indexOf(id) >= 0; }
+    function picked() { return all.filter(function (c) { return pick(c.id); }); }
+    function bucket(p) { return p == null ? 'ask' : p < 1000 ? 'b1' : p <= 3000 ? 'b2' : 'b3'; }
+    function match(c) {
+      return (fl.pf === 'all' || c.pf.some(function (p) { return p[0] === fl.pf; })) && (fl.f === 'all' || c.f.indexOf(fl.f) >= 0) &&
+        (fl.p === 'all' || bucket(c.p) === fl.p) && (fl.w === 'all' || c.w === fl.w || c.w === 'both');
+    }
+    function pfI(p) { return h('i', { class: 'jt-pf jt-pf--' + p, html: JT.svg('pf_' + p), 'aria-hidden': 'true' }); }
+    function money(p) { return p == null ? D.ask : D.from + ' ' + fmtN(p) + ' ' + D.sar; }
+    function waText() {
+      var ps = picked(), s = (st.store || '').trim();
+      return D.waHi + ' ' + ps.map(function (c) { return c.n + ' (' + c.pf.map(function (p) { return T('inf.pf.' + p[0]); }).join(SEP) + ')'; }).join(SEP) + '.' +
+        (s ? '\n' + D.waStore + ' ' + s : '') + ((st.product || '').trim() ? '\n' + D.waProd + ' ' + st.product.trim() : '') + '\n' + D.waEnd;
+    }
+
+    var rowsBox, moreBox, countEl, pickedBox, sumEl, msgEl, btnWa, btnBrief, emptyEl, bar, barT, barS, barBtn, listAside, chipsPf, chipsF;
+    function chipRow(cls, items, key, label) {
+      var box = h('div', { class: 'jt-dir__chips ' + cls, role: 'group', 'aria-label': label });
+      items.forEach(function (it) {
+        var b = h('button', { type: 'button', class: 'jt-chip jt-dir__chip', 'aria-pressed': 'false', 'data-v': it[0] }, [it[2] ? pfI(it[0]) : null, it[1]]);
+        b.addEventListener('click', function () { fl[key] = it[0]; shown = DIR_PAGE; syncFilters(); draw(); });
+        box.appendChild(b);
+      });
+      return box;
+    }
+    function sel(key, label, opts) {
+      var id = 'jt-f-dir-' + key + Math.random().toString(36).slice(2, 6);
+      var s = h('select', { id: id, class: 'jt-in jt-sel' }, opts.map(function (o) { return h('option', { value: o[0], text: o[1] }); }));
+      s.addEventListener('change', function () { fl[key] = s.value; shown = DIR_PAGE; syncFilters(); draw(); });
+      return h('label', { class: 'jt-dir__sel', for: id, 'data-k': key }, [h('span', { class: 'jt-dir__sell', text: label }), s]);
+    }
+    var sels = [];
+    function syncFilters() {
+      [chipsPf, chipsF].forEach(function (box, i) {
+        var k = i ? 'f' : 'pf';
+        [].forEach.call(box.querySelectorAll('button'), function (b) { var on = b.getAttribute('data-v') === fl[k]; b.classList.toggle('jt-dir__on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+      });
+      sels.forEach(function (l) { var s = l.querySelector('select'); s.value = fl[l.getAttribute('data-k')]; });
+    }
+
+    function full() {
+      sec.className = 'jt-dir';
+      sec.innerHTML = '';
+      var fieldsHere = FIELDS.filter(function (k) { return all.some(function (c) { return c.f.indexOf(k) >= 0; }); });
+      var pfsHere = PF.filter(function (p) { return all.some(function (c) { return c.pf.some(function (x) { return x[0] === p; }); }); });
+      var pfOpts = [['all', D.allPf]].concat(pfsHere.map(function (p) { return [p, T('inf.pf.' + p)]; }));
+      var fOpts = [['all', D.allF]].concat(fieldsHere.map(function (k) { return [k, T('inf.reg.fields.' + k)]; }));
+      var pOpts = [['all', D.all]].concat(['b1', 'b2', 'b3', 'ask'].map(function (k) { return [k, D.price[k]]; }));
+      var wOpts = [['all', D.all], ['ad', T('inf.reg.works.ad')], ['ugc', T('inf.reg.works.ugc')]];
+      chipsPf = chipRow('jt-dir__pfs', pfOpts.map(function (o) { return [o[0], o[1], o[0] !== 'all']; }), 'pf', D.pfL);
+      chipsF = chipRow('jt-dir__fs', fOpts, 'f', D.fL);
+      var sPrice = sel('p', D.priceL, pOpts), sWork = sel('w', D.workL, wOpts);
+      var mPf = sel('pf', D.pfL, pfOpts), mF = sel('f', D.fL, fOpts), mPrice = sel('p', D.priceL, pOpts);
+      sels = [sPrice, sWork, mPf, mF, mPrice];
+      var filtersD = h('div', { class: 'jt-dir__filters' }, [chipsPf, h('div', { class: 'jt-dir__row2' }, [chipsF]), h('div', { class: 'jt-dir__row3' }, [sPrice, sWork])]);
+      var filtersM = h('div', { class: 'jt-dir__filtersm' }, [mPf, mF, mPrice]);
+      rowsBox = h('ul', { class: 'jt-dir__rows' });
+      moreBox = h('div', { class: 'jt-dir__more' });
+      countEl = h('b', { class: 'jt-dir__count jt-num' });
+      pickedBox = h('ul', { class: 'jt-dir__picked' });
+      emptyEl = h('p', { class: 'jt-dir__empty', text: D.empty });
+      sumEl = h('p', { class: 'jt-dir__sum' });
+      msgEl = h('p', { class: 'jt-dir__msg' });
+      btnWa = JT.btn(D.send, { kind: 'gold', icon: 'wa', cls: 'jt-dir__send', href: '#', blank: true });
+      btnWa.addEventListener('click', function (e) { if (!picked().length) { e.preventDefault(); return; } btnWa.setAttribute('href', JT.waUrl(waText())); JT.track('dir_wa', 'inf'); });
+      btnBrief = JT.btn(D.toBrief, { kind: 'ghost', cls: 'jt-dir__brief', onclick: function () { ctx.toBrief(picked()); JT.track('dir_brief', 'inf'); } });
+      listAside = h('aside', { class: 'jt-dir__list', id: 'jt-dir-list', 'aria-label': D.listT }, [
+        h('h3', { class: 'jt-dir__lt' }, [D.listT, countEl]),
+        h('p', { class: 'jt-dir__lp', text: D.listP }),
+        emptyEl, pickedBox, sumEl,
+        h('div', { class: 'jt-dir__btns' }, [btnWa, btnBrief]),
+        h('div', { class: 'jt-dir__msgw' }, [h('b', { text: D.msgT }), msgEl]),
+        h('p', { class: 'jt-dir__note', text: D.note })
+      ]);
+      barT = h('b', { class: 'jt-num' }); barS = h('small');
+      barBtn = JT.btn(D.barBtn, { kind: 'gold', cls: 'jt-btn--s', href: '#', blank: true });
+      barBtn.addEventListener('click', function () { barBtn.setAttribute('href', JT.waUrl(waText())); JT.track('dir_wa', 'inf'); });
+      var barTxt = h('button', { type: 'button', class: 'jt-dir__bart', 'aria-controls': 'jt-dir-list' }, [barT, barS]);
+      barTxt.addEventListener('click', function () { listAside.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' }); });
+      bar = h('div', { class: 'jt-dir__bar jt-dir__bar--off' }, [barTxt, barBtn]);
+
+      sec.appendChild(h('div', { class: 'jt-dir__head' }, [h('h2', { class: 'jt-h2 jt-dir__t', text: D.t }), h('p', { class: 'jt-dir__lead', text: D.lead })]));
+      sec.appendChild(h('div', { class: 'jt-dir__lay' }, [h('div', { class: 'jt-dir__main' }, [filtersD, filtersM, rowsBox, moreBox]), listAside]));
+      sec.appendChild(bar);
+      if ('IntersectionObserver' in window) {
+        new IntersectionObserver(function (es) { es.forEach(function (e) { sec.classList.toggle('jt-dir--in', e.isIntersecting); }); }, { rootMargin: '-20% 0px -30% 0px' }).observe(sec);
+        new IntersectionObserver(function (es) { es.forEach(function (e) { sec.classList.toggle('jt-dir--listin', e.isIntersecting); }); }, { rootMargin: '0px 0px -25% 0px' }).observe(listAside);
+      }
+      syncFilters(); draw(); drawList();
+    }
+
+    function row(c) {
+      var on = pick(c.id);
+      var btn = h('button', { type: 'button', class: 'jt-btn jt-btn--s jt-dir__add ' + (on ? 'jt-dir__add--on' : 'jt-btn--soft'), 'aria-pressed': on ? 'true' : 'false', 'aria-label': (on ? D.inList : D.add) + ': ' + c.n },
+        [h('span', { class: 'jt-ic', html: JT.svg(on ? 'check' : 'plus'), 'aria-hidden': 'true' }), h('span', { class: 'jt-bl', text: on ? D.inList : D.add })]);
+      btn.addEventListener('click', function () {
+        var i = st.dirPick.indexOf(c.id);
+        if (i >= 0) st.dirPick.splice(i, 1); else { st.dirPick.push(c.id); JT.track('dir_add', 'inf'); }
+        ctx.save(); draw(); drawList();
+        JT.announce(i >= 0 ? D.liveRm.replace('{n}', c.n) : D.liveAdd.replace('{n}', c.n));
+        var nb = rowsBox.querySelector('[data-id="' + c.id.replace(/"/g, '') + '"] .jt-dir__add'); if (nb) nb.focus();
+      });
+      var tags = c.f.map(function (k) { return h('span', { class: 'jt-tag jt-dir__tag', text: T('inf.reg.fields.' + k) }); });
+      if (c.w !== 'ad') tags.push(h('span', { class: 'jt-tag jt-dir__tag jt-dir__tag--ugc', text: c.w === 'ugc' ? 'UGC' : D.both }));
+      if (c.lic) tags.push(h('span', { class: 'jt-tag jt-dir__tag jt-dir__tag--lic' }, [h('span', { class: 'jt-ic', html: SHIELD, 'aria-hidden': 'true' }), D.lic]));
+      return h('li', { class: 'jt-dir__r' + (on ? ' jt-dir__r--on' : ''), 'data-id': c.id.replace(/"/g, '') }, [
+        h('span', { class: 'jt-dir__av jt-dir__av--' + c.av, text: c.n.charAt(0), 'aria-hidden': 'true' }),
+        h('div', { class: 'jt-dir__who' }, [h('h3', { class: 'jt-dir__n' }, [c.n, c.city ? h('span', { class: 'jt-dir__city', text: ' · ' + c.city }) : null]), h('div', { class: 'jt-dir__tags' }, tags)]),
+        h('ul', { class: 'jt-dir__pf', 'aria-label': D.pfL }, c.pf.map(function (p) { return h('li', {}, [pfI(p[0]), h('span', { class: 'jt-sr-only', text: T('inf.pf.' + p[0]) + ': ' }), h('b', { class: 'jt-num', text: p[1] })]); })),
+        h('p', { class: 'jt-dir__price' }, c.p == null ? [h('span', { class: 'jt-dir__pa', text: D.ask })] : [h('span', { class: 'jt-dir__pl', text: D.from }), h('b', { class: 'jt-num' }, [fmtN(c.p) + ' ', h('small', { text: D.sar })])]),
+        h('div', { class: 'jt-dir__act' }, [btn])
+      ]);
+    }
+    function draw() {
+      var list = all.filter(match);
+      rowsBox.innerHTML = '';
+      if (!list.length) rowsBox.appendChild(h('li', { class: 'jt-dir__none' }, [D.none + ' ', h('button', { type: 'button', class: 'jt-dir__clear', text: D.clear, onclick: function () { fl = { pf: 'all', f: 'all', p: 'all', w: 'all' }; syncFilters(); draw(); } })]));
+      list.slice(0, shown).forEach(function (c) { rowsBox.appendChild(row(c)); });
+      moreBox.innerHTML = '';
+      if (list.length > shown) moreBox.appendChild(h('button', { type: 'button', class: 'jt-dir__morebtn', text: D.more.replace('{n}', list.length - shown), onclick: function () { shown += DIR_PAGE * 2; draw(); } }));
+    }
+    function drawList() {
+      var ps = picked();
+      countEl.textContent = String(ps.length);
+      emptyEl.hidden = !!ps.length; pickedBox.hidden = !ps.length; sumEl.hidden = !ps.length;
+      btnWa.classList.toggle('jt-dir__dis', !ps.length); btnWa.setAttribute('aria-disabled', ps.length ? 'false' : 'true');
+      btnBrief.disabled = !ps.length;
+      pickedBox.innerHTML = '';
+      ps.forEach(function (c) {
+        var rm = h('button', { type: 'button', class: 'jt-dir__rm', html: XSVG, 'aria-label': D.rm.replace('{n}', c.n) });
+        rm.addEventListener('click', function () { st.dirPick.splice(st.dirPick.indexOf(c.id), 1); ctx.save(); draw(); drawList(); JT.announce(D.liveRm.replace('{n}', c.n)); var f = listAside.querySelector('.jt-dir__rm') || btnWa; f.focus(); });
+        pickedBox.appendChild(h('li', { class: 'jt-dir__pk' }, [h('span', { class: 'jt-dir__av jt-dir__av--' + c.av, text: c.n.charAt(0), 'aria-hidden': 'true' }),
+          h('div', {}, [h('p', { class: 'jt-dir__pkn', text: c.n }), h('p', { class: 'jt-dir__pkm', text: c.pf.map(function (p) { return T('inf.pf.' + p[0]); }).join(SEP) + ' · ' + money(c.p) })]), rm]));
+      });
+      var priced = ps.filter(function (c) { return c.p != null; });
+      sumEl.innerHTML = '';
+      sumEl.appendChild(h('span', { text: D.sum })); sumEl.appendChild(h('b', { class: 'jt-num', text: priced.length ? fmtN(priced.reduce(function (a, c) { return a + c.p; }, 0)) + ' ' + D.sar : D.ask }));
+      msgEl.textContent = ps.length ? waText() : D.msgEmpty;
+      barT.textContent = D.barN.replace('{n}', ps.length);
+      barS.textContent = ps.map(function (c) { return c.n; }).join(SEP);
+      bar.classList.toggle('jt-dir__bar--off', !ps.length);
+    }
+    return sec;
+  }
+
   var api = {};
 
   JT.tools.inf = {
@@ -5080,6 +5318,7 @@ window.JT_THEMES_DATE = '2026-11-22';
         ])
       ]);
     },
+    after: function (root) { if (JT.tools.fit && JT.tools.fit.after) JT.tools.fit.after(root); },
     render: function (el) {
       var st = JT.store.get('inf') || {};
       st.say = st.say || ['', '', '']; st.types = st.types || ['story', 'reel']; st.offer = st.offer || 'pct'; st.rights = st.rights || 'no';
@@ -5378,6 +5617,19 @@ window.JT_THEMES_DATE = '2026-11-22';
       ]);
 
       el.appendChild(mPanel); el.appendChild(cPanel);
+      // the directory: chosen creators go to Judy on WhatsApp, or into step 3 of the brief
+      el.appendChild(makeDir({ st: st, save: save, toBrief: function (ps) {
+        var have = st.cr.filter(function (c) { return c.n && c.n.trim(); });
+        ps.forEach(function (c) {
+          if (have.length >= MAX || have.some(function (x) { return x.n.trim() === c.n; })) return;
+          have.push({ n: c.n, pf: (c.pf[0] && c.pf[0][0]) || 'snap', code: '' });
+        });
+        st.cr = have.length ? have : [{ n: '', pf: 'snap', code: '' }];
+        save(); drawRows();
+        if (api.open) api.open('m', true);
+        JT.announce(T('inf.dir.liveBrief'));
+        go(3);
+      } }));
       el.appendChild(JT.nextStep({ title: T('inf.nextT'), text: T('inf.nextP'), btn: T('inf.nextBtn'), svc: 'ugc', href: JT.prod('ugc'), wa: T('inf.nextWa') }));
 
       /* ===== doors ===== */
