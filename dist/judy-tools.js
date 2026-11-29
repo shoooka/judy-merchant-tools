@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-11-28T10:49 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-11-29T00:48 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -1842,8 +1842,31 @@ window.JT_THEMES_DATE = '2026-11-22';
     row.classList.add('jt-hidden-host');
     document.body.classList.add('jt-page');
     mounted = app; sig = now;
+    try { watch(app, key); } catch (e) {}
   }
   JT.mount = mount;
+  /* ---------- usage counter: Clarity custom events (+ GA4 event when gtag is there). Only the tool key and the action, never what the visitor typed ---------- */
+  JT.track = function (action, key) {
+    key = key || JT.key || 'x';
+    try { if (typeof window.clarity === 'function') { window.clarity('event', 'jt_' + action + '_' + key); window.clarity('set', 'jt_tool', key); } } catch (e) {}
+    try { if (typeof window.gtag === 'function') window.gtag('event', 'jt_tool', { jt_tool: key, jt_action: action }); } catch (e) {}
+  };
+  function watch(app, key) {
+    var done = {};
+    function once(a) { if (done[a]) return; done[a] = 1; JT.track(a, key); }
+    once('open');
+    app.addEventListener('input', function () { once('use'); }, true);
+    app.addEventListener('change', function () { once('use'); }, true);
+    app.addEventListener('click', function (e) {
+      var el = e.target && e.target.closest ? e.target.closest('a,button') : null;
+      if (!el) return;
+      var href = el.getAttribute('href') || '';
+      if (/wa\.me|whatsapp/i.test(href)) once('whatsapp');
+      else if (/\/p\d+(?:[/?#]|$)/.test(href)) once('service');
+      else if (/page-\d+/.test(href)) once('next_tool');
+      else if (el.tagName === 'BUTTON') once('use');
+    }, true);
+  }
   JT.start = function () {
     mount();
     var tries = 0, iv = setInterval(function () { mount(); if (++tries > 40) clearInterval(iv); }, 400);
