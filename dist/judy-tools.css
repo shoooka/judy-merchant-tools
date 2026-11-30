@@ -1335,6 +1335,13 @@ body.jt-page #main-content > .container { max-width: none !important; padding-le
 #jt-app .jt-dir__tag--ugc { background: var(--goldbg); color: var(--gold-d); }
 #jt-app .jt-dir__tag--lic { background: var(--okbg); color: var(--ok); gap: 4px; }
 #jt-app .jt-dir__tag--lic .jt-ic { width: 14px; height: 14px; }
+/* tool 17: creator photo (letter stays under it as the fallback) + «تعاملت مع جودي ماركتينج» */
+#jt-app .jt-dir__av { position: relative; overflow: hidden; }
+#jt-app .jt-dir__avi { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; opacity: 0; transition: opacity .22s cubic-bezier(.23, 1, .32, 1); }
+#jt-app .jt-dir__av--img .jt-dir__avi { opacity: 1; }
+#jt-app .jt-dir__av--img { box-shadow: 0 0 0 1px rgba(25, 23, 68, .08); }
+#jt-app .jt-dir__tag--jm { background: var(--navy); color: #fff; gap: 4px; }
+#jt-app .jt-dir__tag--jm .jt-ic { width: 13px; height: 13px; }
 #jt-app .jt-dir__pf { display: grid; gap: 6px; }
 #jt-app .jt-dir__pf li { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--navy); }
 #jt-app .jt-dir__pf .jt-pf { width: 26px; height: 26px; border-radius: 8px; }

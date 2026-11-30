@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-11-29T02:45 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-11-30T01:32 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -1548,7 +1548,7 @@ window.JT_I18N.en = {
       lead: 'أضف اللي يناسب متجرك لقائمتك، وبضغطة توصل القائمة لجودي ماركتينج على الواتساب. نرجع لك بالأسعار النهائية والمواعيد، وننسق معهم بدالك.',
       pfL: 'المنصة', fL: 'المجال', priceL: 'السعر', workL: 'نوع الشغل', allPf: 'كل المنصات', allF: 'الكل', all: 'الكل',
       price: { b1: 'أقل من 1,000', b2: 'من 1,000 إلى 3,000', b3: 'فوق 3,000', ask: 'السعر عند الطلب' },
-      both: 'إعلان + UGC', lic: 'رخصة موثوق', from: 'يبدأ من', sar: 'ر.س', ask: 'السعر عند الطلب',
+      both: 'إعلان + UGC', lic: 'رخصة موثوق', worked: 'تعاملت مع جودي ماركتينج', from: 'يبدأ من', sar: 'ر.س', ask: 'السعر عند الطلب',
       add: 'أضف لقائمتي', inList: 'في قائمتك', more: 'اعرض الباقين ({n})', none: 'ما فيه أحد بهالفلاتر.', clear: 'رجع كل الفلاتر',
       listT: 'قائمتك', listP: 'اللي اخترتهم يوصلون لجودي في رسالة وحدة.', empty: 'ما اخترت أحد للحين. اضغط «أضف لقائمتي» عند اللي يناسبك.',
       sum: 'مجموع الأسعار تبدأ من', send: 'أرسل القائمة لجودي واتساب', toBrief: 'أضفهم لبريف إعلانك',
@@ -1626,7 +1626,7 @@ window.JT_I18N.en = {
       lead: 'Add the ones that fit your store to your list, and one tap sends it to Judy Marketing on WhatsApp. We come back with final prices and dates, and coordinate with them for you.',
       pfL: 'Platform', fL: 'Field', priceL: 'Price', workL: 'Work type', allPf: 'All platforms', allF: 'All', all: 'All',
       price: { b1: 'Under 1,000', b2: '1,000 to 3,000', b3: 'Over 3,000', ask: 'Price on request' },
-      both: 'Ad + UGC', lic: 'Mawthooq licence', from: 'From', sar: 'SAR', ask: 'Price on request',
+      both: 'Ad + UGC', lic: 'Mawthooq licence', worked: 'Worked with Judy Marketing', from: 'From', sar: 'SAR', ask: 'Price on request',
       add: 'Add to my list', inList: 'In your list', more: 'Show the rest ({n})', none: 'No one matches these filters.', clear: 'Clear all filters',
       listT: 'Your list', listP: 'Everyone you pick reaches Judy in one message.', empty: 'No one picked yet. Tap «Add to my list» on the ones that fit.',
       sum: 'Prices add up from', send: 'Send the list to Judy on WhatsApp', toBrief: 'Add them to your ad brief',
@@ -1674,6 +1674,8 @@ window.JT_THEMES_DATE = '2026-11-22';
     // restricted to referrer https://judymarketing.com/* and the PSI API only (no billing). The value lives only in the store loader block (publish-work/psi-key.txt -> make-loader.py), never in this public repo.
     psiKey: window.JT_PSI_KEY || '',
     asset: window.JT_ASSET_BASE || 'img/',
+    // tool 17 creator photos: a file name in the sheet column «الصورة» -> this base (branch, not a commit, so a new photo needs only a push + jsDelivr purge, no loader change)
+    creatorImg: window.JT_CREATOR_IMG || 'https://cdn.jsdelivr.net/gh/shoooka/judy-merchant-tools@main/img/creators/',
     // Salla static page id -> tool key. Filled when the pages are created.
     pages: window.JT_PAGES || {},
     // Judy pose per place (file names in the asset folder, .webp)
@@ -5079,7 +5081,7 @@ window.JT_THEMES_DATE = '2026-11-22';
 
   /* ---------- the directory (look B «قائمتي», owner's pick 29 Nov 2026) ----------
      Rows come from the published CSV of the sheet tab «الدليل» (approved rows only, never phone numbers or handles).
-     Columns by position: 0 name | 1 city | 2 fields | 3 work | 4-8 followers snap,tt,ig,yt,x | 9 price from | 10 Mawthooq | 11 show.
+     Columns by position: 0 name | 1 city | 2 fields | 3 work | 4-8 followers snap,tt,ig,yt,x | 9 price from | 10 Mawthooq | 11 show | 12 photo (file name in img/creators/ or an https URL) | 13 worked with Judy.
      The merchant adds several to «قائمتك» and sends the list to Judy on WhatsApp in one message, or drops them into the brief. */
   var DIR_MIN = 8, DIR_PAGE = 8;
   var XSVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>';
@@ -5111,8 +5113,25 @@ window.JT_THEMES_DATE = '2026-11-22';
       var w = r[3].toLowerCase(), work = /اثنين|كلها|both|\+/.test(w) ? 'both' : /ugc|تصوير|يو جي/.test(w) ? 'ugc' : 'ad';
       var pfs = PF.map(function (p, j) { return [p, r[4 + j]]; }).filter(function (p) { return p[1] && p[1] !== '0' && p[1] !== '-'; });
       var price = parseFloat(digits(r[9]));
-      return { id: r[0] + '|' + i, n: r[0], city: r[1], f: fl.length ? fl : ['other'], w: work, pf: pfs, p: isFinite(price) ? price : null, lic: /^(نعم|yes|y|1|true|موجود|موجودة)/i.test(r[10]), av: i % 4 };
-    });
+      var yes = /^(نعم|yes|y|1|true|موجود|موجودة)/i;
+      return { id: r[0] + '|' + i, n: r[0], city: r[1], f: fl.length ? fl : ['other'], w: work, pf: pfs, p: isFinite(price) ? price : null, lic: yes.test(r[10]), av: i % 4, img: dirImg(r[12]), jm: yes.test(r[13] || ''), o: i };
+    }).sort(function (a, b) { return (b.jm - a.jm) || (a.o - b.o); });
+  }
+  function dirImg(v) {
+    v = String(v || '').trim();
+    if (/^https:\/\/[^\s"'<>]+$/i.test(v)) return v;
+    if (/^[\w.-]+\.(webp|jpe?g|png|avif)$/i.test(v)) return JT.CFG.creatorImg + v;
+    return '';
+  }
+  function dirAv(c, size) {
+    var el = h('span', { class: 'jt-dir__av jt-dir__av--' + c.av, 'aria-hidden': 'true' }, [h('span', { class: 'jt-dir__avl', text: c.n.charAt(0) })]);
+    if (c.img) {
+      var im = h('img', { class: 'jt-dir__avi', src: c.img, alt: '', width: size, height: size, loading: 'lazy', decoding: 'async', referrerpolicy: 'no-referrer' });
+      im.addEventListener('load', function () { el.classList.add('jt-dir__av--img'); });
+      im.addEventListener('error', function () { im.remove(); });
+      el.appendChild(im);
+    }
+    return el;
   }
   function fmtN(n) { return Number(n).toLocaleString('en-US'); }
 
@@ -5242,11 +5261,12 @@ window.JT_THEMES_DATE = '2026-11-22';
         JT.announce(i >= 0 ? D.liveRm.replace('{n}', c.n) : D.liveAdd.replace('{n}', c.n));
         var nb = rowsBox.querySelector('[data-id="' + c.id.replace(/"/g, '') + '"] .jt-dir__add'); if (nb) nb.focus();
       });
-      var tags = c.f.map(function (k) { return h('span', { class: 'jt-tag jt-dir__tag', text: T('inf.reg.fields.' + k) }); });
+      var tags = c.jm ? [h('span', { class: 'jt-tag jt-dir__tag jt-dir__tag--jm' }, [h('span', { class: 'jt-ic', html: JT.svg('check'), 'aria-hidden': 'true' }), D.worked])] : [];
+      tags = tags.concat(c.f.map(function (k) { return h('span', { class: 'jt-tag jt-dir__tag', text: T('inf.reg.fields.' + k) }); }));
       if (c.w !== 'ad') tags.push(h('span', { class: 'jt-tag jt-dir__tag jt-dir__tag--ugc', text: c.w === 'ugc' ? 'UGC' : D.both }));
       if (c.lic) tags.push(h('span', { class: 'jt-tag jt-dir__tag jt-dir__tag--lic' }, [h('span', { class: 'jt-ic', html: SHIELD, 'aria-hidden': 'true' }), D.lic]));
       return h('li', { class: 'jt-dir__r' + (on ? ' jt-dir__r--on' : ''), 'data-id': c.id.replace(/"/g, '') }, [
-        h('span', { class: 'jt-dir__av jt-dir__av--' + c.av, text: c.n.charAt(0), 'aria-hidden': 'true' }),
+        dirAv(c, 52),
         h('div', { class: 'jt-dir__who' }, [h('h3', { class: 'jt-dir__n' }, [c.n, c.city ? h('span', { class: 'jt-dir__city', text: ' · ' + c.city }) : null]), h('div', { class: 'jt-dir__tags' }, tags)]),
         h('ul', { class: 'jt-dir__pf', 'aria-label': D.pfL }, c.pf.map(function (p) { return h('li', {}, [pfI(p[0]), h('span', { class: 'jt-sr-only', text: T('inf.pf.' + p[0]) + ': ' }), h('b', { class: 'jt-num', text: p[1] })]); })),
         h('p', { class: 'jt-dir__price' }, c.p == null ? [h('span', { class: 'jt-dir__pa', text: D.ask })] : [h('span', { class: 'jt-dir__pl', text: D.from }), h('b', { class: 'jt-num' }, [fmtN(c.p) + ' ', h('small', { text: D.sar })])]),
@@ -5271,7 +5291,7 @@ window.JT_THEMES_DATE = '2026-11-22';
       ps.forEach(function (c) {
         var rm = h('button', { type: 'button', class: 'jt-dir__rm', html: XSVG, 'aria-label': D.rm.replace('{n}', c.n) });
         rm.addEventListener('click', function () { st.dirPick.splice(st.dirPick.indexOf(c.id), 1); ctx.save(); draw(); drawList(); JT.announce(D.liveRm.replace('{n}', c.n)); var f = listAside.querySelector('.jt-dir__rm') || btnWa; f.focus(); });
-        pickedBox.appendChild(h('li', { class: 'jt-dir__pk' }, [h('span', { class: 'jt-dir__av jt-dir__av--' + c.av, text: c.n.charAt(0), 'aria-hidden': 'true' }),
+        pickedBox.appendChild(h('li', { class: 'jt-dir__pk' }, [dirAv(c, 36),
           h('div', {}, [h('p', { class: 'jt-dir__pkn', text: c.n }), h('p', { class: 'jt-dir__pkm', text: c.pf.map(function (p) { return T('inf.pf.' + p[0]); }).join(SEP) + ' · ' + money(c.p) })]), rm]));
       });
       var priced = ps.filter(function (c) { return c.p != null; });
