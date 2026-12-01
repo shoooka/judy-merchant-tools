@@ -845,6 +845,13 @@ body.jt-page #main-content > .container { max-width: none !important; padding-le
 #jt-app .jt-pol__cks legend { margin-bottom: 8px; }
 #jt-app .jt-pol__cks .jt-cbl { padding: 10px 12px; }
 #jt-app .jt-pol__cks .jt-cbl__t b { font-size: 14px; font-weight: 700; }
+#jt-app .jt-pol__kind { margin-top: 0; }
+#jt-app .jt-pol__kind legend { grid-column: 1 / -1; }
+#jt-app .jt-pol__kind .jt-cbl__box { border-radius: 50%; }
+#jt-app .jt-pol__res .jt-chips { flex-wrap: wrap; }
+#jt-app .jt-pol__rev { margin-top: 10px; }
+#jt-app .jt-pol__how { margin-top: 16px; }
+#jt-app .jt-pol__how p + p { margin-top: 6px; }
 #jt-app .jt-law__q { margin: 0; padding: 14px 16px; background: var(--lav2); border-radius: var(--r3); font-size: 14.5px; line-height: 1.9; }
 #jt-app .jt-law__q p + p { margin-top: 6px; }
 #jt-app .jt-law__s { font-size: 13.5px; color: var(--ink3); margin-top: 10px; }
@@ -859,6 +866,7 @@ body.jt-page #main-content > .container { max-width: none !important; padding-le
 @media (max-width: 760px) {
   #jt-app .jt-pol { padding: 18px 16px; max-height: 480px; }
   #jt-app .jt-pol__cks { grid-template-columns: minmax(0, 1fr); }
+  #jt-app .jt-pol__kind { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   #jt-app .jt-pol__new { padding: 16px; }
   #jt-app .jt-vt td, #jt-app .jt-vt th { padding-inline: 10px; }
 }

@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-11-30T01:32 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-12-01T09:27 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -878,7 +878,7 @@ window.JT_I18N.en = {
     total: 'المجموع', for: 'عرض سعر: {n}', date: 'تاريخ العرض: {d}',
     note: 'الأسعار من متجر جودي ماركتينج بتاريخ {d}. مدة كل خدمة تبدأ من يوم ما توصلنا كل المتطلبات.',
     fail: 'ما قدرنا نجيب الأسعار الحين. جرب بعد شوي أو اكتب لنا واتساب ونرسلها لك.',
-    order: 'اطلب العرض واتساب', share: 'أرسله لشريكك', all: 'تصفح أسعار تصميم متجر سلة 2026',
+    order: 'اطلب العرض واتساب', share: 'أرسله لشريكك', all: 'تصفح أسعار تصميم متجر سلة 2027',
     waHi: 'السلام عليكم، سويت عرض سعر في أدوات التاجر وأبي أبدأ:',
     leadT: 'خذ عرض السعر في ملف PDF', leadP: 'ملف مرتب بشعار جودي فيه الخدمات والأسعار والمدد وتاريخ العرض، ترسله لشريكك أو تحفظه.', leadBtn: 'نزل عرض السعر',
     pdfT: 'عرض سعر من جودي ماركتينج', pdfFoot: 'جودي ماركتينج، نصمم متاجر إلكترونية من 2018 وتخصصنا في سلة.', pdfNote: 'الأسعار مأخوذة من متجر جودي ماركتينج وقت إصدار العرض. مدة كل خدمة تبدأ من يوم ما توصلنا كل المتطلبات.', pdfNext: 'اكتب لنا واتساب ونبدأ لك، أو اطلب الخدمة من متجرنا مباشرة.'
@@ -907,7 +907,7 @@ window.JT_I18N.en = {
     total: 'Total', for: 'Quote for: {n}', date: 'Quote date: {d}',
     note: "Prices are from the Judy Marketing store on {d}. Each service's time starts once we receive everything we need.",
     fail: "We couldn't load the prices right now. Try again shortly, or message us on WhatsApp and we'll send them.",
-    order: 'Order on WhatsApp', share: 'Send to your partner', all: 'Browse Salla store design prices 2026',
+    order: 'Order on WhatsApp', share: 'Send to your partner', all: 'Browse Salla store design prices 2027',
     waHi: 'Hello, I made a price quote with the merchant tools and would like to start:',
     leadT: 'Get the quote as a PDF', leadP: "A neat file with Judy's logo, the services, prices, times and quote date, to send to your partner or keep.", leadBtn: 'Download the quote',
     pdfT: 'Price quote from Judy Marketing', pdfFoot: 'Judy Marketing, designing online stores since 2018 and now specialised in Salla.', pdfNote: "Prices are taken from the Judy Marketing store when the quote was made. Each service's time starts once we receive everything we need.", pdfNext: 'Message us on WhatsApp and we will start, or order the service directly from our store.'
@@ -947,27 +947,36 @@ window.JT_I18N.en = {
     nextT: 'تبي أحد يراجع أسعار متجرك؟', nextP: 'نراجع متجرك مجانا ونقول لك وين تقدر تزيد ربحك: الأسعار والعروض والشحن.', nextBtn: 'اطلب المراجعة المجانية', nextWa: 'السلام عليكم، حسبت ضريبة أسعاري في أداة جودي وأبي مراجعة مجانية لمتجري'
   };
 
-  D.tools.policy = { name: 'سياسات متجرك جاهزة', short: 'سياسة الاسترجاع والشحن والخصوصية باسم متجرك، مبنية على النظام السعودي مع نصه الرسمي', go: 'جهز سياساتك', icon: 'policy', badge: 'new', tags: 'سياسة استرجاع استبدال خصوصية شحن شكاوى نظام التجارة الالكترونية policy privacy return',
-    h1: 'سياسة الاسترجاع والخصوصية لمتجرك', lead: 'جاوب على أسئلة بسيطة، وتطلع لك سياسة الاسترجاع والشحن والخصوصية باسم متجرك، مبنية على نظام التجارة الإلكترونية السعودي ونظام حماية البيانات.', say: 'عميلك يبي يطمن قبل ما يدفع، خلنا نكتبها واضحة', related: ['whatsapp', 'check', 'vat'] };
+  D.tools.policy = { name: 'مولد سياسات متجرك', short: 'سياسة الاسترجاع والاستبدال والشروط والأحكام والخصوصية باسم متجرك وحسب نشاطه، مبنية على النظام السعودي', go: 'جهز سياساتك', icon: 'policy', badge: 'new', tags: 'نموذج سياسة الاسترجاع والاستبدال الشروط والاحكام خصوصية شحن شكاوى نظام التجارة الالكترونية مولد policy privacy return terms generator',
+    h1: 'مولد سياسات متجرك: الاسترجاع والشروط والخصوصية', lead: 'اختر نشاط متجرك وجاوب على أسئلة بسيطة، وتطلع لك سياسة الاسترجاع والاستبدال والشروط والأحكام والخصوصية والشحن باسم متجرك، مبنية على نظام التجارة الإلكترونية السعودي ونظام حماية البيانات.', say: 'عميلك يبي يطمن قبل ما يدفع، خلنا نكتبها واضحة', related: ['whatsapp', 'check', 'vat'] };
   D.policy = {
-    pv: ['سياسة الاسترجاع والاستبدال', 'الشحن والشكاوى', 'سياسة الخصوصية'],
+    pv: ['سياسة الاسترجاع والاستبدال', 'الشروط والأحكام', 'سياسة الخصوصية', 'الشحن والشكاوى'],
     inTitle: 'معلومات متجرك', yourStore: '[اسم المتجر]',
-    s: { ret: 'الاسترجاع والاستبدال', ship: 'الشحن والشكاوى', priv: 'الخصوصية', more: 'بيانات إضافية للمتجر' },
-    f: { store: 'اسم المتجر', link: 'رابط المتجر', email: 'إيميل خدمة العملاء', phone: 'واتساب خدمة العملاء', cr: 'رقم السجل أو وثيقة العمل الحر', vat: 'الرقم الضريبي', city: 'المدينة أو العنوان',
+    s: { ret: 'الاسترجاع والاستبدال', pay: 'الدفع', ship: 'الشحن والشكاوى', priv: 'الخصوصية', more: 'بيانات إضافية للمتجر' },
+    review: 'راجع النص وعدل اللي يختلف في متجرك قبل ما تنشره.',
+    f: { kind: 'وش تبيع في متجرك؟', pay: 'طرق الدفع في متجرك', store: 'اسم المتجر', link: 'رابط المتجر', email: 'إيميل خدمة العملاء', phone: 'واتساب خدمة العملاء', cr: 'رقم السجل أو وثيقة العمل الحر', vat: 'الرقم الضريبي', city: 'المدينة أو العنوان',
       days: 'مدة الاسترجاع', pays: 'مين يدفع شحن الإرجاع؟', exch: 'تستبدل المنتجات؟', refund: 'ترد المبلغ خلال', prep: 'تجهيز الطلب خلال', ship: 'التوصيل خلال', area: 'توصل لوين؟', reply: 'ترد على الشكوى خلال', solve: 'تحل الشكوى خلال', mkt: 'ترسل عروض على الجوال أو الإيميل؟', exc: 'منتجات ما ترجع عندك', tools: 'أدوات قياس مركبة في متجرك' },
     h: { cr: 'اختياري', days: 'النظام يعطي العميل 7 أيام من يوم الاستلام، وتقدر تزيدها.', refund: 'ما لقينا مدة محددة في النظام الساري، فهذا وعد منك لعميلك.' },
     u: { day: 'يوم', hour: 'ساعة' },
     o: { days: { 7: '7 أيام', 14: '14 يوم', 30: '30 يوم' }, pays: { cust: 'العميل', store: 'المتجر' }, exch: { yes: 'نعم', no: 'لا' }, area: { ksa: 'السعودية', gcc: 'الخليج', world: 'كل العالم' }, mkt: { yes: 'نعم', no: 'لا' } },
     c: {
+      kind: { clothes: 'ملابس وعبايات وأحذية', beauty: 'عطور وتجميل وعناية', elec: 'إلكترونيات وجوالات', food: 'أطعمة وحلويات وقهوة', digital: 'منتجات رقمية ودورات', services: 'خدمات', gifts: 'هدايا ومنتجات مخصصة', other: 'منتجات متنوعة' },
+      pay: { mada: 'مدى', card: 'فيزا وماستركارد', apple: 'Apple Pay', stc: 'STC Pay', tabby: 'تابي', tamara: 'تمارا', bank: 'تحويل بنكي', cod: 'الدفع عند الاستلام' },
       exc: { custom: 'منتجات تصنع حسب طلب العميل', fresh: 'منتجات سريعة التلف', health: 'منتجات ما تنباع ثانية لأسباب صحية', digital: 'برامج وملفات تتحمل من الإنترنت', books: 'كتب ومجلات', media: 'أقراص وبرامج استخدمت', mixed: 'منتجات اندمجت وما ترجع لحالتها', gold: 'ذهب وفضة وسعرها متقلب' },
       tools: { ga: 'قوقل أناليتكس', snap: 'بكسل سناب شات', tiktok: 'بكسل تيك توك', meta: 'بكسل ميتا (انستقرام وفيسبوك)', gads: 'إعلانات قوقل' }
     },
-    tabsAria: 'السياسات', tab: { ret: 'الاسترجاع والاستبدال', ship: 'الشحن والشكاوى', priv: 'الخصوصية' },
+    tabsAria: 'السياسات', tab: { ret: 'الاسترجاع والاستبدال', terms: 'الشروط والأحكام', priv: 'الخصوصية', ship: 'الشحن والشكاوى' },
     copy: 'انسخ السياسة', word: 'نزل الكل ملف وورد', shareL: 'سياسات متجر {n} جاهزة', read: 'قريناه من المصدر الرسمي بتاريخ {d}.', src: 'افتح المصدر الرسمي',
-    law: { a13: 'نص النظام: استرجاع خلال 7 أيام (المادة 13 من نظام التجارة الإلكترونية)', r11: 'نص اللائحة: منتجات ما ترجع (من المادة 11 من اللائحة التنفيذية)', a14: 'نص النظام: التأخر في التوصيل (المادة 14 من نظام التجارة الإلكترونية)', p12: 'نص النظام: وش لازم يكون في سياسة الخصوصية (المادة 12 من نظام حماية البيانات الشخصية)', a5: 'نص النظام: استخدام بيانات العميل (المادة 5 من نظام التجارة الإلكترونية)' },
-    howT: 'وين أحط السياسات في سلة؟', how: ['انسخ السياسة من هنا.', 'من لوحة سلة افتح «الصفحات»، واختر صفحة السياسة أو أضف صفحة جديدة.', 'الصق النص واحفظ، وتأكد إن الصفحة ظاهرة في أسفل المتجر.', 'كرر نفس الشي للشحن والشكاوى وللخصوصية.'],
+    law: { a7: 'نص النظام: وش لازم يعرفه العميل قبل الطلب (المادة 7 من نظام التجارة الإلكترونية)', r7: 'نص اللائحة: بيانات العقد وشروطه (من المادة 7 من اللائحة التنفيذية)', a13: 'نص النظام: استرجاع خلال 7 أيام (المادة 13 من نظام التجارة الإلكترونية)', r11: 'نص اللائحة: منتجات ما ترجع (من المادة 11 من اللائحة التنفيذية)', a14: 'نص النظام: التأخر في التوصيل (المادة 14 من نظام التجارة الإلكترونية)', p12: 'نص النظام: وش لازم يكون في سياسة الخصوصية (المادة 12 من نظام حماية البيانات الشخصية)', a5: 'نص النظام: استخدام بيانات العميل (المادة 5 من نظام التجارة الإلكترونية)' },
+    howT: { ret: 'كيف أحط سياسة الاسترجاع في سلة؟', terms: 'كيف أحط الشروط والأحكام في سلة؟', priv: 'كيف أحط سياسة الخصوصية في سلة؟', ship: 'كيف أحط سياسة الشحن في سلة؟' },
+    how: {
+      ret: ['اضغط «انسخ السياسة».', 'من لوحة سلة: «المتجر وقنوات البيع»، ثم «الصفحات التعريفية»، ثم «صفحة جديدة».', 'اكتب العنوان، واختر نوع الصفحة: سياسة الاستبدال والاسترجاع. سلة تحط لك نموذج أولي، امسحه والصق نصك مكانه.', 'فعل «عرض رابط الصفحة في أسفل الموقع» واضغط «إنشاء الصفحة».'],
+      terms: ['اضغط «انسخ السياسة».', 'من لوحة سلة: «المتجر وقنوات البيع»، ثم «الصفحات التعريفية»، ثم «صفحة جديدة».', 'سم الصفحة «الشروط والأحكام»، واختر نوع الصفحة العامة، والصق النص.', 'فعل «عرض رابط الصفحة في أسفل الموقع» واضغط «إنشاء الصفحة».', 'تبي عميلك يقرها قبل الطلب؟ من «إعدادات المتجر»، ثم «خيارات المتجر»، ثم «خيارات الطلبات»، فعل الإقرار قبل إرسال الطلب وحط فيه رابط الصفحة.'],
+      priv: ['اضغط «انسخ السياسة».', 'من لوحة سلة: «المتجر وقنوات البيع»، ثم «الصفحات التعريفية»، ثم «صفحة جديدة».', 'اكتب العنوان، واختر نوع الصفحة: سياسة الاستخدام والخصوصية. امسح النموذج الأولي والصق نصك مكانه.', 'فعل «عرض رابط الصفحة في أسفل الموقع» واضغط «إنشاء الصفحة».'],
+      ship: ['اضغط «انسخ السياسة».', 'من لوحة سلة: «المتجر وقنوات البيع»، ثم «الصفحات التعريفية»، ثم «صفحة جديدة».', 'سم الصفحة «الشحن والتوصيل»، واختر نوع الصفحة العامة، والصق النص.', 'فعل «عرض رابط الصفحة في أسفل الموقع» واضغط «إنشاء الصفحة».']
+    },
     newT: 'نظام جديد جاي: نظام حماية المستهلك', newP: 'مجلس الوزراء وافق عليه يوم 10 نوفمبر 2026، ويبدأ بعد 180 يوم من نشره في الجريدة الرسمية، ويحل محل نظام التجارة الإلكترونية. شرح وزارة التجارة يقول إن المتجر يرد المبلغ خلال 14 يوم من إبلاغه بالفسخ. هذه السياسات مبنية على النظام الساري بتاريخ 24 نوفمبر 2026، ونحدثها إذا بدأ الجديد.', newA: 'افتح أسئلة وزارة التجارة عن النظام الجديد',
-    leadT: 'خذ السياسات الثلاث في ملف PDF', leadP: 'ملف مرتب فيه سياسة الاسترجاع والشحن والخصوصية باسم متجرك، تحفظه عندك.', leadBtn: 'نزل السياسات', pdfT: 'سياسات المتجر', pdfFoot: 'جهزت بأدوات جودي ماركتينج المجانية، مبنية على النظام الساري بتاريخ 24 نوفمبر 2026.', pdfRes: 'السياسات',
+    leadT: 'خذ السياسات الأربع في ملف PDF', leadP: 'ملف مرتب فيه سياسة الاسترجاع والشروط والأحكام والخصوصية والشحن باسم متجرك، تحفظه عندك.', leadBtn: 'نزل السياسات', pdfT: 'سياسات المتجر', pdfFoot: 'جهزت بأدوات جودي ماركتينج المجانية، مبنية على النظام الساري بتاريخ 24 نوفمبر 2026.', pdfRes: 'السياسات',
     nextT: 'تبي جودي تضيفها في متجرك؟', nextP: 'نضيف السياسات في متجرك، ونربط الواتساب، ونحلل متجرك، في باقة وحدة.', nextBtn: 'تصفح باقة الخدمات الأساسية', nextWa: 'السلام عليكم، جهزت سياسات متجري في أداة جودي وأبي تضيفونها في المتجر',
 
     /* the three documents, in plain formal Arabic (they are read by shoppers as the store's policy) */
@@ -978,15 +987,19 @@ window.JT_I18N.en = {
       function hr(n) { n = Number(n); return n === 1 ? 'ساعة واحدة' : n === 2 ? 'ساعتين' : n <= 10 ? n + ' ساعات' : n + ' ساعة'; }
       var EX = { custom: 'المنتجات المصنعة أو المصممة بناء على طلب العميل أو وفق مواصفات حددها، إلا إذا كانت معيبة أو غير مطابقة للمتفق عليه.', fresh: 'المنتجات المعرضة للتلف خلال مدة الاسترجاع.', health: 'المنتجات التي لا يمكن إعادة بيعها لأسباب صحية.', digital: 'برامج وملفات التحميل عبر الإنترنت، إلا إذا كان بها عيب يمنع إتمام التحميل أو كانت غير مطابقة لما اتفق عليه.', books: 'الصحف والمجلات والمنشورات والكتب.', media: 'أشرطة الفيديو والأسطوانات والأقراص المدمجة والبرامج التي جرى استخدامها.', mixed: 'المنتجات التي تتضمن عدة عناصر تم دمجها ولا يمكن إعادتها إلى حالتها الأصلية.', gold: 'المنتجات التي يتغير سعرها باستمرار بحسب السوق، كالذهب والفضة.' };
       var TL = { ga: 'قوقل أناليتكس', snap: 'سناب شات', tiktok: 'تيك توك', meta: 'ميتا (انستقرام وفيسبوك)', gads: 'إعلانات قوقل' };
+      var KC = { clothes: 'تقبل الملابس والأحذية إذا كانت غير ملبوسة وغير مغسولة، وبملصقاتها وتغليفها الأصلي.', beauty: 'تقبل العطور ومنتجات التجميل والعناية إذا كانت مغلقة بتغليفها الأصلي ولم يفتح ختمها، لأنها بعد فتحها لا يمكن إعادة بيعها لأسباب صحية.', elec: 'تقبل الأجهزة إذا كانت في كرتونها الأصلي مع جميع ملحقاتها ولم تستخدم أو تفعل. أما الأعطال المصنعية فيشملها الضمان الموضح في صفحة المنتج.', food: 'المنتجات الغذائية معرضة للتلف، لذلك لا تسترجع بعد استلامها، إلا إذا وصلت تالفة أو منتهية الصلاحية أو غير مطابقة للطلب، فتبلغنا خلال 24 ساعة من الاستلام مع صورة للمنتج.', digital: 'المنتجات الرقمية من ملفات ودورات واشتراكات لا تسترجع بعد تحميلها أو استخدامها، إلا إذا كان بها عيب يمنع تحميلها أو استخدامها، أو كانت غير مطابقة لوصفها.', services: 'يحق لك إلغاء طلب الخدمة واسترداد المبلغ خلال ' + dayW + ' من تاريخ التعاقد، ما دام تنفيذها لم يبدأ ولم تستفد منها.', gifts: 'المنتجات المخصصة بالاسم أو بالتصميم الذي طلبته لا تسترجع، إلا إذا كان بها عيب أو جاءت مخالفة لما طلبته.' };
+      var PL = { mada: 'مدى', card: 'البطاقات الائتمانية (فيزا وماستركارد)', apple: 'Apple Pay', stc: 'STC Pay', tabby: 'تابي (الدفع بالتقسيط)', tamara: 'تمارا (الدفع بالتقسيط)', bank: 'التحويل البنكي', cod: 'الدفع عند الاستلام' };
+      var phys = v.kind !== 'digital' && v.kind !== 'services';
       var who = [{ p: 'هذه السياسة خاصة بمتجر ' + v.store + (v.link ? ' (' + v.link + ')' : '') + '، وآخر تحديث لها ' + v.date + '.' }];
       var ids = []; if (v.cr) ids.push('السجل التجاري أو وثيقة العمل الحر: ' + v.cr); if (v.vat) ids.push('الرقم الضريبي: ' + v.vat); if (v.city) ids.push('العنوان: ' + v.city);
 
       var ret = [{ t: 'سياسة الاسترجاع' + (v.exch ? ' والاستبدال' : '') }].concat(who).concat([
         { h: 'حقك في الاسترجاع', p: 'يحق لك إرجاع المنتج خلال ' + dayW + ' من تاريخ استلامه، بشرط أنك لم تستخدمه ولم تحصل على منفعة منه، وأن يكون بحالته الأصلية وتغليفه. وفي الخدمات تبدأ المدة من تاريخ التعاقد وقبل الاستفادة من الخدمة.' },
+        KC[v.kind] ? { h: 'شروط خاصة بمنتجاتنا', p: KC[v.kind] } : null,
         { h: 'تكلفة الإرجاع', p: v.pays === 'store' ? 'يتحمل المتجر تكلفة شحن الإرجاع.' : 'يتحمل العميل تكلفة شحن الإرجاع، إلا إذا كان المنتج معيبا أو غير مطابق للطلب، فيتحملها المتجر.' },
         { h: 'خطوات الإرجاع', l: ['تواصل معنا خلال مدة الاسترجاع، واذكر رقم الطلب وسبب الإرجاع.', 'نرسل لك طريقة الإرجاع وعنوانه.', 'نفحص المنتج بعد وصوله، ثم نرد لك المبلغ.'] },
         { h: 'رد المبلغ', p: 'نرد المبلغ خلال ' + d(v.refund) + ' من استلام المنتج المرتجع والتأكد من حالته، وبنفس وسيلة الدفع التي استخدمتها، إلا إذا اتفقنا معك على وسيلة أخرى.' }
-      ]);
+      ]).filter(Boolean);
       if (v.exch) ret.push({ h: 'الاستبدال', p: 'يمكنك استبدال المنتج بمقاس أو لون أو منتج آخر خلال مدة الاسترجاع نفسها إذا كان متوفرا، ونحسب فرق السعر إن وجد.' });
       ret.push({ h: 'المنتج المعيب أو غير المطابق', p: 'إذا وصلك المنتج معيبا أو غير مطابق لما طلبته، تواصل معنا ونستبدله لك أو نرد لك المبلغ كاملا مع تكلفة الشحن. هذه السياسة لا تمس حقك في الضمان.' });
       if (v.exc.length) ret.push({ h: 'منتجات لا تسترجع', l: v.exc.map(function (k) { return EX[k]; }) });
@@ -994,16 +1007,17 @@ window.JT_I18N.en = {
       ret.push({ h: 'التواصل معنا', l: contact });
 
       var AREA = { ksa: 'نوصل إلى جميع مناطق المملكة العربية السعودية.', gcc: 'نوصل إلى المملكة العربية السعودية ودول الخليج.', world: 'نوصل إلى المملكة العربية السعودية وإلى خارجها.' };
-      var ship = [{ t: 'سياسة الشحن والتوصيل والشكاوى' }].concat(who).concat([
-        { h: 'نطاق التوصيل', p: AREA[v.area] },
-        { h: 'مدة التجهيز والتوصيل', p: 'نجهز طلبك خلال ' + d(v.prep) + ' من تأكيده، ويصلك خلال ' + d(v.ship) + ' بعد التجهيز.' },
-        { h: 'تكلفة الشحن', p: 'تظهر لك تكلفة الشحن وإجمالي السعر شاملا الرسوم والضرائب قبل إتمام الدفع.' },
+      var DELIV = v.kind === 'digital' ? [{ h: 'تسليم المنتج', p: 'نرسل المنتج الرقمي إلى بريدك الإلكتروني أو حسابك في المتجر بعد تأكيد الدفع، خلال ' + d(v.prep) + ' كحد أقصى.' }]
+        : v.kind === 'services' ? [{ h: 'تنفيذ الخدمة', p: 'نبدأ تنفيذ الخدمة خلال ' + d(v.prep) + ' من تأكيد الطلب واستلام ما نحتاجه منك، ونسلمها خلال ' + d(v.ship) + ' من بدء التنفيذ، ما لم نتفق معك على موعد آخر.' }]
+        : [{ h: 'نطاق التوصيل', p: AREA[v.area] }, { h: 'مدة التجهيز والتوصيل', p: 'نجهز طلبك خلال ' + d(v.prep) + ' من تأكيده، ويصلك خلال ' + d(v.ship) + ' بعد التجهيز.' }, { h: 'تكلفة الشحن', p: 'تظهر لك تكلفة الشحن وإجمالي السعر شاملا الرسوم والضرائب قبل إتمام الدفع.' }];
+      var ship = [{ t: phys ? 'سياسة الشحن والتوصيل والشكاوى' : 'سياسة التسليم والشكاوى' }].concat(who).concat(DELIV).concat([
         { h: 'التأخر في التوصيل', p: 'إذا توقعنا تأخيرا نبلغك به. وإذا تأخر التسليم أكثر من 15 يوما من تاريخ الطلب أو عن الموعد المتفق عليه، يحق لك فسخ العقد واسترداد ما دفعته، ما لم يكن التأخير بسبب قوة قاهرة.' },
         { h: 'الشكاوى والاقتراحات', p: 'نستقبل شكواك على وسائل التواصل أدناه، ونرد عليها خلال ' + hr(v.reply) + '، ونعمل على حلها خلال ' + d(v.solve) + '.' },
         { h: 'التواصل معنا', l: contact.concat(ids) }
       ]);
 
       var share = ['شركات الشحن: الاسم ورقم الجوال والعنوان، لتوصيل الطلب.', 'بوابات الدفع: لإتمام الدفع. بيانات البطاقة تعالج عند بوابة الدفع.', 'منصة سلة: لأنها المنصة التي يعمل عليها المتجر.'];
+      if (v.pay.indexOf('tabby') >= 0 || v.pay.indexOf('tamara') >= 0) share.push('شركات التقسيط (' + ['tabby', 'tamara'].filter(function (k) { return v.pay.indexOf(k) >= 0; }).map(function (k) { return PL[k].split(' (')[0]; }).join(' و') + '): إذا اخترت الدفع بالتقسيط، للتحقق وإتمام الدفع.');
       if (v.tools.length) share.push('أدوات القياس والإعلان: ' + v.tools.map(function (k) { return TL[k]; }).join('، ') + '. وقد تعالج هذه الأدوات بياناتها خارج المملكة.');
       share.push('الجهات المختصة إذا طلب النظام ذلك.');
       var purpose = ['تنفيذ الطلب وتوصيله وإصدار فاتورته.', 'التواصل معك بخصوص طلبك وخدمة ما بعد البيع.', 'حماية المتجر ومنع الاحتيال.'];
@@ -1024,7 +1038,33 @@ window.JT_I18N.en = {
         { h: 'كيف تمارس حقوقك', p: 'أرسل طلبك على وسائل التواصل أعلاه، ونرد عليك خلال 30 يوما. وإذا لم تكن راضيا عن ردنا، يمكنك التقدم بشكوى إلى الهيئة السعودية للبيانات والذكاء الاصطناعي (سدايا).' },
         { h: 'تحديث السياسة', p: 'إذا غيرنا هذه السياسة ننشر النسخة الجديدة هنا مع تاريخ تحديثها.' }
       ]).filter(Boolean);
-      return { ret: ret, ship: ship, priv: priv };
+
+      // terms and conditions: what Article 7 of the law and Article 7 of the regulation ask the store to tell the customer
+      var payL = v.pay.length ? v.pay.map(function (k) { return PL[k]; }) : ['وسائل الدفع الظاهرة في صفحة إتمام الطلب'];
+      var payP = [];
+      if (v.pay.indexOf('tabby') >= 0 || v.pay.indexOf('tamara') >= 0) payP.push('الدفع بالتقسيط يخضع لشروط الشركة التي تقدم الخدمة.');
+      if (v.pay.indexOf('bank') >= 0) payP.push('في التحويل البنكي نبدأ تجهيز الطلب بعد تأكيد وصول المبلغ.');
+      if (v.pay.indexOf('cod') >= 0) payP.push('إذا كان على الدفع عند الاستلام رسوم، تظهر لك قبل إتمام الطلب.');
+      payP.push('بيانات البطاقات تعالج عند بوابة الدفع، ولا يحتفظ بها المتجر.');
+      var terms = [{ t: 'الشروط والأحكام' }].concat(who).concat([
+        { h: 'التعريفات', l: ['المتجر: متجر ' + v.store + (v.link ? ' على الرابط ' + v.link : '') + '.', 'العميل: كل من يتصفح المتجر أو يشتري منه.', 'الطلب: كل شراء يتم عبر المتجر.'] },
+        { h: 'قبول الشروط', p: 'باستخدامك المتجر أو إتمامك طلبا فيه، فإنك توافق على هذه الشروط وعلى سياسة الاسترجاع والاستبدال وسياسة الخصوصية المنشورة في المتجر.' },
+        { h: 'بيانات المتجر', l: ['اسم المتجر: ' + v.store].concat(contact).concat(ids) },
+        { h: v.kind === 'services' ? 'الخدمات والأسعار' : 'المنتجات والأسعار', p: 'نعرض لكل ' + (v.kind === 'services' ? 'خدمة' : 'منتج') + ' وصفه وخصائصه الأساسية وسعره بالريال السعودي، ويظهر لك إجمالي السعر شاملا الضريبة إن وجدت ورسوم ' + (phys ? 'الشحن' : 'الطلب') + ' قبل إتمام الدفع.' + (phys ? ' وقد تختلف ألوان المنتجات قليلا عن الصور بحسب إعدادات الشاشة.' : '') },
+        { h: 'خطوات الطلب', l: ['تضيف ما تريد إلى السلة.', phys ? 'تدخل عنوان التوصيل وتختار طريقة الشحن والدفع.' : 'تدخل بياناتك وتختار طريقة الدفع.', 'بالضغط على زر إتمام الطلب يعد العقد مبرما، ويلزمك دفع قيمته.', 'تصلك فاتورة الطلب وتفاصيله على جوالك أو بريدك الإلكتروني.'] },
+        { h: 'طرق الدفع', p: 'نقبل الدفع بالطرق الآتية:', l: payL },
+        { p: payP.join(' ') },
+        { h: phys ? 'الشحن والتوصيل' : v.kind === 'digital' ? 'تسليم المنتج' : 'تنفيذ الخدمة', p: phys ? 'نجهز طلبك خلال ' + d(v.prep) + ' من تأكيده، ويصلك خلال ' + d(v.ship) + ' بعد التجهيز. وتفاصيل الشحن والتأخير في سياسة الشحن والتوصيل.' : DELIV[0].p },
+        { h: 'الاسترجاع والاستبدال', p: 'يحق لك فسخ العقد خلال ' + dayW + ' من ' + (v.kind === 'services' ? 'تاريخ التعاقد' : 'تاريخ الاستلام') + ' ما دمت لم تستخدم المنتج أو تستفد من الخدمة، وتكلفة الإرجاع ' + (v.pays === 'store' ? 'على المتجر' : 'عليك إلا إذا كان المنتج معيبا أو غير مطابق') + '. والمنتجات التي لا تسترجع وخطوات الإرجاع موضحة في سياسة الاسترجاع والاستبدال.' },
+        v.kind === 'elec' ? { h: 'الضمان', p: 'تخضع الأجهزة لضمان الوكيل أو الشركة المصنعة بحسب المدة الموضحة في صفحة كل منتج.' } : null,
+        { h: 'تصحيح الأخطاء', l: ['إذا أخطأت في طلبك، أبلغنا خلال 24 ساعة من إرساله ونصححه لك، ما لم تكن استفدت من المنتج أو الخدمة.', 'إذا وقع خطأ غير مقصود منا في سعر أو وصف، نبلغك به قبل ' + (phys ? 'شحن الطلب' : 'تنفيذ الطلب') + '، ولك الخيار بين إكمال الطلب بعد التصحيح أو إلغائه واسترداد ما دفعته.'] },
+        { h: 'الحساب', p: 'أنت مسؤول عن صحة بياناتك والمحافظة على بيانات دخول حسابك، ويمكنك طلب إغلاق حسابك في أي وقت.' },
+        { h: 'استخدام المتجر', l: ['لا يجوز استخدام المتجر في أي غرض مخالف للأنظمة.', 'نصوص المتجر وصوره وشعاره ملك للمتجر، ولا يجوز نسخها أو استخدامها دون إذن.', 'لكل عرض أو كوبون شروطه ومدته الموضحة معه.'] },
+        { h: 'الشكاوى', p: 'نستقبل شكواك على وسائل التواصل أعلاه، ونرد عليها خلال ' + hr(v.reply) + '.' },
+        { h: 'النظام المطبق', p: 'تخضع هذه الشروط لأنظمة المملكة العربية السعودية، ومنها نظام التجارة الإلكترونية ولائحته التنفيذية.' },
+        { h: 'تحديث الشروط', p: 'إذا عدلنا هذه الشروط ننشر النسخة الجديدة هنا مع تاريخ تحديثها، ولا تسري التعديلات على الطلبات التي تمت قبلها.' }
+      ]).filter(Boolean);
+      return { ret: ret, terms: terms, priv: priv, ship: ship };
     }
   };
 
@@ -1068,27 +1108,36 @@ window.JT_I18N.en = {
     nextT: 'Want someone to review your store prices?', nextP: 'We review your store for free and tell you where you can earn more: prices, offers and shipping.', nextBtn: 'Ask for the free review', nextWa: 'Hello, I worked out my VAT prices with the Judy tool and would like a free store review'
   };
 
-  D.tools.policy = { name: 'Your store policies, ready', short: 'Return, shipping and privacy policies in your store name, based on Saudi law with its official text', go: 'Prepare your policies', icon: 'policy', badge: 'new', tags: 'policy return exchange privacy shipping complaints saudi e-commerce law',
-    h1: 'Return and privacy policy for your store', lead: 'Answer a few simple questions and get return, shipping and privacy policies in your store name, based on the Saudi E-Commerce Law and the Personal Data Protection Law.', say: "Your customer wants to feel safe before paying. Let's write it clearly", related: ['whatsapp', 'check', 'vat'] };
+  D.tools.policy = { name: 'Store policy generator', short: 'Return and exchange policy, terms and conditions and privacy policy in your store name, fitted to what you sell, based on Saudi law', go: 'Prepare your policies', icon: 'policy', badge: 'new', tags: 'policy generator return exchange refund template terms and conditions privacy shipping complaints saudi e-commerce law',
+    h1: 'Store policy generator: returns, terms and privacy', lead: 'Pick what your store sells, answer a few simple questions and get a return and exchange policy, terms and conditions, a privacy policy and a shipping policy in your store name, based on the Saudi E-Commerce Law and the Personal Data Protection Law.', say: "Your customer wants to feel safe before paying. Let's write it clearly", related: ['whatsapp', 'check', 'vat'] };
   D.policy = {
-    pv: ['Return and exchange policy', 'Shipping and complaints', 'Privacy policy'],
+    pv: ['Return and exchange policy', 'Terms and conditions', 'Privacy policy', 'Shipping and complaints'],
     inTitle: 'Your store details', yourStore: '[Store name]',
-    s: { ret: 'Returns and exchange', ship: 'Shipping and complaints', priv: 'Privacy', more: 'More store details' },
-    f: { store: 'Store name', link: 'Store link', email: 'Customer service email', phone: 'Customer service WhatsApp', cr: 'Commercial registration or freelance document no.', vat: 'VAT number', city: 'City or address',
+    s: { ret: 'Returns and exchange', pay: 'Payment', ship: 'Shipping and complaints', priv: 'Privacy', more: 'More store details' },
+    review: 'Read the text and change anything that differs in your store before you publish it.',
+    f: { kind: 'What does your store sell?', pay: 'Payment methods in your store', store: 'Store name', link: 'Store link', email: 'Customer service email', phone: 'Customer service WhatsApp', cr: 'Commercial registration or freelance document no.', vat: 'VAT number', city: 'City or address',
       days: 'Return period', pays: 'Who pays return shipping?', exch: 'Do you exchange products?', refund: 'Refund within', prep: 'Order prepared within', ship: 'Delivered within', area: 'Where do you deliver?', reply: 'Complaint answered within', solve: 'Complaint solved within', mkt: 'Do you send offers by phone or email?', exc: 'Products you do not take back', tools: 'Tracking tools in your store' },
     h: { cr: 'Optional', days: 'The law gives the customer 7 days from receiving the product. You can offer more.', refund: 'We found no set period in the law in force, so this is your own promise.' },
     u: { day: 'days', hour: 'hours' },
     o: { days: { 7: '7 days', 14: '14 days', 30: '30 days' }, pays: { cust: 'Customer', store: 'Store' }, exch: { yes: 'Yes', no: 'No' }, area: { ksa: 'Saudi Arabia', gcc: 'GCC', world: 'Worldwide' }, mkt: { yes: 'Yes', no: 'No' } },
     c: {
+      kind: { clothes: 'Clothing, abayas and shoes', beauty: 'Perfume, beauty and care', elec: 'Electronics and phones', food: 'Food, sweets and coffee', digital: 'Digital products and courses', services: 'Services', gifts: 'Gifts and custom products', other: 'Mixed products' },
+      pay: { mada: 'mada', card: 'Visa and Mastercard', apple: 'Apple Pay', stc: 'STC Pay', tabby: 'Tabby', tamara: 'Tamara', bank: 'Bank transfer', cod: 'Cash on delivery' },
       exc: { custom: 'Products made to the customer\'s order', fresh: 'Perishable products', health: 'Products that cannot be resold for health reasons', digital: 'Downloaded software and files', books: 'Books and magazines', media: 'Discs and software already used', mixed: 'Products mixed so they cannot be restored', gold: 'Gold, silver and market-priced goods' },
       tools: { ga: 'Google Analytics', snap: 'Snapchat pixel', tiktok: 'TikTok pixel', meta: 'Meta pixel (Instagram and Facebook)', gads: 'Google Ads' }
     },
-    tabsAria: 'Policies', tab: { ret: 'Returns', ship: 'Shipping and complaints', priv: 'Privacy' },
+    tabsAria: 'Policies', tab: { ret: 'Returns and exchange', terms: 'Terms and conditions', priv: 'Privacy', ship: 'Shipping and complaints' },
     copy: 'Copy the policy', word: 'Download all as Word', shareL: 'Policies for {n} are ready', read: 'Read from the official source on {d}. The official text is in Arabic.', src: 'Open the official source',
-    law: { a13: 'Official text: 7-day return (Article 13, E-Commerce Law)', r11: 'Official text: products not returned (from Article 11, Executive Regulations)', a14: 'Official text: late delivery (Article 14, E-Commerce Law)', p12: 'Official text: what a privacy policy must include (Article 12, Personal Data Protection Law)', a5: 'Official text: using customer data (Article 5, E-Commerce Law)' },
-    howT: 'Where do I put the policies in Salla?', how: ['Copy the policy from here.', 'In your Salla dashboard open the pages section («الصفحات»), then choose the policy page or add a new one.', 'Paste the text, save, and make sure the page shows in your store footer.', 'Do the same for shipping and complaints, and for privacy.'],
+    law: { a7: 'Official text: what the customer must know before ordering (Article 7, E-Commerce Law)', r7: 'Official text: contract details and terms (from Article 7, Executive Regulations)', a13: 'Official text: 7-day return (Article 13, E-Commerce Law)', r11: 'Official text: products not returned (from Article 11, Executive Regulations)', a14: 'Official text: late delivery (Article 14, E-Commerce Law)', p12: 'Official text: what a privacy policy must include (Article 12, Personal Data Protection Law)', a5: 'Official text: using customer data (Article 5, E-Commerce Law)' },
+    howT: { ret: 'How do I add the return policy in Salla?', terms: 'How do I add the terms and conditions in Salla?', priv: 'How do I add the privacy policy in Salla?', ship: 'How do I add the shipping policy in Salla?' },
+    how: {
+      ret: ['Press «Copy the policy».', 'In the Salla dashboard: «Store and sales channels», then «Info pages», then «New page».', 'Type the title and choose the page type: exchange and return policy. Salla adds a starter text: delete it and paste yours.', 'Turn on «Show page link in the footer» and press «Create page».'],
+      terms: ['Press «Copy the policy».', 'In the Salla dashboard: «Store and sales channels», then «Info pages», then «New page».', 'Name the page «Terms and conditions», choose the general page type and paste the text.', 'Turn on «Show page link in the footer» and press «Create page».', 'Want customers to accept it before ordering? In «Store settings», then «Store options», then «Order options», turn on the declaration before sending the order and put the page link in it.'],
+      priv: ['Press «Copy the policy».', 'In the Salla dashboard: «Store and sales channels», then «Info pages», then «New page».', 'Type the title and choose the page type: usage and privacy policy. Delete the starter text and paste yours.', 'Turn on «Show page link in the footer» and press «Create page».'],
+      ship: ['Press «Copy the policy».', 'In the Salla dashboard: «Store and sales channels», then «Info pages», then «New page».', 'Name the page «Shipping and delivery», choose the general page type and paste the text.', 'Turn on «Show page link in the footer» and press «Create page».']
+    },
     newT: 'A new law is coming: the Consumer Protection Law', newP: 'The Cabinet approved it on 10 November 2026. It starts 180 days after it is published in the Official Gazette and replaces the E-Commerce Law. The Ministry of Commerce explains that stores refund within 14 days of being told of the cancellation. These policies follow the law in force on 24 November 2026, and we will update them when the new one starts.', newA: 'Open the Ministry of Commerce questions on the new law',
-    leadT: 'Get the three policies as a PDF', leadP: 'A neat file with the return, shipping and privacy policies in your store name, to keep.', leadBtn: 'Download the policies', pdfT: 'Store policies', pdfFoot: 'Prepared with the free Judy Marketing tools, based on the law in force on 24 November 2026.', pdfRes: 'Policies',
+    leadT: 'Get the four policies as a PDF', leadP: 'A neat file with the return policy, terms and conditions, privacy and shipping policies in your store name, to keep.', leadBtn: 'Download the policies', pdfT: 'Store policies', pdfFoot: 'Prepared with the free Judy Marketing tools, based on the law in force on 24 November 2026.', pdfRes: 'Policies',
     nextT: 'Want Judy to add them to your store?', nextP: 'We add the policies to your store, connect WhatsApp and review your store, all in one package.', nextBtn: 'Browse the basic services package', nextWa: 'Hello, I prepared my store policies with the Judy tool and would like you to add them to my store',
 
     docs: function (v) {
@@ -1097,15 +1146,19 @@ window.JT_I18N.en = {
       function hr(n) { return Number(n) === 1 ? '1 hour' : n + ' hours'; }
       var EX = { custom: 'Products made or designed at the customer\'s request or to their specifications, unless they are defective or do not match what was agreed.', fresh: 'Products that may spoil within the return period.', health: 'Products that cannot be resold for health reasons.', digital: 'Software and files downloaded from the internet, unless a defect prevents the download or they do not match what was agreed.', books: 'Newspapers, magazines, publications and books.', media: 'Video tapes, discs and software that have been used.', mixed: 'Products made of elements that were combined and cannot be restored to their original state.', gold: 'Products whose price keeps changing with the market, such as gold and silver.' };
       var TL = { ga: 'Google Analytics', snap: 'Snapchat', tiktok: 'TikTok', meta: 'Meta (Instagram and Facebook)', gads: 'Google Ads' };
+      var KC = { clothes: 'Clothes and shoes are accepted if they are unworn, unwashed and with their original tags and packaging.', beauty: 'Perfume, beauty and care products are accepted if they are sealed in their original packaging, because once opened they cannot be resold for health reasons.', elec: 'Devices are accepted in their original box with all accessories, unused and not activated. Manufacturing faults are covered by the warranty shown on the product page.', food: 'Food products can spoil, so they are not returned after delivery, unless they arrive damaged, expired or not matching the order; tell us within 24 hours of delivery with a photo of the product.', digital: 'Digital products such as files, courses and subscriptions are not returned once downloaded or used, unless a defect prevents downloading or using them, or they do not match their description.', services: 'You may cancel a service order and get your money back within ' + d(v.days) + ' of the contract date, as long as the work has not started and you have not benefited from it.', gifts: 'Products personalised with your name or design are not returned, unless they are defective or differ from what you ordered.' };
+      var PL = { mada: 'mada', card: 'Credit cards (Visa and Mastercard)', apple: 'Apple Pay', stc: 'STC Pay', tabby: 'Tabby (pay in instalments)', tamara: 'Tamara (pay in instalments)', bank: 'Bank transfer', cod: 'Cash on delivery' };
+      var phys = v.kind !== 'digital' && v.kind !== 'services';
       var who = [{ p: 'This policy belongs to ' + v.store + (v.link ? ' (' + v.link + ')' : '') + ' and was last updated on ' + v.date + '.' }];
       var ids = []; if (v.cr) ids.push('Commercial registration or freelance document: ' + v.cr); if (v.vat) ids.push('VAT number: ' + v.vat); if (v.city) ids.push('Address: ' + v.city);
 
       var ret = [{ t: v.exch ? 'Return and exchange policy' : 'Return policy' }].concat(who).concat([
         { h: 'Your right to return', p: 'You may return the product within ' + d(v.days) + ' of receiving it, as long as you have not used it or benefited from it and it is in its original condition and packaging. For services, the period starts on the contract date and before you benefit from the service.' },
+        KC[v.kind] ? { h: 'Conditions for our products', p: KC[v.kind] } : null,
         { h: 'Cost of returning', p: v.pays === 'store' ? 'The store pays the return shipping.' : 'The customer pays the return shipping, unless the product is defective or does not match the order, in which case the store pays.' },
         { h: 'How to return', l: ['Contact us within the return period with your order number and the reason.', 'We send you the return method and address.', 'We check the product when it arrives, then refund you.'] },
         { h: 'Refund', p: 'We refund you within ' + d(v.refund) + ' of receiving the returned product and checking its condition, by the same payment method you used, unless we agree on another method with you.' }
-      ]);
+      ]).filter(Boolean);
       if (v.exch) ret.push({ h: 'Exchange', p: 'You may exchange the product for another size, color or product within the same return period if it is available. Any price difference is settled.' });
       ret.push({ h: 'Defective or wrong product', p: 'If the product arrives defective or does not match your order, contact us and we will replace it or refund the full amount with the shipping cost. This policy does not affect your warranty rights.' });
       if (v.exc.length) ret.push({ h: 'Products that cannot be returned', l: v.exc.map(function (k) { return EX[k]; }) });
@@ -1113,16 +1166,18 @@ window.JT_I18N.en = {
       ret.push({ h: 'Contact us', l: contact });
 
       var AREA = { ksa: 'We deliver to all regions of Saudi Arabia.', gcc: 'We deliver to Saudi Arabia and the GCC countries.', world: 'We deliver inside and outside Saudi Arabia.' };
-      var ship = [{ t: 'Shipping, delivery and complaints policy' }].concat(who).concat([
-        { h: 'Delivery area', p: AREA[v.area] },
-        { h: 'Preparation and delivery time', p: 'We prepare your order within ' + d(v.prep) + ' of confirming it, and it reaches you within ' + d(v.ship) + ' after that.' },
-        { h: 'Shipping cost', p: 'You see the shipping cost and the total price, with all fees and taxes, before you pay.' },
+      var DELIV = v.kind === 'digital' ? [{ h: 'Delivery of the product', p: 'We send the digital product to your email or your store account after the payment is confirmed, within ' + d(v.prep) + ' at most.' }]
+        : v.kind === 'services' ? [{ h: 'Carrying out the service', p: 'We start the service within ' + d(v.prep) + ' of confirming the order and receiving what we need from you, and deliver it within ' + d(v.ship) + ' of starting, unless we agree on another date with you.' }]
+        : [{ h: 'Delivery area', p: AREA[v.area] }, { h: 'Preparation and delivery time', p: 'We prepare your order within ' + d(v.prep) + ' of confirming it, and it reaches you within ' + d(v.ship) + ' after that.' }, { h: 'Shipping cost', p: 'You see the shipping cost and the total price, with all fees and taxes, before you pay.' }];
+      var ship = [{ t: phys ? 'Shipping, delivery and complaints policy' : 'Delivery and complaints policy' }].concat(who).concat(DELIV).concat([
         { h: 'Late delivery', p: 'We tell you if we expect a delay. If delivery is late by more than 15 days from the order date, or past the agreed date, you may cancel the contract and get back what you paid, unless the delay is due to force majeure.' },
         { h: 'Complaints and suggestions', p: 'We receive your complaint through the contact details below, reply within ' + hr(v.reply) + ' and work to solve it within ' + d(v.solve) + '.' },
         { h: 'Contact us', l: contact.concat(ids) }
       ]);
 
       var share = ['Shipping companies: name, mobile number and address, to deliver the order.', 'Payment gateways: to complete the payment. Card details are handled by the payment gateway.', 'Salla: the platform the store runs on.'];
+      var inst = ['tabby', 'tamara'].filter(function (k) { return v.pay.indexOf(k) >= 0; });
+      if (inst.length) share.push('Instalment companies (' + inst.map(function (k) { return PL[k].split(' (')[0]; }).join(' and ') + '): if you choose to pay in instalments, to verify and complete the payment.');
       if (v.tools.length) share.push('Measurement and advertising tools: ' + v.tools.map(function (k) { return TL[k]; }).join(', ') + '. These tools may process their data outside Saudi Arabia.');
       share.push('The competent authorities when the law requires it.');
       var purpose = ['To fulfil, deliver and invoice your order.', 'To contact you about your order and after-sales service.', 'To protect the store and prevent fraud.'];
@@ -1143,7 +1198,33 @@ window.JT_I18N.en = {
         { h: 'How to use your rights', p: 'Send your request through the contact details above and we reply within 30 days. If you are not satisfied, you may complain to the Saudi Data and AI Authority (SDAIA).' },
         { h: 'Policy updates', p: 'If we change this policy, we publish the new version here with its update date.' }
       ]).filter(Boolean);
-      return { ret: ret, ship: ship, priv: priv };
+
+      // terms and conditions: what Article 7 of the law and Article 7 of the regulation ask the store to tell the customer
+      var payL = v.pay.length ? v.pay.map(function (k) { return PL[k]; }) : ['The payment methods shown on the checkout page'];
+      var payP = [];
+      if (inst.length) payP.push('Instalment payments follow the terms of the company that provides them.');
+      if (v.pay.indexOf('bank') >= 0) payP.push('For bank transfers, we start preparing the order once the amount arrives.');
+      if (v.pay.indexOf('cod') >= 0) payP.push('If cash on delivery has a fee, you see it before you complete the order.');
+      payP.push('Card details are handled by the payment gateway and are not kept by the store.');
+      var terms = [{ t: 'Terms and conditions' }].concat(who).concat([
+        { h: 'Definitions', l: ['The store: ' + v.store + (v.link ? ' at ' + v.link : '') + '.', 'The customer: anyone who browses or buys from the store.', 'The order: any purchase made through the store.'] },
+        { h: 'Accepting these terms', p: 'By using the store or completing an order, you agree to these terms and to the return and exchange policy and the privacy policy published in the store.' },
+        { h: 'Store details', l: ['Store name: ' + v.store].concat(contact).concat(ids) },
+        { h: v.kind === 'services' ? 'Services and prices' : 'Products and prices', p: 'For every ' + (v.kind === 'services' ? 'service' : 'product') + ' we show its description, main features and price in Saudi riyals, and you see the total price including any tax and ' + (phys ? 'shipping' : 'order') + ' fees before you pay.' + (phys ? ' Product colours may differ slightly from the photos depending on your screen.' : '') },
+        { h: 'How to order', l: ['Add what you want to the cart.', phys ? 'Enter the delivery address and choose the shipping and payment method.' : 'Enter your details and choose the payment method.', 'Pressing the button to complete the order concludes the contract and obliges you to pay its value.', 'You receive the invoice and order details on your mobile or email.'] },
+        { h: 'Payment methods', p: 'We accept payment by:', l: payL },
+        { p: payP.join(' ') },
+        { h: phys ? 'Shipping and delivery' : v.kind === 'digital' ? 'Delivery of the product' : 'Carrying out the service', p: phys ? 'We prepare your order within ' + d(v.prep) + ' of confirming it, and it reaches you within ' + d(v.ship) + ' after that. Shipping and delay details are in the shipping and delivery policy.' : DELIV[0].p },
+        { h: 'Returns and exchange', p: 'You may cancel the contract within ' + d(v.days) + ' of ' + (v.kind === 'services' ? 'the contract date' : 'delivery') + ' as long as you have not used the product or benefited from the service. Return shipping is paid by ' + (v.pays === 'store' ? 'the store' : 'you, unless the product is defective or does not match the order') + '. Products that are not returned and the return steps are in the return and exchange policy.' },
+        v.kind === 'elec' ? { h: 'Warranty', p: 'Devices are covered by the agent\'s or manufacturer\'s warranty for the period shown on each product page.' } : null,
+        { h: 'Correcting mistakes', l: ['If you made a mistake in your order, tell us within 24 hours of sending it and we will correct it, unless you have already benefited from the product or service.', 'If we make an unintended mistake in a price or description, we tell you before ' + (phys ? 'shipping' : 'carrying out') + ' the order, and you may either complete the order after the correction or cancel it and get back what you paid.'] },
+        { h: 'Your account', p: 'You are responsible for the accuracy of your details and for keeping your login details safe, and you may ask to close your account at any time.' },
+        { h: 'Using the store', l: ['The store may not be used for any purpose that breaks the law.', 'The store\'s texts, photos and logo belong to the store and may not be copied or used without permission.', 'Every offer or coupon has its own terms and period shown with it.'] },
+        { h: 'Complaints', p: 'We receive your complaint through the contact details above and reply within ' + hr(v.reply) + '.' },
+        { h: 'Governing law', p: 'These terms are governed by the laws of the Kingdom of Saudi Arabia, including the E-Commerce Law and its Executive Regulations.' },
+        { h: 'Updating these terms', p: 'If we change these terms, we publish the new version here with its update date. Changes do not apply to orders made before them.' }
+      ]).filter(Boolean);
+      return { ret: ret, terms: terms, priv: priv, ship: ship };
     }
   };
 
@@ -3736,6 +3817,10 @@ window.JT_THEMES_DATE = '2026-11-22';
       { k: 'a13', u: LAW.ecom, t: ['1- مع عدم الإخلال بأحكام الضمان الاتفاقية والنظامية، للمستهلك -في غير الحالات المنصوص عليها في الفقرة (2) من هذه المادة- فسخ العقد خلال الأيام السبعة التالية لتاريخ تسلمه المنتج أو لتاريخ التعاقد على تقديم الخدمة، ما دام أنه لم يستخدم منتج موفر الخدمة أو لم يستفد من خدمته أو لم يحصل على منفعة من أي منهما، وفي هذه الحالة يتحمل المستهلك التكاليف المترتبة على فسخ العقد إلا إذا اتفق أطراف العقد على غير ذلك.'] },
       { k: 'r11', u: LAW.reg, t: ['مع مراعاة حكم الفقرة (2) من المادة (الثالثة عشرة) من النظام، لا يحق للمستهلك فسخ العقد في الحالات الآتية ما لم يُتفق على خلاف ذلك:', 'أ. إذا كان محل العقد منتجًا معرضًا للتلف خلال مدة جواز فسخ العقد.', 'ب. إذا كان محل العقد منتجًا لا يمكن إعادة بيعه لأسباب صحية.', 'ج. إذا كان محل العقد منتجًا يتضمن عدة عناصر تم دمجها ولا يمكن معه إعادتها إلى حالتها الأصلية التي سلمت بها.', 'ه. إذا كان محل العقد منتجًا تم تصميمه وإنتاجه خصيصًا للمستهلك وفقًا لمواصفات طلبها.', 'ز. إذا كان محل العقد منتجًا أو خدمة يمكن أن يتغير سعرها خلال المدة التي يجوز فيها فسخ العقد اعتمادًا على سوق يتسم بالتقلب السعري المستمر بشكل لا يتحكم فيه موفر الخدمة، كالذهب والفضة.'] }
     ],
+    terms: [
+      { k: 'a7', u: LAW.ecom, t: ['يلتزم موفر الخدمة بتقديم بيان للمستهلك يوضح فيه أحكام العقد المزمع إبرامه وشروطه, على أن يشتمل البيان على ما يأتي:', 'أ- الإجراءات الواجب اتخاذها لإبرام العقد.', 'ب- البيانات المتعلقة بموفر الخدمة.', 'ج- الخصائص الأساسية للمنتجات أو الخدمات محل العقد.', 'د- إجمالي السعر شاملاً جميع الرسوم أو الضرائب أو المبالغ الإضافية المتعلقة بالتسليم إن وجدت.', 'هـ- ترتيبات الدفع والتسليم والتنفيذ.', 'و- بيانات الضمان إن وجد.', 'ز- البيانات الأخرى التي تحددها اللائحة.'] },
+      { k: 'r7', u: LAW.reg, t: ['أ. الإشارة إلى حق المستهلك في فسخ العقد وفق الفقرة (1) من المادة (الثالثة عشرة) من النظام متى كان الفسخ جائزًا، والتكاليف التي يتحملها المستهلك حال ممارسته هذا الحق، وما يجب على المستهلك اتخاذه إذا أراد الفسخ، أو الإشارة إلى أنه لا يحق الفسخ لتحقق إحدى الحالات الواردة في الفقرة (2) من المادة (الثالثة عشرة) من النظام والمادة (الحادية عشرة) من اللائحة.', 'ب. بيان تفاصيل السعر المطلوب دفعه، كالثمن الأصلي، وتكاليف التوصيل، والضرائب -إن وجدت-، إضافة إلى أي تكاليف أخرى قد تحسب مستقبلاً، مع بيان كيفية حسابها وشروط استحقاقها.', 'ج. خدمات ما بعد البيع -إن وجدت-، وشروط تقديمها.', 'د. مدة العقد وتاريخ انقضائه إذا كان لذلك مقتض.', 'هـ. أحكام الدفع، والدفعات المتكررة -إن وجدت-، وأحكام الشحن والتوصيل إذا كان لذلك مقتض.'] }
+    ],
     ship: [{ k: 'a14', u: LAW.ecom, t: ['1- ما لم يتفق موفر الخدمة والمستهلك على مدة أخرى لتسليم محل العقد أو تنفيذه، يحق للمستهلك فسخ العقد إذا تأخر موفر الخدمة عن التسليم أو التنفيذ مدة تزيد على (خمسة عشر) يوماً من تاريخ إبرام العقد أو عن الموعد المتفق عليه، وله استرداد ما دفعه بمقتضى العقد مقابل المنتج أو الخدمة أو غير ذلك من تكاليف ترتبت على هذا التأخير، ما لم يكن التأخير بسبب قوة قاهرة.', '2- دون إخلال بما ورد في الفقرة (1) من هذه المادة، يلتزم موفر الخدمة بإبلاغ المستهلك عن أي تأخير متوقع أو صعوبات يكون لها تأثير جوهري في تسليم محل العقد أو تنفيذه.'] }],
     priv: [
       { k: 'p12', u: LAW.pdpl, t: ['على جهة التحكم أن تعتمد سياسة للخصوصية، وأن تجعلها متاحة لأصحاب البيانات الشخصية ليطلعوا عليها عند جمع بياناتهم. على أن تشتمل تلك السياسة على تحديد الغرض من جمعها، ومُحتوى البيانات الشخصية المطلوب جمعها، وطريقة جمعها، ووسيلة حفظها، وكيفية معالجتها، وكيفية إتلافها، وحقوق صاحبها فيما يتعلق بها، وكيفية ممارسة هذه الحقوق.'] },
@@ -3744,7 +3829,11 @@ window.JT_THEMES_DATE = '2026-11-22';
   };
   var EXC = ['custom', 'fresh', 'health', 'digital', 'books', 'media', 'mixed', 'gold'];
   var TOOLS = ['ga', 'snap', 'tiktok', 'meta', 'gads'];
-  var TABS = ['ret', 'ship', 'priv'];
+  // store activity: picks the activity clause in the documents and presets the "not returned" list
+  var KINDS = ['clothes', 'beauty', 'elec', 'food', 'digital', 'services', 'gifts', 'other'];
+  var KIND_EXC = { clothes: ['health'], beauty: ['health'], elec: [], food: ['fresh', 'health'], digital: ['digital'], services: [], gifts: ['custom'], other: ['custom', 'health'] };
+  var PAYS = ['mada', 'card', 'apple', 'stc', 'tabby', 'tamara', 'bank', 'cod'];
+  var TABS = ['ret', 'terms', 'priv', 'ship'];
 
   function toNodes(doc) {
     var out = [];
@@ -3780,7 +3869,17 @@ window.JT_THEMES_DATE = '2026-11-22';
           var i = h('input', { type: 'checkbox', id: 'po-' + k + '-' + x, class: 'jt-cb' }); i.checked = s[k] ? s[k].indexOf(x) >= 0 : def.indexOf(x) >= 0; i.addEventListener('change', upd); map[x] = i;
           box.appendChild(h('label', { class: 'jt-cbl', for: 'po-' + k + '-' + x }, [i, h('span', { class: 'jt-cbl__box', html: JT.svg('check'), 'aria-hidden': 'true' }), h('span', { class: 'jt-cbl__t' }, [h('b', { text: T('policy.c.' + k + '.' + x) })])]));
         });
-        return { el: box, get: function () { return keys.filter(function (x) { return map[x].checked; }); } };
+        return { el: box, get: function () { return keys.filter(function (x) { return map[x].checked; }); }, set: function (a) { keys.forEach(function (x) { map[x].checked = a.indexOf(x) >= 0; }); } };
+      }
+      // one choice shown as cards (same look as the checkboxes, round mark)
+      function radios(k, keys, def, onCh) {
+        var cur = keys.indexOf(s[k]) >= 0 ? s[k] : def, box = h('fieldset', { class: 'jt-checks-in jt-pol__cks jt-pol__kind' }, [h('legend', { class: 'jt-lab', text: T('policy.f.' + k) })]);
+        keys.forEach(function (x) {
+          var i = h('input', { type: 'radio', name: 'po-' + k, value: x, id: 'po-' + k + '-' + x, class: 'jt-cb' }); i.checked = x === cur;
+          i.addEventListener('change', function () { if (!i.checked) return; cur = x; if (onCh) onCh(x); upd(); });
+          box.appendChild(h('label', { class: 'jt-cbl', for: 'po-' + k + '-' + x }, [i, h('span', { class: 'jt-cbl__box', html: JT.svg('check'), 'aria-hidden': 'true' }), h('span', { class: 'jt-cbl__t' }, [h('b', { text: T('policy.c.' + k + '.' + x) })])]));
+        });
+        return { el: box, get: function () { return cur; } };
       }
       var f = {
         store: tf('store', { value: prof.store, ph: T('wa.exStore') }), link: tf('link', { value: prof.link, ph: 'mystore.com', dir: 'ltr' }),
@@ -3791,13 +3890,16 @@ window.JT_THEMES_DATE = '2026-11-22';
         area: sg('area', ['ksa', 'gcc', 'world'], 'ksa'), reply: nf('reply', '24', { unit: 'hour', max: 120 }), solve: nf('solve', '5', { max: 30 }),
         mkt: sg('mkt', ['yes', 'no'], 'yes')
       };
-      var exc = checks('exc', EXC, ['custom', 'health']), tools = checks('tools', TOOLS, ['ga']);
+      var exc = checks('exc', EXC, KIND_EXC[s.kind] || ['custom', 'health']), tools = checks('tools', TOOLS, ['ga']), pay = checks('pay', PAYS, ['mada', 'card', 'apple']);
+      var kind = radios('kind', KINDS, 'other', function (x) { exc.set(KIND_EXC[x]); });
       function sec(t, kids, open) { return h('details', { class: 'jt-more jt-pol__sec', open: open || null }, [h('summary', {}, [h('span', { text: t }), h('span', { class: 'jt-how__ch', html: JT.svg('chev'), 'aria-hidden': 'true' })]), h('div', { class: 'jt-more__b' }, kids)]); }
       function grid(a) { return h('div', { class: 'jt-fields' }, a.map(function (x) { return x.el; })); }
       var inputs = h('div', { class: 'jt-card jt-card--in' }, [
         h('h2', { class: 'jt-card__t', text: T('policy.inTitle') }),
-        grid([f.store, f.link, f.email, f.phone]),
+        kind.el,
+        h('div', { style: 'margin-top:16px' }, [grid([f.store, f.link, f.email, f.phone])]),
         sec(T('policy.s.ret'), [grid([f.days, f.pays, f.exch, f.refund]), exc.el], true),
+        sec(T('policy.s.pay'), [pay.el]),
         sec(T('policy.s.ship'), [grid([f.prep, f.ship, f.area, f.reply, f.solve])]),
         sec(T('policy.s.priv'), [tools.el, h('div', { style: 'margin-top:14px' }, [f.mkt.el])]),
         sec(T('policy.s.more'), [grid([f.cr, f.vat, f.city])])
@@ -3813,27 +3915,32 @@ window.JT_THEMES_DATE = '2026-11-22';
       var paper = h('article', { class: 'jt-pol', id: 'po-paper', role: 'tabpanel', tabindex: '0' });
       var quote = h('div', { class: 'jt-pol__law' });
       var copyB = JT.btn(T('policy.copy'), { icon: 'copy' }), allB = JT.btn(T('policy.word'), { kind: 'soft', icon: 'download' });
-      var share = JT.shareBtn('policy', function () { return [T('policy.shareL', { n: f.store.get() || T('wa.exStore') }), T('policy.tab.ret') + ', ' + T('policy.tab.ship') + ', ' + T('policy.tab.priv')]; }, null, 'soft');
-      var res = h('div', { class: 'jt-card jt-card--res jt-pol__res' }, [tabs, paper, h('div', { class: 'jt-actions' }, [copyB, allB, share]), quote, JT.how(T('policy.howT'), T('policy.how'))]);
+      var share = JT.shareBtn('policy', function () { return [T('policy.shareL', { n: f.store.get() || T('wa.exStore') }), TABS.map(function (k) { return T('policy.tab.' + k); }).join(JT.lang === 'ar' ? '، ' : ', ')]; }, null, 'soft');
+      // paste steps for the open tab (real Salla dashboard path)
+      var howB = h('div', { class: 'jt-how__b' }), howS = h('span', {});
+      var howEl = h('details', { class: 'jt-how jt-pol__how', open: true }, [h('summary', {}, [howS, h('span', { class: 'jt-how__ch', html: JT.svg('chev'), 'aria-hidden': 'true' })]), howB]);
+      var res = h('div', { class: 'jt-card jt-card--res jt-pol__res' }, [tabs, paper, h('p', { class: 'jt-help jt-pol__rev', text: T('policy.review') }), h('div', { class: 'jt-actions' }, [copyB, allB, share]), howEl, quote]);
       el.appendChild(h('div', { class: 'jt-tool__grid jt-tool__grid--pol' }, [inputs, res]));
       el.appendChild(h('aside', { class: 'jt-pol__new' }, [h('h3', { class: 'jt-mini-t', text: T('policy.newT') }), h('p', { text: T('policy.newP') }), h('p', {}, [h('a', { href: LAW.faq, target: '_blank', rel: 'noopener', text: T('policy.newA') })])]));
       el.appendChild(JT.nextStep({ title: T('policy.nextT'), text: T('policy.nextP'), btn: T('policy.nextBtn'), svc: 'care', href: JT.prod('care'), wa: T('policy.nextWa') }));
 
       function vals() {
         var n = function (x, d) { var v = x.get(); return v > 0 ? JT.num(v, 0) : d; };
-        return { store: f.store.get() || T('policy.yourStore'), link: f.link.get().replace(/^https?:\/\//, '').replace(/\/$/, ''), email: f.email.get(), phone: f.phone.get(), cr: f.cr.get(), vat: f.vat.get(), city: f.city.get(), days: f.days.get(), pays: f.pays.get(), exch: f.exch.get() === 'yes', refund: n(f.refund, '14'), prep: n(f.prep, '2'), ship: n(f.ship, '5'), area: f.area.get(), reply: n(f.reply, '24'), solve: n(f.solve, '5'), mkt: f.mkt.get() === 'yes', exc: exc.get(), tools: tools.get(), date: JT.gDate ? JT.gDate(new Date()) : new Date().toISOString().slice(0, 10) };
+        return { store: f.store.get() || T('policy.yourStore'), link: f.link.get().replace(/^https?:\/\//, '').replace(/\/$/, ''), email: f.email.get(), phone: f.phone.get(), cr: f.cr.get(), vat: f.vat.get(), city: f.city.get(), days: f.days.get(), pays: f.pays.get(), exch: f.exch.get() === 'yes', refund: n(f.refund, '14'), prep: n(f.prep, '2'), ship: n(f.ship, '5'), area: f.area.get(), reply: n(f.reply, '24'), solve: n(f.solve, '5'), mkt: f.mkt.get() === 'yes', exc: exc.get(), tools: tools.get(), kind: kind.get(), pay: pay.get(), date: JT.gDate ? JT.gDate(new Date()) : new Date().toISOString().slice(0, 10) };
       }
       var docs = {};
       function run() {
         docs = T('policy.docs')(vals());
         TABS.forEach(function (k) { btns[k].classList.toggle('is-on', k === tab); btns[k].setAttribute('aria-selected', k === tab ? 'true' : 'false'); btns[k].tabIndex = k === tab ? 0 : -1; });
         paper.innerHTML = ''; paper.setAttribute('aria-labelledby', 'po-tab-' + tab); toNodes(docs[tab]).forEach(function (n) { paper.appendChild(n); });
+        howS.textContent = T('policy.howT.' + tab); howB.innerHTML = '';
+        T('policy.how.' + tab).forEach(function (l, i) { howB.appendChild(h('p', {}, [h('b', { text: (i + 1) + '. ' }), l])); });
         quote.innerHTML = '';
         QUOTES[tab].forEach(function (q) {
           quote.appendChild(h('details', { class: 'jt-how jt-law' }, [h('summary', {}, [h('span', { text: T('policy.law.' + q.k) }), h('span', { class: 'jt-how__ch', html: JT.svg('chev'), 'aria-hidden': 'true' })]),
             h('div', { class: 'jt-how__b' }, [h('blockquote', { class: 'jt-law__q', lang: 'ar', dir: 'rtl' }, q.t.map(function (x) { return h('p', { text: x }); })), h('p', { class: 'jt-law__s' }, [T('policy.read', { d: JT.gDate ? JT.gDate(READ) : '2026-11-24' }) + ' ', h('a', { href: q.u, target: '_blank', rel: 'noopener', text: T('policy.src') })])])]));
         });
-        var keep = {}; Object.keys(f).forEach(function (k) { keep[k] = f[k].raw ? f[k].raw() : f[k].get(); }); keep.exc = exc.get(); keep.tools = tools.get(); JT.store.set('policy', keep);
+        var keep = {}; Object.keys(f).forEach(function (k) { keep[k] = f[k].raw ? f[k].raw() : f[k].get(); }); keep.exc = exc.get(); keep.tools = tools.get(); keep.kind = kind.get(); keep.pay = pay.get(); JT.store.set('policy', keep);
       }
       copyB.onclick = function () {
         var t = toText(docs[tab]), ht = '<div dir="' + (JT.lang === 'ar' ? 'rtl' : 'ltr') + '">' + toHtml(docs[tab]) + '</div>';
