@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-12-01T09:27 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-12-07T07:15 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -7,6 +7,7 @@
   window.JT = window.JT || {};
   window.JT.ICONS = {
     arrow: S('<path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/>'),
+    sticker: S('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="5.5"/><path d="M10 11.2c.5-.9 1.6-.9 2 0 .4-.9 1.5-.9 2 0 .3.8-.4 1.6-2 2.8-1.6-1.2-2.3-2-2-2.8z" stroke-width="1.4"/>'),
     check: S('<path d="M5 12.5l4.5 4.5L19 7.5"/>'),
     chev: S('<path d="M6 9l6 6 6-6"/>'),
     search: S('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'),
@@ -1721,6 +1722,74 @@ window.JT_I18N.en = {
   };
 })();
 
+/* ---- i18n/stk.ar.js ---- */
+/* Arabic words: tool 18 «ملصقات شكر باسم متجرك» (owner's yes 7 Dec 2026). Merged into JT_I18N.ar. No shadda in shopper text. */
+(function () {
+  var D = window.JT_I18N.ar;
+  D.tools.stk = { name: 'ملصقات شكر باسم متجرك', short: 'اكتب اسم متجرك وتنزل ورقة A4 فيها 20 ملصق شكرًا لطلبك جاهزة للطباعة', go: 'جهز ملصقاتك', icon: 'sticker', badge: 'new',
+    tags: 'ملصقات شكرا لطلبك ستيكر شكرا لطلبك من متجرنا ملصقات جاهزة للطباعة pdf ستيكرات شكرا لتسوقك ملصقات دائرية تغليف طلبات هدية',
+    h1: 'ملصقات شكرًا لطلبك باسم متجرك، جاهزة للطباعة PDF', lead: 'اكتب اسم متجرك واختر الألوان، وتنزل ورقة A4 فيها 20 ملصق دائري تلصقها على كرتون الطلب أو كيس الهدية. مجانية وبدون تسجيل.', say: 'كل طلب يوصل وعليه اسم متجرك', related: ['whatsapp', 'seasons', 'colors'] };
+  D.hub.lead = D.hub.lead.replace('17 أداة', '18 أداة');
+  D.hub.groups.market.goalSub = 'المشاهير، ملصقات الشكر، المواسم، الواتساب';
+  D.stk = {
+    facts: ['مجانية', 'بدون تسجيل', 'PDF جاهز للطباعة'],
+    pvName: 'متجر لمسة ورد',
+    name: 'اسم متجرك', namePh: 'مثل: متجر لمسة ورد', nameHelp: 'اتركه فاضي إذا تبي تكتب الاسم بيدك بعد الطباعة.',
+    blank: 'اسم متجرك',
+    phrase: 'الجملة على الملصق',
+    phrases: ['شكرًا لطلبك', 'شكرًا لثقتك', 'شكرًا لتسوقك', 'Thank you'],
+    colors: 'الألوان',
+    pal: { judy: 'ألوان جودي', violet: 'بنفسجي', pink: 'وردي', gold: 'ذهبي', mint: 'نعناعي', sky: 'سماوي', own: 'لون متجرك' },
+    ownHelp: 'اختر لون شعارك وتطلع الدوائر كلها بلونه.',
+    dl: 'نزل الملصقات PDF', dlBusy: 'نجهز الملف…', dlDone: 'نزل الملف، اطبعه بالحجم الفعلي',
+    dlFail: 'ما قدرنا نجهز الملف في هالمتصفح. جرب من كروم أو سفاري المحدث.',
+    file: 'ملصقات-شكر-{n}-جودي-ماركتينج.pdf', fileBlank: 'ملصقات-شكر-فاضية-جودي-ماركتينج.pdf',
+    sheet: 'ورقتك: 20 ملصق على A4', sheetSub: 'دائري 44 مم، تتغير مع كل حرف تكتبه',
+    one: 'ملصقك عن قرب', zoomAria: 'معاينة ملصق واحد باسم متجرك',
+    sheetAria: 'معاينة ورقة الملصقات كاملة',
+    tipsT: 'كيف تطبعها صح',
+    tips: ['ورق ستيكر A4 أبيض لامع أو مطفي، من أي مكتبة.', 'في نافذة الطباعة اختر «الحجم الفعلي» أو 100%، لا تختار «ملاءمة الصفحة».', 'قص الدوائر بمقص أو بخرامة دائرية 44 مم (حوالي 1.75 إنش).'],
+    foot: 'ملصقات مجانية من {b} · judymarketing.com · واتساب 0552261549', footB: 'جودي ماركتينج',
+    liveSay: 'تحدثت المعاينة باسم {n}',
+    howT: 'وش في الملف؟', how: ['صفحة A4 واحدة بدقة طباعة 300 نقطة في الإنش.', '20 ملصق دائري، كل واحد فيه شخصية متحركة وجملة الشكر واسم متجرك وشعار جودي ماركتينج الصغير.', 'كل شي يتجهز في جهازك، ما نرسل اسم متجرك لأي مكان.'],
+    nextT: 'تبي تغليف وهوية كاملة لمتجرك؟', nextP: 'نصمم لك شعار وألوان وبطاقات شكر وملصقات بهوية متجرك أنت، مو بهويتنا.', nextBtn: 'تصفح باقات التصميم', nextWa: 'السلام عليكم، جربت أداة ملصقات الشكر وأبي هوية وتغليف لمتجري'
+  };
+})();
+
+/* ---- i18n/stk.en.js ---- */
+/* English words: tool 18 «Thank-you stickers with your store name». Merged into JT_I18N.en. */
+(function () {
+  var D = window.JT_I18N.en; if (!D) return;
+  D.tools.stk = { name: 'Thank-you stickers with your store name', short: 'Type your store name and download an A4 sheet of 20 round thank-you stickers, ready to print', go: 'Make your stickers', icon: 'sticker', badge: 'new',
+    tags: 'thank you for your order stickers printable pdf round labels packaging store name',
+    h1: 'Thank-you-for-your-order stickers with your store name, printable PDF', lead: 'Type your store name, pick the colours and download an A4 sheet of 20 round stickers for your order boxes and gift bags. Free, no sign-up.', say: 'Every order arrives with your store name on it', related: ['whatsapp', 'seasons', 'colors'] };
+  D.hub.lead = D.hub.lead.replace('17 tools', '18 tools');
+  D.hub.groups.market.goalSub = 'Influencers, thank-you stickers, seasons, WhatsApp';
+  D.stk = {
+    facts: ['Free', 'No sign-up', 'Print-ready PDF'],
+    pvName: 'Rose Touch Store',
+    name: 'Your store name', namePh: 'e.g. Rose Touch Store', nameHelp: 'Leave it empty if you want to write the name by hand after printing.',
+    blank: 'Your store name',
+    phrase: 'Text on the sticker',
+    phrases: ['Thank you', 'شكرًا لطلبك', 'Thanks for your order', 'With love'],
+    colors: 'Colours',
+    pal: { judy: 'Judy mix', violet: 'Violet', pink: 'Pink', gold: 'Gold', mint: 'Mint', sky: 'Sky', own: 'Your colour' },
+    ownHelp: 'Pick your logo colour and every ring takes it.',
+    dl: 'Download the stickers PDF', dlBusy: 'Preparing the file…', dlDone: 'Downloaded. Print it at actual size',
+    dlFail: 'This browser could not build the file. Try an up-to-date Chrome or Safari.',
+    file: 'thank-you-stickers-{n}-judy-marketing.pdf', fileBlank: 'thank-you-stickers-blank-judy-marketing.pdf',
+    sheet: 'Your sheet: 20 stickers on A4', sheetSub: 'Round 44 mm, updates with every letter',
+    one: 'Your sticker up close', zoomAria: 'Preview of one sticker with your store name',
+    sheetAria: 'Preview of the whole sticker sheet',
+    tipsT: 'How to print it right',
+    tips: ['White A4 sticker paper, glossy or matte, from any stationery shop.', 'In the print window choose «Actual size» or 100%, not «Fit to page».', 'Cut the circles with scissors or a 44 mm (about 1.75 in) circle punch.'],
+    foot: 'Free stickers from {b} · judymarketing.com · WhatsApp 0552261549', footB: 'Judy Marketing',
+    liveSay: 'Preview updated for {n}',
+    howT: 'What is in the file?', how: ['One A4 page at 300 dpi print quality.', '20 round stickers, each with a mascot, the thank-you line, your store name and the small Judy Marketing logo.', 'Everything is made on your device; your store name is not sent anywhere.'],
+    nextT: 'Want packaging and a full identity for your store?', nextP: 'We design your logo, colours, thank-you cards and stickers in your own brand, not ours.', nextBtn: 'Browse design packages', nextWa: 'Hello, I tried the thank-you stickers tool and I want an identity and packaging for my store'
+  };
+})();
+
 /* ---- src/data/themes.js ---- */
 /* Salla theme store data, read 2026-11-22 from salla.com/themes (research/facts-20261122.md). [id, name, developer, shown price SAR, rating, ratings count, demo store categories, by Salla] */
 window.JT_THEMES = [[1375036016, "رائد", "سلة", 0, 4.5, 2, ["electronics"], 1], [946727618, "كليك", "سلة", 0, 4.9, 1140, ["home"], 1], [1661298851, "عطاء", "سلة", 0, 4.9, 28, ["charity"], 1], [1046112065, "وسام", "سلة", 228, 4.9, 166, ["home"], 1], [1355517291, "ماركت", "سلة", 228, 4.9, 20, ["grocery"], 1], [1307231275, "منيو", "سلة", 228, 4.9, 11, ["food"], 1], [1587789257, "رقمي", "سلة", 228, 5, 11, ["digital"], 1], [1248180887, "موعد", "سلة", 228, 4.5, 4, ["clinic"], 1], [520022191, "مُختلف", "سلة", 228, 4.9, 34, ["grocery"], 1], [170177462, "زين", "سلة", 228, 4.9, 45, ["electronics"], 1], [546250460, "امتياز", "سلة", 228, 4.6, 90, ["electronics"], 1], [3401524, "عالي", "مؤسسة عادل الجهمي لتقنية المعلومات", 296.4, 5, 1560, ["digital"], 0], [1777895842, "اروماتك", "أحمد عبدالغني", 330.6, 5, 4, ["beauty"], 0], [1399399001, "سيليا", "Selia Tech", 395.58, 5, 1391, ["fashion"], 0], [1499917793, "ملاك", "أفتر أدز", 342, 4.9, 1048, ["electronics"], 0], [137195413, "جلامور", "Madar Technical Solutions FZC", 285, 4.7, 815, ["gifts", "beauty", "home"], 0], [468249652, "لوفيزا", "Madar Technical Solutions FZC", 285, 4.8, 282, ["home"], 0], [1556551807, "فخامة", "الشريف بونعاس", 285, 4.7, 262, ["fashion", "electronics", "beauty", "home"], 0], [188267752, "ساجي", "Ahmed Abdel Hamid", 395.58, 5, 200, ["fashion", "gifts", "beauty", "digital"], 0], [1948506485, "متجر", "باسم تركي", 296.4, 4.9, 192, ["grocery", "gifts", "home"], 0], [1894386675, "يافا", "BAYO LTD", 285, 4.2, 152, ["electronics", "digital"], 0], [491378254, "بريستيج", "كرافو لتقنية المعلومات", 285, 4.6, 113, ["fashion", "electronics", "jewelry", "beauty"], 0], [1248491026, "بلور", "Madar Technical Solutions FZC", 285, 4.6, 101, ["electronics"], 0], [1448593138, "رناواي", "Madar Technical Solutions FZC", 467.4, 4.7, 88, ["fashion"], 0], [85911406, "علا", "كرافو لتقنية المعلومات", 296.4, 4.6, 85, ["fashion", "jewelry", "beauty", "home"], 0], [471614860, "قصص", "Madar Technical Solutions FZC", 285, 4.8, 77, ["books"], 0], [71816946, "كيان", "كرافو لتقنية المعلومات", 296.4, 4.7, 71, ["fashion", "electronics", "jewelry", "beauty"], 0]];
@@ -1764,7 +1833,7 @@ window.JT_THEMES_DATE = '2026-11-22';
       hub: 'point-both', season: 'idea-bulb', know: 'microphone', cta: 'thumbs-up', done: 'clapping',
       profit: 'calculator', ads: 'tablet-chart', offers: 'box-surprise', cost: 'blueprint',
       colors: 'painter', theme: 'idea-bulb', seasons: 'megaphone', check: 'magnifier', whatsapp: 'headset',
-      prompts: 'vr', google: 'chart-board', vat: 'card-pay', policy: 'umbrella', quote: 'cart', product: 'wand', fit: 'clipboard', inf: 'megaphone',
+      prompts: 'vr', google: 'chart-board', vat: 'card-pay', policy: 'umbrella', quote: 'cart', product: 'wand', fit: 'clipboard', inf: 'megaphone', stk: 'box-surprise',
       g_start: 'blueprint', g_ready: 'painter', g_price: 'calculator', g_market: 'megaphone', g_google: 'magnifier'
     },
     // her real services (prices read from the store 2026-11-22)
@@ -2011,7 +2080,7 @@ window.JT_THEMES_DATE = '2026-11-22';
           h('a', { class: 'jt-back', href: JT.pageUrl('hub') }, [h('span', { class: 'jt-arr jt-arr--back', html: JT.svg('arrow'), 'aria-hidden': 'true' }), T('common.allTools')]),
           title,
           h('p', { class: 'jt-lead', text: t.lead }),
-          h('ul', { class: 'jt-facts' }, T(key === 'check' || key === 'product' || key === 'fit' ? key + '.facts' : 'common.facts').map(function (f) { return h('li', {}, [h('span', { class: 'jt-ic', html: JT.svg('check'), 'aria-hidden': 'true' }), f]); })),
+          h('ul', { class: 'jt-facts' }, T(key === 'check' || key === 'product' || key === 'fit' || key === 'stk' ? key + '.facts' : 'common.facts').map(function (f) { return h('li', {}, [h('span', { class: 'jt-ic', html: JT.svg('check'), 'aria-hidden': 'true' }), f]); })),
           JT.needStore ? JT.needStore() : null
         ]),
         h('div', { class: 'jt-thero__judy' }, [h('p', { class: 'jt-say', text: t.say }), JT.img(key, 'jt-thero__img')])
@@ -2253,7 +2322,7 @@ window.JT_THEMES_DATE = '2026-11-22';
     { k: 'start', tools: ['fit', 'cost', 'quote', 'theme'] },
     { k: 'ready', tools: ['colors', 'policy', 'vat'] },
     { k: 'price', tools: ['profit', 'ads', 'offers'] },
-    { k: 'market', tools: ['inf', 'seasons', 'whatsapp', 'prompts'] },
+    { k: 'market', tools: ['inf', 'stk', 'seasons', 'whatsapp', 'prompts'] },
     { k: 'google', tools: ['check', 'product', 'google'] }
   ];
   // the store check needs the free PageSpeed key (keyless quota is blocked); hide it until the key is set
@@ -5778,6 +5847,296 @@ window.JT_THEMES_DATE = '2026-11-22';
       drawRows();
       go(step, true);
       api.open(/creator|register|sign/i.test(location.hash) ? 'c' : 'm', false);
+    }
+  };
+})();
+
+/* ---- src/tools/stk.js ---- */
+/* tool 18 «ملصقات شكر باسم متجرك» (owner's yes 7 Dec 2026, her sheet pick: shape 1, round 44 mm, 20 on A4).
+   The sheet is drawn on a canvas (the browser shapes Arabic, so letters stay joined), then the canvas is
+   written as one 300 dpi JPEG inside a tiny hand-made PDF: no server, no PDF library, nothing leaves the device.
+   Geometry mirrors the approved print file sheet.html (?d=1) in مطبوعات-جودي/ملصقات-الشكر. */
+(function () {
+  var JT = window.JT, h = JT.h, T = JT.T;
+  var MASCOTS = ['heart-eyes', 'mini-gift-cart', 'thumbs-up', 'cart-gifts', 'trophy', 'mini-laptop-cart', 'gifts-strong', 'cape-hero', 'mini-sales', 'mini-laptop'];
+  var PALS = {
+    judy: [['#6B4EFF', '#B7A8FF'], ['#FF8FB1', '#FFC6D7'], ['#FFD166', '#FFE6A6'], ['#7FD1B9', '#BDE9DC']],
+    violet: [['#6B4EFF', '#B7A8FF']], pink: [['#FF8FB1', '#FFC6D7']], gold: [['#FFD166', '#FFE6A6']],
+    mint: [['#7FD1B9', '#BDE9DC']], sky: [['#9DB8FF', '#CCDAFF']]
+  };
+  var PAL_KEYS = ['judy', 'violet', 'pink', 'gold', 'mint', 'sky'];
+  var INK = '#24194F', DEEP = '#4B34D6', BLANK = '#A79FC6', DASH = '#B9B0DA', FOOT = '#6A5E96';
+  var FONT_D = '"Baloo Bhaijaan 2", "Almarai", sans-serif', FONT_T = 'Tajawal, "Almarai", sans-serif';
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- assets: fonts + pictures, loaded once ---------- */
+  var ready = null;
+  function img(src) {
+    return new Promise(function (ok) {
+      var i = new Image(); i.crossOrigin = 'anonymous'; i.decoding = 'async';
+      i.onload = function () { ok(i); }; i.onerror = function () { ok(null); };
+      i.src = src;
+    });
+  }
+  function assets() {
+    if (ready) return ready;
+    if (!document.getElementById('jt-stk-fonts')) {
+      document.head.appendChild(h('link', { id: 'jt-stk-fonts', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700;800&family=Tajawal:wght@500;800&display=swap' }));
+    }
+    var base = JT.CFG.asset + 'stk/';
+    var fonts = document.fonts && document.fonts.load ? Promise.all([
+      document.fonts.load('800 40px "Baloo Bhaijaan 2"', 'شكرًا لطلبك Thank'),
+      document.fonts.load('700 40px "Baloo Bhaijaan 2"', 'اسم متجرك'),
+      document.fonts.load('500 20px Tajawal', 'ملصقات مجانية'),
+      document.fonts.load('800 20px Tajawal', 'جودي ماركتينج')
+    ]).catch(function () { }) : Promise.resolve();
+    // never wait for fonts more than 5 s: a fallback face still draws joined Arabic
+    var fontsCap = Promise.race([fonts, new Promise(function (ok) { setTimeout(ok, 5000); })]);
+    ready = Promise.all([fontsCap, Promise.all(MASCOTS.map(function (m) { return img(base + 'm-' + m + '.webp'); })), img(base + 'logo.webp'), img(base + 'logo-wm.webp')])
+      .then(function (r) { return { m: r[1], logo: r[2], wm: r[3] }; });
+    return ready;
+  }
+
+  /* ---------- colours ---------- */
+  function mix(hex, to, k) {
+    var a = parseInt(hex.slice(1), 16), b = parseInt(to.slice(1), 16);
+    var r = Math.round(((a >> 16) & 255) * (1 - k) + ((b >> 16) & 255) * k), g = Math.round(((a >> 8) & 255) * (1 - k) + ((b >> 8) & 255) * k), bl = Math.round((a & 255) * (1 - k) + (b & 255) * k);
+    return '#' + ((1 << 24) + (r << 16) + (g << 8) + bl).toString(16).slice(1);
+  }
+  function palette(o) {
+    if (o.pal === 'own' && /^#[0-9a-f]{6}$/i.test(o.own || '')) return [[o.own, mix(o.own, '#ffffff', .55)]];
+    return PALS[o.pal] || PALS.judy;
+  }
+  JT.stkPal = palette;
+
+  /* ---------- drawing (mm units, k = px per mm) ---------- */
+  function rtl(s) { return /[֐-ࣿ]/.test(s) && !/^[^֐-ࣿ]*[A-Za-z]/.test(s); }
+  function fit(ctx, text, weight, size, family, maxW, min) {
+    var s = size;
+    do { ctx.font = weight + ' ' + s + 'px ' + family; if (ctx.measureText(text).width <= maxW) break; s -= size * .03; } while (s > min);
+    return s;
+  }
+  function line(ctx, text, x, y) { ctx.direction = rtl(text) ? 'rtl' : 'ltr'; ctx.textAlign = 'center'; ctx.fillText(text, x, y); }
+  // one round sticker centred on (cx, cy): ring 2.2 mm, white 0.6, inner ring 0.4, then mascot, line, name, logo
+  function sticker(ctx, a, cx, cy, k, i, o, pal) {
+    var p = pal[(i + Math.floor(i / 4)) % pal.length], R = 22 * k;  // colours step one place each row, so no column is one colour
+    ctx.save();
+    ctx.beginPath(); ctx.arc(cx, cy, R, 0, Math.PI * 2); ctx.fillStyle = p[0]; ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy, R - 2.2 * k, 0, Math.PI * 2); ctx.fillStyle = '#fff'; ctx.fill();
+    ctx.beginPath(); ctx.arc(cx, cy, R - 3.0 * k, 0, Math.PI * 2); ctx.lineWidth = .4 * k; ctx.strokeStyle = p[1]; ctx.stroke();
+    var y = cy - 17.8 * k;
+    var m = a.m[i % a.m.length];
+    if (m) {
+      var bw = 21 * k, bh = 16 * k, s = Math.min(bw / m.naturalWidth, bh / m.naturalHeight), w = m.naturalWidth * s, hh = m.naturalHeight * s;
+      ctx.drawImage(m, cx - w / 2, y + (bh - hh) / 2, w, hh);
+    }
+    y += 16 * k + 1.4 * k;
+    ctx.fillStyle = DEEP; ctx.textBaseline = 'middle';
+    var ts = fit(ctx, o.phrase, 800, 5 * k, FONT_D, 33 * k, 2.6 * k);
+    line(ctx, o.phrase, cx, y + 2.5 * k + (5 * k - ts) * .05);
+    y += 5 * k + .9 * k;
+    var lh = 3.1 * k * 1.15;
+    if (o.name) {
+      ctx.fillStyle = INK;
+      fit(ctx, o.name, 800, 3.1 * k, FONT_D, 30 * k, 1.5 * k);
+      line(ctx, o.name, cx, y + lh / 2);
+      y += lh;
+    } else {
+      ctx.fillStyle = BLANK; ctx.font = '700 ' + (3.1 * k) + 'px ' + FONT_D;
+      var bt = o.blank, bwid = ctx.measureText(bt).width;
+      line(ctx, bt, cx, y + lh / 2);
+      y += lh + 1 * k;
+      ctx.setLineDash([.9 * k, .7 * k]); ctx.lineWidth = .35 * k; ctx.strokeStyle = DASH;
+      ctx.beginPath(); ctx.moveTo(cx - bwid * .35, y); ctx.lineTo(cx + bwid * .35, y); ctx.stroke(); ctx.setLineDash([]);
+      y += .35 * k;
+    }
+    if (a.logo) { var lw = 9 * k, lhh = lw * a.logo.naturalHeight / a.logo.naturalWidth; ctx.drawImage(a.logo, cx - lw / 2, y + .8 * k, lw, lhh); }
+    ctx.restore();
+  }
+  // the whole A4 page, W px wide (W = 2480 for print)
+  JT.stkSheet = function (cv, W, o, a) {
+    var k = W / 210, H = Math.round(297 * k);
+    cv.width = Math.round(W); cv.height = H;
+    var ctx = cv.getContext('2d'), pal = palette(o);
+    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, cv.width, H);
+    var gapX = 4.66, gapY = 11, left = (210 - (4 * 44 + 3 * gapX)) / 2, top = 12;
+    for (var i = 0; i < 20; i++) {
+      var col = i % 4, row = Math.floor(i / 4);
+      // RTL like the approved sheet: the first sticker sits top right
+      var cx = (210 - left - 22 - col * (44 + gapX)) * k, cy = (top + 22 + row * (44 + gapY)) * k;
+      sticker(ctx, a, cx, cy, k, i, o, pal);
+    }
+    if (a.wm) { ctx.save(); ctx.globalAlpha = .14; var ww = 120 * k, wh = ww * a.wm.naturalHeight / a.wm.naturalWidth; ctx.drawImage(a.wm, (W - ww) / 2, (H - wh) / 2, ww, wh); ctx.restore(); }
+    // footer line: our name and site, small, bottom centre
+    var foot = T('stk.foot').split('{b}'), runs = [[foot[0], 500, FOOT], [T('stk.footB'), 800, DEEP], [foot[1], 500, FOOT]];
+    var fs = 2.7 * k, dirR = JT.lang === 'ar', total = 0;
+    ctx.textBaseline = 'alphabetic'; ctx.direction = dirR ? 'rtl' : 'ltr'; ctx.textAlign = dirR ? 'right' : 'left';
+    runs.forEach(function (r) { ctx.font = r[1] + ' ' + fs + 'px ' + FONT_T; r.w = ctx.measureText(r[0]).width; total += r.w; });
+    var x = dirR ? (W + total) / 2 : (W - total) / 2, fy = H - 4.2 * k - fs * .15;
+    runs.forEach(function (r) { ctx.font = r[1] + ' ' + fs + 'px ' + FONT_T; ctx.fillStyle = r[2]; ctx.fillText(r[0], x, fy); x += dirR ? -r.w : r.w; });
+    return cv;
+  };
+  // one sticker alone, for the close-up preview (S px square)
+  JT.stkOne = function (cv, S, o, a, i) {
+    var k = S / 46; cv.width = cv.height = Math.round(S);
+    var ctx = cv.getContext('2d'); ctx.clearRect(0, 0, S, S);
+    sticker(ctx, a, S / 2, S / 2, k, i || 0, o, palette(o));
+  };
+
+  /* ---------- PDF: one A4 page holding one JPEG (DCTDecode), written by hand ---------- */
+  JT.stkPdf = function (jpegBytes, pw, ph, title) {
+    var enc = new TextEncoder(), parts = [], offs = [], len = 0;
+    function add(x) { var b = typeof x === 'string' ? enc.encode(x) : x; parts.push(b); len += b.length; }
+    function obj(n, body) { offs[n] = len; add(n + ' 0 obj\n'); body(); add('\nendobj\n'); }
+    var W = 595.28, H = 841.89, content = 'q ' + W + ' 0 0 ' + H + ' 0 0 cm /Im0 Do Q';
+    // PDF strings: the title as UTF-16BE hex so Arabic survives in the document properties
+    var t16 = 'FEFF'; for (var i = 0; i < title.length; i++) t16 += ('000' + title.charCodeAt(i).toString(16)).slice(-4);
+    add('%PDF-1.4\n%\xE2\xE3\xCF\xD3\n');
+    obj(1, function () { add('<< /Type /Catalog /Pages 2 0 R >>'); });
+    obj(2, function () { add('<< /Type /Pages /Kids [3 0 R] /Count 1 >>'); });
+    obj(3, function () { add('<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + W + ' ' + H + '] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>'); });
+    obj(4, function () { add('<< /Type /XObject /Subtype /Image /Width ' + pw + ' /Height ' + ph + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + jpegBytes.length + ' >>\nstream\n'); add(jpegBytes); add('\nendstream'); });
+    obj(5, function () { add('<< /Length ' + content.length + ' >>\nstream\n' + content + '\nendstream'); });
+    obj(6, function () { add('<< /Title <' + t16.toUpperCase() + '> /Producer (judymarketing.com) /Creator (Judy Marketing merchant tools) >>'); });
+    var xref = len, x = 'xref\n0 7\n0000000000 65535 f \n';
+    for (var n = 1; n <= 6; n++) x += ('000000000' + offs[n]).slice(-10) + ' 00000 n \n';
+    add(x + 'trailer\n<< /Size 7 /Root 1 0 R /Info 6 0 R >>\nstartxref\n' + xref + '\n%%EOF\n');
+    return new Blob(parts, { type: 'application/pdf' });
+  };
+  function toJpeg(cv) {
+    return new Promise(function (ok, bad) {
+      if (cv.toBlob) cv.toBlob(function (b) { if (!b) return bad(); b.arrayBuffer().then(function (ab) { ok(new Uint8Array(ab)); }, bad); }, 'image/jpeg', .92);
+      else { try { var d = atob(cv.toDataURL('image/jpeg', .92).split(',')[1]), u = new Uint8Array(d.length); for (var i = 0; i < d.length; i++) u[i] = d.charCodeAt(i); ok(u); } catch (e) { bad(e); } }
+    });
+  }
+  JT.stkMake = function (o) {
+    return assets().then(function (a) {
+      var cv = document.createElement('canvas');
+      JT.stkSheet(cv, 2480, o, a);
+      return toJpeg(cv).then(function (jpg) {
+        var title = o.name ? T('tools.stk.name') + ': ' + o.name : T('tools.stk.name');
+        var blob = JT.stkPdf(jpg, cv.width, cv.height, title);
+        cv.width = cv.height = 1; // free the big canvas at once (phones)
+        return blob;
+      });
+    });
+  };
+  function save(blob, name) {
+    var url = URL.createObjectURL(blob), a = h('a', { href: url, download: name, style: 'display:none' });
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { a.remove(); URL.revokeObjectURL(url); }, 4000);
+  }
+  function fileName(o) {
+    if (!o.name) return T('stk.fileBlank');
+    var n = o.name.replace(/[\\/:*?"<>|#%]+/g, '').replace(/\s+/g, '-').slice(0, 40);
+    return T('stk.file', { n: n });
+  }
+
+  /* ---------- the form ---------- */
+  function controls(state, onChange) {
+    var name = JT.textField({ id: 'stk-name', label: T('stk.name'), placeholder: T('stk.namePh'), help: T('stk.nameHelp'), value: state.name, maxlength: 40, onInput: function () { state.name = name.get(); onChange('name'); } });
+    var phrases = T('stk.phrases');
+    var phrase = JT.seg({ id: 'stk-phrase', label: T('stk.phrase'), value: state.phrase, options: phrases.map(function (p) { return [p, p]; }), onChange: function (v) { state.phrase = v; onChange('phrase'); } });
+    phrase.el.classList.add('jt-stk__phr');
+    // colour swatches: a radio group drawn as rings (the Judy mix shows its four colours)
+    var sw = h('div', { class: 'jt-stk__sw' });
+    var own = h('input', { type: 'color', class: 'jt-stk__own', value: state.own || '#5b47d6', 'aria-label': T('stk.pal.own') });
+    PAL_KEYS.concat(['own']).forEach(function (k) {
+      var inp = h('input', { type: 'radio', name: 'jt-stk-pal', value: k, class: 'jt-sr' });
+      if (state.pal === k) inp.checked = true;
+      inp.addEventListener('change', function () { state.pal = k; onChange('pal'); if (k === 'own') own.click(); });
+      var dot = k === 'judy' ? h('i', { class: 'jt-stk__dot jt-stk__dot--mix' }) : k === 'own' ? h('i', { class: 'jt-stk__dot jt-stk__dot--own', style: '--c:' + (state.own || '#5b47d6') }) : h('i', { class: 'jt-stk__dot', style: '--c:' + PALS[k][0][0] + ';--c2:' + PALS[k][0][1] });
+      sw.appendChild(h('label', { class: 'jt-stk__o', title: T('stk.pal.' + k) }, [inp, dot, h('span', { text: T('stk.pal.' + k) })]));
+    });
+    own.addEventListener('input', function () {
+      state.own = own.value; state.pal = 'own';
+      var r = sw.querySelector('input[value="own"]'); if (r) r.checked = true;
+      var d = sw.querySelector('.jt-stk__dot--own'); if (d) d.style.setProperty('--c', own.value);
+      onChange('pal');
+    });
+    var colors = h('fieldset', { class: 'jt-seg jt-stk__colors' }, [h('legend', { class: 'jt-lab', text: T('stk.colors') }), sw, own, h('p', { class: 'jt-help', text: T('stk.ownHelp') })]);
+    var msg = h('p', { class: 'jt-stk__msg', role: 'status' });
+    var btn = JT.btn(T('stk.dl'), { icon: 'download', cls: 'jt-stk__dl' });
+    btn.addEventListener('click', function () {
+      if (btn.disabled) return;
+      btn.disabled = true; btn.classList.add('is-busy'); btn.querySelector('.jt-bl').textContent = T('stk.dlBusy'); msg.textContent = '';
+      var o = opts(state);
+      JT.stkMake(o).then(function (blob) {
+        save(blob, fileName(o));
+        if (JT.track) JT.track('pdf', 'stk');
+        btn.classList.add('is-done'); btn.querySelector('.jt-bl').textContent = T('stk.dlDone');
+        setTimeout(function () { btn.classList.remove('is-done'); btn.querySelector('.jt-bl').textContent = T('stk.dl'); }, 3200);
+      }, function () { msg.textContent = T('stk.dlFail'); btn.querySelector('.jt-bl').textContent = T('stk.dl'); })
+        .then(function () { btn.disabled = false; btn.classList.remove('is-busy'); });
+    });
+    var tips = h('div', { class: 'jt-stk__tips' }, [h('h3', { class: 'jt-stk__tt', text: T('stk.tipsT') }), h('ol', {}, T('stk.tips').map(function (t, i) { return h('li', {}, [h('b', { class: 'jt-num', text: String(i + 1) }), h('span', { text: t })]); }))]);
+    return { name: name, phrase: phrase, colors: colors, btn: btn, msg: msg, tips: tips };
+  }
+  function opts(state) { return { name: (state.name || '').trim(), phrase: state.phrase, pal: state.pal, own: state.own, blank: T('stk.blank') }; }
+
+  // previews: redraw on the next frame, never more than once a frame
+  function painter(fn) {
+    var queued = false;
+    return function () { if (queued) return; queued = true; requestAnimationFrame(function () { queued = false; fn(); }); };
+  }
+  function sheetCanvas(state, a) {
+    var cv = h('canvas', { class: 'jt-stk__cv', role: 'img', 'aria-label': T('stk.sheetAria') });
+    var draw = function () {
+      var w = cv.clientWidth || cv.parentNode && cv.parentNode.clientWidth || 420, dpr = Math.min(2, window.devicePixelRatio || 1);
+      JT.stkSheet(cv, Math.min(1400, Math.round(w * dpr)), opts(state), a);
+    };
+    return { el: cv, draw: draw };
+  }
+  function oneCanvas(state, a) {
+    var cv = h('canvas', { class: 'jt-stk__one', role: 'img', 'aria-label': T('stk.zoomAria') });
+    var idx = 0;
+    var draw = function () {
+      var w = cv.clientWidth || 300, dpr = Math.min(2, window.devicePixelRatio || 1);
+      JT.stkOne(cv, Math.round(w * dpr), opts(state), a, idx);
+    };
+    return { el: cv, draw: draw, turn: function () { idx = (idx + 1) % 4; } };
+  }
+
+  JT.tools.stk = {
+    noLead: true,
+    preview: function () {
+      // hub tile: three mini stickers
+      return h('div', { class: 'jt-pv__stk' }, [0, 1, 2].map(function (i) { var p = PALS.judy[i]; return h('span', { style: '--c:' + p[0] + ';--c2:' + p[1] }, [h('b', { text: T('stk.phrases')[0] })]); }));
+    },
+    render: function (el) {
+      var saved = JT.store.get('stk') || {};
+      var state = { name: saved.name || '', phrase: T('stk.phrases').indexOf(saved.phrase) >= 0 ? saved.phrase : T('stk.phrases')[0], pal: saved.pal || 'judy', own: saved.own || '#5b47d6' };
+      var root = h('div', { class: 'jt-stk' });
+      el.appendChild(root);
+      el.appendChild(JT.nextStep({ title: T('stk.nextT'), text: T('stk.nextP'), btn: T('stk.nextBtn'), href: '/' + JT.lang + '/-/page-' + JT.CFG.svc.prices.page, wa: T('stk.nextWa') }));
+      var wait = h('p', { class: 'jt-stk__wait', text: T('stk.dlBusy') }); root.appendChild(wait);
+      assets().then(function (a) {
+        wait.remove();
+        var redraws = [], one = null, lastName = state.name;
+        var c = controls(state, function (what) {
+          JT.store.set('stk', state);
+          if (one && what === 'pal' && !reduce) one.turn();
+          redraws.forEach(function (f) { f(); });
+          if (what === 'name' && one && !reduce) { one.el.classList.remove('is-stamp'); void one.el.offsetWidth; one.el.classList.add('is-stamp'); }
+          if (what === 'name' && state.name && state.name !== lastName) { lastName = state.name; JT.announce(T('stk.liveSay', { n: state.name })); }
+        });
+        var sheet = sheetCanvas(state, a);
+        var paper = h('div', { class: 'jt-stk__paper' }, [sheet.el]);
+        // look B «ملصقك عن قرب» (owner's pick 7 Dec 2026): one sticker big on a stage, the form beside it, the whole sheet small underneath
+        one = oneCanvas(state, a);
+        root.appendChild(h('div', { class: 'jt-stk__stage' }, [
+          h('div', { class: 'jt-stk__zoom' }, [h('p', { class: 'jt-stk__k', text: T('stk.one') }), h('div', { class: 'jt-stk__disc' }, [one.el])]),
+          h('div', { class: 'jt-stk__form' }, [c.name.el, c.phrase.el, c.colors, h('div', { class: 'jt-stk__act' }, [c.btn, c.msg])])
+        ]));
+        root.appendChild(h('div', { class: 'jt-stk__strip' }, [
+          h('div', { class: 'jt-stk__mini' }, [paper]),
+          h('div', { class: 'jt-stk__side' }, [h('h2', { class: 'jt-stk__st', text: T('stk.sheet') }), h('p', { class: 'jt-help', text: T('stk.sheetSub') }), c.tips, JT.how(T('stk.howT'), T('stk.how'))])
+        ]));
+        redraws.push(painter(one.draw));
+        redraws.push(painter(sheet.draw));
+        redraws.forEach(function (f) { f(); });
+        var rw; window.addEventListener('resize', function () { clearTimeout(rw); rw = setTimeout(function () { redraws.forEach(function (f) { f(); }); }, 150); });
+      });
     }
   };
 })();
