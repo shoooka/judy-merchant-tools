@@ -1510,3 +1510,57 @@ body.jt-page #main-content > .container { max-width: none !important; padding-le
   #jt-app .jt-stk__strip { grid-template-columns: 1fr; gap: 20px; }
   #jt-app .jt-stk__mini { width: min(240px, 70vw); margin-inline: auto; }
 }
+
+/* ---------- tool 19 «حصاد متجرك 2026» (19 Dec 2026). owner's pick: trophy + receipt merged, light card ---------- */
+#jt-app .jt-wr__wait { padding: 40px 0; text-align: center; color: var(--ink3); font-weight: 700; }
+#jt-app .jt-wr__stage { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 36px; align-items: start; background: radial-gradient(70% 60% at 25% 20%, #efeaff 0%, rgba(239, 234, 255, 0) 70%), var(--lav2); border: 1px solid var(--line); border-radius: 28px; padding: 36px; }
+#jt-app .jt-wr__form { background: #fff; border: 1px solid var(--line); border-radius: var(--r); padding: 26px; box-shadow: var(--sh); display: grid; gap: 16px; }
+#jt-app .jt-wr__form .jt-in { font-size: 17px; min-height: 52px; }
+#jt-app .jt-wr__form .jt-field + .jt-field { margin-top: 0; }
+#jt-app .jt-wr__two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+#jt-app .jt-wr__sel { appearance: none; -webkit-appearance: none; width: 100%; cursor: pointer; background-image: linear-gradient(45deg, transparent 50%, var(--ink3) 50%), linear-gradient(135deg, var(--ink3) 50%, transparent 50%); background-size: 6px 6px; background-repeat: no-repeat; background-position: left 18px center, left 12px center; padding-inline-end: 36px; }
+#jt-app[dir="ltr"] .jt-wr__sel { background-position: right 12px center, right 18px center; }
+#jt-app .jt-wr__chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+#jt-app .jt-wr__chip { font: inherit; font-size: 14px; font-weight: 700; color: var(--vd); background: var(--lav); border: 1.5px solid transparent; border-radius: 999px; min-height: 40px; padding: 0 14px; cursor: pointer; transition: background-color .2s, border-color .2s, transform .16s var(--ease); }
+#jt-app .jt-wr__chip:hover { background: var(--lav3); }
+#jt-app .jt-wr__chip:active { transform: scale(.96); }
+#jt-app .jt-wr__chip[aria-pressed="true"] { background: #fff8e1; border-color: var(--gold); color: var(--gold-d); }
+#jt-app .jt-wr__cnt { text-align: end; }
+#jt-app .jt-wr__priv { display: flex; gap: 8px; align-items: flex-start; font-size: 13.5px; color: var(--ok); background: var(--okbg); border-radius: var(--r3); padding: 10px 12px; line-height: 1.6; }
+#jt-app .jt-wr__priv .jt-ic { width: 18px; height: 18px; margin-top: 2px; }
+#jt-app .jt-wr__side { display: grid; gap: 18px; justify-items: stretch; position: sticky; top: 90px; }
+#jt-app .jt-wr__ph { display: grid; justify-items: center; gap: 10px; }
+#jt-app .jt-wr__k { font-size: 14px; font-weight: 800; color: var(--ink3); }
+#jt-app .jt-wr__frame { width: min(340px, 100%); aspect-ratio: 1080 / 1920; border-radius: 22px; overflow: hidden; background: #f1efff; box-shadow: 0 2px 4px rgba(25, 23, 68, .08), 0 30px 50px -22px rgba(60, 50, 160, .45); outline: 7px solid #fff; }
+#jt-app .jt-wr__cv { display: block; width: 100%; height: 100%; }
+#jt-app .jt-wr__note { font-size: 13.5px; color: var(--ink3); text-align: center; }
+#jt-app .jt-wr__frame.is-sample + .jt-wr__note { color: var(--vd); font-weight: 700; }
+#jt-app .jt-wr__act { display: grid; gap: 10px; }
+#jt-app .jt-wr__dl, #jt-app .jt-wr__sh { width: 100%; min-height: 54px; font-size: 16px; }
+#jt-app .jt-wr__dl.is-busy, #jt-app .jt-wr__sh.is-busy { opacity: .75; cursor: progress; }
+#jt-app .jt-wr__dl.is-done { background: var(--ok); box-shadow: 0 8px 18px -8px rgba(15, 122, 85, .6); }
+#jt-app .jt-wr__msg { font-size: 13.5px; color: var(--bad); }
+#jt-app .jt-wr__msg:empty { display: none; }
+#jt-app .jt-wr__tips { padding-top: 4px; }
+#jt-app .jt-wr__tt { font-size: 15px; font-weight: 800; color: var(--navy); margin-bottom: 10px; }
+#jt-app .jt-wr__tips ol { display: grid; gap: 8px; }
+#jt-app .jt-wr__tips li { display: grid; grid-template-columns: 26px 1fr; gap: 10px; align-items: start; font-size: 14.5px; color: var(--ink2); line-height: 1.65; }
+#jt-app .jt-wr__tips li b { width: 26px; height: 26px; border-radius: 50%; background: var(--lav); color: var(--vd); display: grid; place-items: center; font-size: 13px; font-weight: 800; margin-top: 1px; }
+#jt-app .jt-wr__closed { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 36px; align-items: center; background: var(--lav2); border: 1px solid var(--line); border-radius: 28px; padding: 36px; }
+#jt-app .jt-wr__closedtxt { display: grid; gap: 14px; justify-items: start; }
+#jt-app .jt-wr__closed .jt-wr__frame { justify-self: center; width: min(300px, 100%); }
+/* hub tile preview: a little receipt total */
+#jt-app .jt-pv__wrap { display: grid; justify-items: center; background: #fffdf7; border-radius: 6px; padding: 8px 16px 10px; box-shadow: 0 6px 14px -8px rgba(25, 23, 68, .35); border-top: 4px solid var(--gold); transform: rotate(-2deg); }
+#jt-app .jt-pv__wrapn { font-family: 'Baloo Bhaijaan 2', 'Almarai', sans-serif; font-size: 26px; font-weight: 800; color: var(--v); line-height: 1.1; }
+#jt-app .jt-pv__wrap i { font-style: normal; font-size: 10px; font-weight: 800; color: var(--navy); }
+@media (max-width: 900px) {
+  #jt-app .jt-wr__stage, #jt-app .jt-wr__closed { grid-template-columns: 1fr; padding: 18px; gap: 22px; border-radius: 22px; }
+  #jt-app .jt-wr__side { position: static; }
+  #jt-app .jt-wr__frame { width: min(250px, 72vw); }
+  #jt-app .jt-wr__form { padding: 18px; }
+}
+@media (max-width: 420px) { #jt-app .jt-wr__two { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: no-preference) {
+  #jt-app .jt-wr__frame.is-tick { animation: jt-wr-tick .3s var(--ease); }
+  @keyframes jt-wr-tick { from { transform: scale(.985); } to { transform: none; } }
+}

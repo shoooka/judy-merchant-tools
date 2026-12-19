@@ -1,4 +1,4 @@
-/* JUDY - MERCHANT TOOLS bundle, built 2026-12-07T07:15 */
+/* JUDY - MERCHANT TOOLS bundle, built 2026-12-19T02:20 */
 
 /* ---- src/icons.js ---- */
 /* icons: one stroke family (24px grid, 1.9 stroke, round caps), plus the real WhatsApp mark */
@@ -13,6 +13,9 @@
     search: S('<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>'),
     copy: S('<rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>'),
     ext: S('<path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>'),
+    trophy: S('<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5v1a3 3 0 0 0 3 3"/><path d="M16 6h3v1a3 3 0 0 1-3 3"/><path d="M12 13v4"/><path d="M8.5 20h7"/><path d="M10 17h4v3h-4z"/>'),
+    share: S('<path d="M12 15V4"/><path d="M8 8l4-4 4 4"/><path d="M6 12v7a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-7"/>'),
+    lock: S('<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'),
     download: S('<path d="M12 4v11"/><path d="M7 10l5 5 5-5"/><path d="M5 20h14"/>'),
     upload: S('<path d="M12 16V5"/><path d="M7 10l5-5 5 5"/><path d="M5 20h14"/>'),
     refresh: S('<path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 20v-4h-4"/>'),
@@ -1790,6 +1793,111 @@ window.JT_I18N.en = {
   };
 })();
 
+/* ---- i18n/wrap.ar.js ---- */
+/* Arabic words: tool 19 «حصاد متجرك 2026» (idea box row 67, owner's yes 19 Dec 2026; her look pick = trophy + receipt merged, light background).
+   Merged into JT_I18N.ar. No shadda in shopper text. */
+(function () {
+  var D = window.JT_I18N.ar;
+  D.tools.wrap = { name: 'حصاد متجرك 2026', short: 'اكتب أرقام سنتك وتطلع لك فاتورة سنة متجرك صورة ستوري جاهزة تنشرها', go: 'سو فاتورة سنتك', icon: 'trophy', badge: 'new',
+    tags: 'حصاد متجرك 2026 حصاد السنة ملخص السنة للمتجر سنتك في متجرك ستوري نهاية السنة wrapped سبوتيفاي راب متجر سلة احصائيات المتجر عدد الطلبات اكثر منتج مبيعا',
+    h1: 'حصاد متجرك 2026: سو فاتورة سنتك وانشرها ستوري', lead: 'اكتب عدد طلباتك وأكثر منتج انباع وأقوى شهر وأبعد مدينة وصلها طلبك، وتطلع لك صورة ستوري جاهزة باسم متجرك تنزلها وتنشرها. مجانية وبدون تسجيل.', say: 'سنة كاملة من الشغل، تستاهل تحتفل فيها', related: ['seasons', 'stk', 'profit'] };
+  D.hub.lead = D.hub.lead.replace('18 أداة', '19 أداة');
+  D.hub.groups.market.goalSub = 'حصاد السنة، المشاهير، ملصقات الشكر، المواسم، الواتساب';
+  D.wrap = {
+    facts: ['مجانية', 'بدون تسجيل', 'صورة ستوري 1080×1920'],
+    year: '2026',
+    name: 'اسم متجرك', namePh: 'مثل: متجر لمسة ورد',
+    orders: 'كم طلب وصلك في 2026؟', ordersPh: 'مثل: 850', ordersHelp: 'تلقاه في لوحة سلة: الطلبات، أو التقارير.',
+    product: 'أكثر منتج انباع', productPh: 'مثل: عطر العود الملكي',
+    month: 'أقوى شهر عندك', monthPick: 'اختر الشهر',
+    months: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'],
+    city: 'أبعد مدينة وصلها طلب', cityPh: 'مثل: تبوك',
+    cities: ['الرياض', 'جدة', 'مكة المكرمة', 'المدينة المنورة', 'الدمام', 'الخبر', 'الأحساء', 'القطيف', 'الطائف', 'تبوك', 'بريدة', 'عنيزة', 'حائل', 'أبها', 'خميس مشيط', 'نجران', 'جازان', 'الباحة', 'عرعر', 'سكاكا', 'القريات', 'حفر الباطن', 'الجبيل', 'ينبع', 'العلا', 'رفحاء', 'طريف', 'بيشة', 'الخرج', 'المجمعة', 'الكويت', 'البحرين', 'قطر', 'الإمارات', 'عمان'],
+    customers: 'عدد العملاء', opt: '(اختياري)', customersPh: 'مثل: 600',
+    goal: 'السنة الجاية هدفي…', goalPh: 'اكتب هدفك بكلماتك، أو اختر واحد من تحت',
+    goals: ['أوصل 1000 طلب', 'أفتح فرع ثاني', 'أطلق منتج جديد', 'أوصل لكل مدن المملكة'],
+    goalsAria: 'أمثلة جاهزة للهدف',
+    left: 'باقي {n} حرف',
+    errOrders: 'اكتب عدد طلباتك بالأرقام، مثل 850',
+    card: {
+      pill: 'حصاد متجري', sub: 'فاتورة سنة كاملة من الشغل', storeBlank: 'متجري',
+      product: 'أكثر منتج انباع', month: 'أقوى شهر', city: 'أبعد مدينة وصلها طلب', customers: 'عدد العملاء',
+      total1: 'المجموع:', total2: 'طلبات السنة',
+      goal: 'السنة الجاية هدفي',
+      stamp: ['سنة', 'تستاهل', 'التتويج'],
+      foot: 'سو فاتورة سنتك مجانا: ', site: 'judymarketing.com',
+      sample: 'مثال'
+    },
+    sampleData: { name: 'متجر مثال', orders: 1234, product: 'اسم أكثر منتج انباع', month: 10, city: 'أبعد مدينة', customers: 567, goal: 'أوصل لكل مدن المملكة' },
+    preview: 'كرتك', previewSub: 'تتغير مع كل رقم تكتبه', previewSample: 'هذا مثال، اكتب أرقامك وتصير فاتورتك',
+    cvAria: 'معاينة فاتورة سنة متجرك',
+    dl: 'نزل الصورة', dlBusy: 'نجهز الصورة…', dlDone: 'نزلت الصورة، انشرها ستوري',
+    share: 'شاركها ستوري', shareText: 'حصاد متجري 2026 🏆 سويت فاتورة سنتي من judymarketing.com',
+    dlFail: 'ما قدرنا نجهز الصورة في هالمتصفح. جرب من كروم أو سفاري المحدث.',
+    needOrders: 'اكتب عدد طلباتك أول، وبعدها نزل الصورة',
+    file: 'حصاد-{n}-2026.png', fileBlank: 'حصاد-متجري-2026.png',
+    priv: 'أرقامك تبقى في جهازك، ما نحفظها عندنا ولا نرسلها لأحد.',
+    tipsT: 'كيف تنشرها', tips: ['نزلها أو اضغط «شاركها ستوري» وتطلع لك تطبيقاتك على طول.', 'في سناب وانستقرام اختر القصة، والصورة مقاسها جاهز للستوري.', 'اكتب معها شكر لعملائك، هم اللي سووا هالأرقام.'],
+    howT: 'وش يصير بأرقامي؟', how: ['الصورة تترسم في متصفحك أنت، وما ترسل أرقامك لأي مكان.', 'تقدر تخلي أي خانة فاضية إلا عدد الطلبات، والسطر الفاضي يختفي من الفاتورة.', 'الأرقام تكتبها أنت من لوحة سلة، ونحن ما نشوفها ولا نعدلها.'],
+    liveSay: 'تحدثت الفاتورة',
+    closedT: 'حصاد 2026 خلص، ونرجع آخر 2027', closedP: 'شكرا لكل تاجر سوى فاتورة سنته. نرجع لكم آخر 2027 بحصاد جديد، وإلى ذاك الوقت تصفح أدواتنا المجانية الثانية.',
+    closedBtn: 'تصفح كل الأدوات',
+    nextT: 'تبي 2027 تكون أقوى؟', nextP: 'نصمم متجرك ونجهزه للمواسم والعروض، عشان فاتورة السنة الجاية تكون أكبر.', nextBtn: 'تصفح أسعار التصميم', nextWa: 'السلام عليكم، سويت حصاد متجري 2026 وأبي أجهز متجري لسنة 2027'
+  };
+})();
+
+/* ---- i18n/wrap.en.js ---- */
+/* English words: tool 19 «حصاد متجرك 2026» (Your store's 2026 wrapped). Merged into JT_I18N.en. */
+(function () {
+  var D = window.JT_I18N.en;
+  D.tools.wrap = { name: 'Your store 2026 wrapped', short: 'Type your year numbers and get a ready story image of your store year receipt', go: 'Make your year receipt', icon: 'trophy', badge: 'new',
+    tags: 'store wrapped 2026 year in review salla store story year end stats orders best seller',
+    h1: 'Your store 2026 wrapped: make your year receipt and post it', lead: 'Type your orders, best seller, best month and the farthest city you shipped to, and get a ready story image with your store name. Free, no sign-up.', say: 'A whole year of work deserves a celebration', related: ['seasons', 'stk', 'profit'] };
+  D.hub.lead = D.hub.lead.replace('18 tools', '19 tools');
+  D.hub.groups.market.goalSub = 'Year wrapped, creators, thank-you stickers, seasons, WhatsApp';
+  D.wrap = {
+    facts: ['Free', 'No sign-up', 'Story image 1080×1920'],
+    year: '2026',
+    name: 'Store name', namePh: 'e.g. Rose Touch',
+    orders: 'How many orders in 2026?', ordersPh: 'e.g. 850', ordersHelp: 'Find it in your Salla dashboard: Orders or Reports.',
+    product: 'Best seller', productPh: 'e.g. Royal oud perfume',
+    month: 'Best month', monthPick: 'Pick a month',
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+    city: 'Farthest city you shipped to', cityPh: 'e.g. Tabuk',
+    cities: ['Riyadh', 'Jeddah', 'Makkah', 'Madinah', 'Dammam', 'Khobar', 'Al Ahsa', 'Taif', 'Tabuk', 'Buraydah', 'Hail', 'Abha', 'Khamis Mushait', 'Najran', 'Jazan', 'Al Baha', 'Arar', 'Sakaka', 'Jubail', 'Yanbu', 'AlUla', 'Kuwait', 'Bahrain', 'Qatar', 'UAE', 'Oman'],
+    customers: 'Customers', opt: '(optional)', customersPh: 'e.g. 600',
+    goal: 'Next year my goal is…', goalPh: 'Type your goal, or tap one below',
+    goals: ['Reach 1,000 orders', 'Open a second branch', 'Launch a new product', 'Ship to every city in Saudi'],
+    goalsAria: 'Ready goal examples',
+    left: '{n} letters left',
+    errOrders: 'Type your orders as a number, e.g. 850',
+    card: {
+      pill: 'My store wrapped', sub: 'A year of work, one receipt', storeBlank: 'My store',
+      product: 'Best seller', month: 'Best month', city: 'Farthest city', customers: 'Customers',
+      total1: 'Total:', total2: 'orders this year',
+      goal: 'Next year my goal is',
+      stamp: ['A year', 'worth a', 'trophy'],
+      foot: 'Make your year receipt free: ', site: 'judymarketing.com',
+      sample: 'Sample'
+    },
+    sampleData: { name: 'Sample store', orders: 1234, product: 'Your best seller', month: 10, city: 'Farthest city', customers: 567, goal: 'Ship to every city in Saudi' },
+    preview: 'Your card', previewSub: 'Updates with every number you type', previewSample: 'This is a sample: type your numbers and it becomes yours',
+    cvAria: 'Preview of your store year receipt',
+    dl: 'Download the image', dlBusy: 'Preparing the image…', dlDone: 'Downloaded, post it as a story',
+    share: 'Share as a story', shareText: 'My store 2026 wrapped 🏆 made at judymarketing.com',
+    dlFail: 'We could not prepare the image in this browser. Try an up-to-date Chrome or Safari.',
+    needOrders: 'Type your orders first, then download',
+    file: 'wrapped-{n}-2026.png', fileBlank: 'my-store-wrapped-2026.png',
+    priv: 'Your numbers stay on your device. We do not save or send them.',
+    tipsT: 'How to post it', tips: ['Download it, or tap «Share as a story» to open your apps.', 'In Snapchat or Instagram pick Story: the image is already story size.', 'Add a thank-you to your customers: they made these numbers.'],
+    howT: 'What happens to my numbers?', how: ['The image is drawn in your own browser; your numbers go nowhere.', 'Every field is optional except orders; an empty line disappears from the receipt.', 'You type the numbers from your Salla dashboard; we never see or change them.'],
+    liveSay: 'Receipt updated',
+    closedT: '2026 wrapped is over: back at the end of 2027', closedP: 'Thank you to every merchant who made a year receipt. We will be back at the end of 2027; until then, browse our other free tools.',
+    closedBtn: 'Browse all tools',
+    nextT: 'Want a stronger 2027?', nextP: 'We design your store and get it ready for seasons and offers, so next year receipt is bigger.', nextBtn: 'Browse design prices', nextWa: 'Hello, I made my store 2026 wrapped and want my store ready for 2027'
+  };
+})();
+
 /* ---- src/data/themes.js ---- */
 /* Salla theme store data, read 2026-11-22 from salla.com/themes (research/facts-20261122.md). [id, name, developer, shown price SAR, rating, ratings count, demo store categories, by Salla] */
 window.JT_THEMES = [[1375036016, "رائد", "سلة", 0, 4.5, 2, ["electronics"], 1], [946727618, "كليك", "سلة", 0, 4.9, 1140, ["home"], 1], [1661298851, "عطاء", "سلة", 0, 4.9, 28, ["charity"], 1], [1046112065, "وسام", "سلة", 228, 4.9, 166, ["home"], 1], [1355517291, "ماركت", "سلة", 228, 4.9, 20, ["grocery"], 1], [1307231275, "منيو", "سلة", 228, 4.9, 11, ["food"], 1], [1587789257, "رقمي", "سلة", 228, 5, 11, ["digital"], 1], [1248180887, "موعد", "سلة", 228, 4.5, 4, ["clinic"], 1], [520022191, "مُختلف", "سلة", 228, 4.9, 34, ["grocery"], 1], [170177462, "زين", "سلة", 228, 4.9, 45, ["electronics"], 1], [546250460, "امتياز", "سلة", 228, 4.6, 90, ["electronics"], 1], [3401524, "عالي", "مؤسسة عادل الجهمي لتقنية المعلومات", 296.4, 5, 1560, ["digital"], 0], [1777895842, "اروماتك", "أحمد عبدالغني", 330.6, 5, 4, ["beauty"], 0], [1399399001, "سيليا", "Selia Tech", 395.58, 5, 1391, ["fashion"], 0], [1499917793, "ملاك", "أفتر أدز", 342, 4.9, 1048, ["electronics"], 0], [137195413, "جلامور", "Madar Technical Solutions FZC", 285, 4.7, 815, ["gifts", "beauty", "home"], 0], [468249652, "لوفيزا", "Madar Technical Solutions FZC", 285, 4.8, 282, ["home"], 0], [1556551807, "فخامة", "الشريف بونعاس", 285, 4.7, 262, ["fashion", "electronics", "beauty", "home"], 0], [188267752, "ساجي", "Ahmed Abdel Hamid", 395.58, 5, 200, ["fashion", "gifts", "beauty", "digital"], 0], [1948506485, "متجر", "باسم تركي", 296.4, 4.9, 192, ["grocery", "gifts", "home"], 0], [1894386675, "يافا", "BAYO LTD", 285, 4.2, 152, ["electronics", "digital"], 0], [491378254, "بريستيج", "كرافو لتقنية المعلومات", 285, 4.6, 113, ["fashion", "electronics", "jewelry", "beauty"], 0], [1248491026, "بلور", "Madar Technical Solutions FZC", 285, 4.6, 101, ["electronics"], 0], [1448593138, "رناواي", "Madar Technical Solutions FZC", 467.4, 4.7, 88, ["fashion"], 0], [85911406, "علا", "كرافو لتقنية المعلومات", 296.4, 4.6, 85, ["fashion", "jewelry", "beauty", "home"], 0], [471614860, "قصص", "Madar Technical Solutions FZC", 285, 4.8, 77, ["books"], 0], [71816946, "كيان", "كرافو لتقنية المعلومات", 296.4, 4.7, 71, ["fashion", "electronics", "jewelry", "beauty"], 0]];
@@ -1833,7 +1941,7 @@ window.JT_THEMES_DATE = '2026-11-22';
       hub: 'point-both', season: 'idea-bulb', know: 'microphone', cta: 'thumbs-up', done: 'clapping',
       profit: 'calculator', ads: 'tablet-chart', offers: 'box-surprise', cost: 'blueprint',
       colors: 'painter', theme: 'idea-bulb', seasons: 'megaphone', check: 'magnifier', whatsapp: 'headset',
-      prompts: 'vr', google: 'chart-board', vat: 'card-pay', policy: 'umbrella', quote: 'cart', product: 'wand', fit: 'clipboard', inf: 'megaphone', stk: 'box-surprise',
+      prompts: 'vr', google: 'chart-board', vat: 'card-pay', policy: 'umbrella', quote: 'cart', product: 'wand', fit: 'clipboard', inf: 'megaphone', stk: 'box-surprise', wrap: 'trophy',
       g_start: 'blueprint', g_ready: 'painter', g_price: 'calculator', g_market: 'megaphone', g_google: 'magnifier'
     },
     // her real services (prices read from the store 2026-11-22)
@@ -2080,7 +2188,7 @@ window.JT_THEMES_DATE = '2026-11-22';
           h('a', { class: 'jt-back', href: JT.pageUrl('hub') }, [h('span', { class: 'jt-arr jt-arr--back', html: JT.svg('arrow'), 'aria-hidden': 'true' }), T('common.allTools')]),
           title,
           h('p', { class: 'jt-lead', text: t.lead }),
-          h('ul', { class: 'jt-facts' }, T(key === 'check' || key === 'product' || key === 'fit' || key === 'stk' ? key + '.facts' : 'common.facts').map(function (f) { return h('li', {}, [h('span', { class: 'jt-ic', html: JT.svg('check'), 'aria-hidden': 'true' }), f]); })),
+          h('ul', { class: 'jt-facts' }, T(key === 'check' || key === 'product' || key === 'fit' || key === 'stk' || key === 'wrap' ? key + '.facts' : 'common.facts').map(function (f) { return h('li', {}, [h('span', { class: 'jt-ic', html: JT.svg('check'), 'aria-hidden': 'true' }), f]); })),
           JT.needStore ? JT.needStore() : null
         ]),
         h('div', { class: 'jt-thero__judy' }, [h('p', { class: 'jt-say', text: t.say }), JT.img(key, 'jt-thero__img')])
@@ -2322,7 +2430,7 @@ window.JT_THEMES_DATE = '2026-11-22';
     { k: 'start', tools: ['fit', 'cost', 'quote', 'theme'] },
     { k: 'ready', tools: ['colors', 'policy', 'vat'] },
     { k: 'price', tools: ['profit', 'ads', 'offers'] },
-    { k: 'market', tools: ['inf', 'stk', 'seasons', 'whatsapp', 'prompts'] },
+    { k: 'market', tools: ['wrap', 'inf', 'stk', 'seasons', 'whatsapp', 'prompts'] },
     { k: 'google', tools: ['check', 'product', 'google'] }
   ];
   // the store check needs the free PageSpeed key (keyless quota is blocked); hide it until the key is set
@@ -6136,6 +6244,401 @@ window.JT_THEMES_DATE = '2026-11-22';
         redraws.push(painter(sheet.draw));
         redraws.forEach(function (f) { f(); });
         var rw; window.addEventListener('resize', function () { clearTimeout(rw); rw = setTimeout(function () { redraws.forEach(function (f) { f(); }); }, 150); });
+      });
+    }
+  };
+})();
+
+/* ---- src/tools/wrap.js ---- */
+/* tool 19 «حصاد متجرك 2026» (idea box row 67, owner's yes 19 Dec 2026).
+   Her look: trophy (look A) + receipt (look C) merged, light background (mockups/wrap/card-d.html).
+   The 1080x1920 story card is drawn on a canvas in the browser (Arabic stays joined); nothing leaves the device.
+   Season: open until the end of 15 Jan 2027 (Riyadh), then the page shows «نرجع آخر 2027» with the sample card. */
+(function () {
+  var JT = window.JT, h = JT.h, T = JT.T;
+  var W = 1080, H = 1920;
+  var NAVY = '#191744', VIO = '#5b47d6', GOLD = '#f5b301', INK2 = '#55527a', PAPER = '#fffdf7';
+  var FD = '"Baloo Bhaijaan 2", "Almarai", sans-serif', FA = '"Almarai", sans-serif';
+  var CLOSE = Date.UTC(2027, 0, 15, 21, 0, 0); // 16 Jan 2027 00:00 Riyadh (UTC+3)
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function isOpen() {
+    if (/[?&]wrapopen=1/.test(location.search)) return true;
+    if (/[?&]wrapclosed=1/.test(location.search)) return false;
+    return Date.now() < CLOSE;
+  }
+  JT.wrapOpen = isOpen;
+
+  /* ---------- assets ---------- */
+  var ready = null;
+  function img(src) {
+    return new Promise(function (ok) {
+      var i = new Image(); i.crossOrigin = 'anonymous'; i.decoding = 'async';
+      i.onload = function () { ok(i); }; i.onerror = function () { ok(null); };
+      i.src = src;
+    });
+  }
+  function assets() {
+    if (ready) return ready;
+    if (!document.getElementById('jt-wrap-fonts')) {
+      document.head.appendChild(h('link', { id: 'jt-wrap-fonts', rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&family=Baloo+Bhaijaan+2:wght@800&display=swap' }));
+    }
+    var fonts = document.fonts && document.fonts.load ? Promise.all([
+      document.fonts.load('800 40px "Baloo Bhaijaan 2"', '1,234 2026'),
+      document.fonts.load('800 40px Almarai', 'حصاد متجري'),
+      document.fonts.load('700 40px Almarai', 'أقوى شهر'),
+      document.fonts.load('400 40px Almarai', 'أكثر منتج انباع')
+    ]).catch(function () { }) : Promise.resolve();
+    var fontsCap = Promise.race([fonts, new Promise(function (ok) { setTimeout(ok, 5000); })]);
+    var base = JT.CFG.asset + 'wrap/';
+    ready = Promise.all([fontsCap, img(base + 'judy-trophy.webp'), img(base + 'logo.webp')])
+      .then(function (r) { return { judy: r[1], logo: r[2] }; });
+    return ready;
+  }
+
+  /* ---------- text helpers ---------- */
+  function font(ctx, w, s, f) { ctx.font = w + ' ' + s + 'px ' + f; }
+  function fitSize(ctx, text, w, size, f, maxW, min) {
+    var s = size;
+    for (;;) { font(ctx, w, s, f); if (ctx.measureText(text).width <= maxW || s <= min) break; s = Math.max(min, s - 2); }
+    return s;
+  }
+  function clip(ctx, text, maxW) { // last resort: cut with an ellipsis
+    if (ctx.measureText(text).width <= maxW) return text;
+    var t = text;
+    while (t.length > 1 && ctx.measureText(t + '…').width > maxW) t = t.slice(0, -1);
+    return t.trim() + '…';
+  }
+  function wrapLines(ctx, text, maxW, max) {
+    var words = text.split(/\s+/), lines = [], cur = '';
+    words.forEach(function (w) {
+      var t = cur ? cur + ' ' + w : w;
+      if (ctx.measureText(t).width <= maxW || !cur) cur = t; else { lines.push(cur); cur = w; }
+    });
+    if (cur) lines.push(cur);
+    if (lines.length > max) { lines = lines.slice(0, max); lines[max - 1] = clip(ctx, lines[max - 1] + ' …', maxW); }
+    return lines;
+  }
+  function txt(ctx, s, x, y, align) {
+    ctx.direction = JT.lang === 'ar' ? 'rtl' : 'ltr';
+    ctx.textAlign = align; ctx.fillText(s, x, y);
+  }
+  function rr(ctx, x, y, w, hh, r) {
+    ctx.beginPath(); ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + hh, r); ctx.arcTo(x + w, y + hh, x, y + hh, r);
+    ctx.arcTo(x, y + hh, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
+  }
+  function hash(s) { var x = 2166136261; for (var i = 0; i < s.length; i++) { x ^= s.charCodeAt(i); x = Math.imul(x, 16777619); } return x >>> 0; }
+
+  /* ---------- the card (1080x1920 units, scaled to the canvas) ---------- */
+  // o = {name, orders, product, month (0-11 or -1), city, customers, goal, sample}
+  JT.wrapDraw = function (cv, px, o, a) {
+    var k = px / W;
+    cv.width = Math.round(W * k); cv.height = Math.round(H * k);
+    var ctx = cv.getContext('2d'), C = T('wrap.card'), ar = JT.lang === 'ar';
+    ctx.setTransform(k, 0, 0, k, 0, 0);
+    ctx.textBaseline = 'alphabetic';
+
+    // background: soft lavender light + rays behind Judy (drawn on their own layer, then faded out)
+    var bg = ctx.createRadialGradient(324, 190, 0, 324, 190, 1500);
+    bg.addColorStop(0, '#ffffff'); bg.addColorStop(.5, '#f1efff'); bg.addColorStop(1, '#e2dcff');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    var rl = document.createElement('canvas'); rl.width = cv.width; rl.height = cv.height;
+    var r = rl.getContext('2d'); r.setTransform(k, 0, 0, k, 0, 0);
+    var cx = ar ? 290 : W - 290, cy = 250;
+    r.fillStyle = 'rgba(123,92,240,.13)';
+    for (var i = 0; i < 20; i++) {
+      var a0 = i * Math.PI / 10, a1 = a0 + Math.PI / 30;
+      r.beginPath(); r.moveTo(cx, cy); r.arc(cx, cy, 900, a0, a1); r.closePath(); r.fill();
+    }
+    r.globalCompositeOperation = 'destination-in';
+    var m = r.createRadialGradient(cx, cy, 0, cx, cy, 760); m.addColorStop(.25, 'rgba(0,0,0,1)'); m.addColorStop(1, 'rgba(0,0,0,0)');
+    r.fillStyle = m; r.fillRect(0, 0, W, H);
+    ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(rl, 0, 0); ctx.restore();
+    rl.width = rl.height = 1;
+
+    // header (right side in Arabic): pill «حصاد متجري 2026», store name, subtitle
+    var xr = ar ? 1000 : 80, side = ar ? 'right' : 'left', dir = ar ? -1 : 1;
+    font(ctx, 700, 30, FA);
+    var p1 = C.pill + ' ', yr = T('wrap.year');
+    var w1 = ctx.measureText(p1).width; font(ctx, 800, 30, FD); var w2 = ctx.measureText(yr).width;
+    var pw = w1 + w2 + 60, px0 = ar ? xr - pw : xr;
+    ctx.fillStyle = NAVY; rr(ctx, px0, 108, pw, 62, 31); ctx.fill();
+    font(ctx, 700, 30, FA); ctx.fillStyle = '#fff'; txt(ctx, p1, xr + dir * 30, 150, side);
+    font(ctx, 800, 30, FD); ctx.fillStyle = GOLD; txt(ctx, yr, xr + dir * (30 + w1), 152, side);
+    var name = (o.name || '').trim() || C.storeBlank;
+    var ns = fitSize(ctx, name, 800, 80, FA, 450, 44);
+    ctx.fillStyle = NAVY; txt(ctx, clip(ctx, name, 450), xr, 285, side);
+    fitSize(ctx, C.sub, 700, 34, FA, 450, 24); ctx.fillStyle = VIO; txt(ctx, C.sub, xr, 285 + Math.max(58, ns * .75), side);
+    if (o.sample) { // «مثال» tag under the header, clear of the receipt lines
+      font(ctx, 800, 34, FA); var sw = ctx.measureText(C.sample).width + 40, sx = ar ? xr - sw : xr;
+      ctx.save(); ctx.translate(sx + sw / 2, 425); ctx.rotate(ar ? -.06 : .06);
+      ctx.strokeStyle = VIO; ctx.lineWidth = 4; rr(ctx, -sw / 2, -32, sw, 58, 12); ctx.stroke();
+      ctx.fillStyle = VIO; ctx.textAlign = 'center'; ctx.direction = ar ? 'rtl' : 'ltr'; ctx.fillText(C.sample, 0, 10); ctx.restore();
+    }
+
+    // the receipt: rows -> total -> goal -> barcode
+    var PX = 90, PY = 540, PW = 900, PH = 1110, pad = 64; // PH shrinks to the content below
+    var L = PX + pad, R = PX + PW - pad;           // inner edges
+    var lx = ar ? R : L, vx = ar ? L : R, la = ar ? 'right' : 'left', va = ar ? 'left' : 'right';
+    var rows = [];
+    if (o.product) rows.push([C.product, o.product, 0]);
+    if (o.month >= 0) rows.push([C.month, T('wrap.months')[o.month], 0]);
+    if (o.city) rows.push([C.city, o.city, 0]);
+    if (o.customers > 0) rows.push([C.customers, JT.num(o.customers, 0), 1]);
+    var goalLines = [];
+    if (o.goal) { font(ctx, 800, 38, FA); goalLines = wrapLines(ctx, o.goal, PW - 2 * pad - 48, 2); }
+    // heights
+    // the space inside the paper: under the stripe, above the torn edge
+    var ROW = 88, RULE = 56, TOT = 200, GOAL = goalLines.length ? 76 + goalLines.length * 50 : 0, BAR = 175;
+    var A = PH - 16 - 40 - 50, n = rows.length + (rows.length ? 1 : 0) + 1 + (GOAL ? 1 : 0) + 1;
+    var used = rows.length * ROW + (rows.length ? RULE : 0) + TOT + GOAL + BAR;
+    // few lines: the total grows first (a bigger number), then the paper gets shorter
+    var grow = Math.max(0, Math.min(200, A - used - n * 40));
+    TOT += grow; used += grow;
+    var fit0 = used + n * 40 + 16 + 40 + 50;
+    if (fit0 < PH) { PH = Math.max(760, fit0); A = PH - 16 - 40 - 50; }
+    if (used > A) { ROW = 78; TOT = 186 + grow; used = rows.length * ROW + (rows.length ? RULE : 0) + TOT + GOAL + BAR; }
+    var gap = Math.max(0, Math.min(40, (A - used) / n));
+    var top = 16 + 40 + Math.max(0, (A - used - gap * n) / 2) - gap;
+
+    ctx.save();
+    ctx.translate(PX + PW / 2, PY + PH / 2); ctx.rotate(-Math.PI / 180); ctx.translate(-(PX + PW / 2), -(PY + PH / 2));
+    // paper with a torn bottom edge
+    ctx.beginPath(); ctx.moveTo(PX, PY); ctx.lineTo(PX + PW, PY); ctx.lineTo(PX + PW, PY + PH - 20);
+    for (var t = PX + PW; t > PX; t -= 40) { ctx.lineTo(t - 20, PY + PH); ctx.lineTo(Math.max(PX, t - 40), PY + PH - 20); }
+    ctx.closePath();
+    ctx.shadowColor = 'rgba(25,23,68,.25)'; ctx.shadowBlur = 60; ctx.shadowOffsetY = 26;
+    ctx.fillStyle = PAPER; ctx.fill();
+    ctx.shadowColor = 'transparent';
+    for (var s = 0; s < PW; s += 80) { ctx.fillStyle = VIO; ctx.fillRect(PX + s, PY, 40, 16); ctx.fillStyle = GOLD; ctx.fillRect(PX + s + 40, PY, Math.min(40, PW - s - 40), 16); }
+
+    var y = PY + top;
+    rows.forEach(function (rw) {
+      y += gap;
+      font(ctx, 400, 40, FA); ctx.fillStyle = INK2; txt(ctx, rw[0], lx, y + 52, la);
+      var lw = ctx.measureText(rw[0]).width, maxV = PW - 2 * pad - lw - 40;
+      if (rw[2]) fitSize(ctx, rw[1], 800, 54, FD, maxV, 30); else fitSize(ctx, rw[1], 800, 42, FA, maxV, 26);
+      ctx.fillStyle = NAVY; txt(ctx, clip(ctx, rw[1], maxV), vx, y + 54, va);
+      y += ROW;
+    });
+    if (rows.length) {
+      y += gap;
+      ctx.strokeStyle = 'rgba(25,23,68,.33)'; ctx.lineWidth = 4; ctx.setLineDash([12, 10]);
+      ctx.beginPath(); ctx.moveTo(L, y + 28); ctx.lineTo(R, y + 28); ctx.stroke(); ctx.setLineDash([]);
+      y += RULE;
+    }
+    // total
+    y += gap;
+    var ty = y + (TOT - 200) / 2;
+    font(ctx, 800, 44, FA); ctx.fillStyle = NAVY;
+    txt(ctx, C.total1, lx, ty + 86, la); txt(ctx, C.total2, lx, ty + 146, la);
+    var tl = Math.max(ctx.measureText(C.total1).width, ctx.measureText(C.total2).width);
+    var ord = o.orders > 0 ? JT.num(o.orders, 0) : '—';
+    var nsz = fitSize(ctx, ord, 800, 180 + grow * .7, FD, PW - 2 * pad - tl - 40, 80);
+    ctx.fillStyle = VIO; txt(ctx, ord, vx, ty + 100 + nsz * .39, va);
+    y += TOT;
+    // goal note
+    if (GOAL) {
+      y += gap;
+      ctx.fillStyle = '#fff8e1'; rr(ctx, L, y, R - L, GOAL, 18); ctx.fill();
+      ctx.strokeStyle = GOLD; ctx.lineWidth = 3; ctx.setLineDash([10, 8]); ctx.stroke(); ctx.setLineDash([]);
+      font(ctx, 700, 26, FA); ctx.fillStyle = '#9a6f00'; txt(ctx, C.goal, ar ? R - 24 : L + 24, y + 44, la);
+      font(ctx, 800, 38, FA); ctx.fillStyle = NAVY;
+      goalLines.forEach(function (gl, n) { txt(ctx, gl, ar ? R - 24 : L + 24, y + 96 + n * 50, la); });
+      y += GOAL;
+    }
+    // barcode from the store name (same name = same bars)
+    y += gap + 20;
+    var bx0 = ar ? L + 250 : L, bx1 = ar ? R : R - 250, seed = hash(name + (o.orders || '')), bx = bx0;
+    ctx.fillStyle = NAVY;
+    while (bx < bx1 - 4) {
+      seed = Math.imul(seed ^ (seed >>> 15), 2246822507) >>> 0;
+      var bw = 2 + (seed % 7), gp = 3 + ((seed >>> 8) % 6);
+      if (bx + bw > bx1) break;
+      ctx.fillRect(bx, y, bw, 90); bx += bw + gp;
+    }
+    font(ctx, 400, 24, FA); ctx.fillStyle = INK2; ctx.textAlign = 'center'; ctx.direction = 'ltr';
+    ctx.save(); if (ctx.letterSpacing !== undefined) ctx.letterSpacing = '3px'; ctx.fillText('JUDYMARKETING.COM', (bx0 + bx1) / 2, y + 124); ctx.restore();
+    var barTop = y;
+    ctx.restore();
+
+    // stamp over the receipt corner, beside the barcode
+    ctx.save();
+    var scx = ar ? 210 : W - 210, scy = Math.min(PY + PH - 40, barTop + 70);
+    ctx.translate(scx, scy); ctx.rotate(ar ? -.24 : .24);
+    ctx.beginPath(); ctx.arc(0, 0, 125, 0, Math.PI * 2); ctx.fillStyle = 'rgba(255,251,234,.94)'; ctx.fill();
+    ctx.lineWidth = 9; ctx.strokeStyle = GOLD; ctx.stroke();
+    ctx.beginPath(); ctx.arc(0, 0, 106, 0, Math.PI * 2); ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(245,179,1,.6)'; ctx.stroke();
+    ctx.fillStyle = '#b98400'; ctx.textAlign = 'center'; ctx.direction = ar ? 'rtl' : 'ltr';
+    var st = C.stamp;
+    st.forEach(function (s, n) { fitSize(ctx, s, 800, 36, FA, 190, 22); ctx.fillText(s, 0, -34 + n * 46); });
+    ctx.restore();
+
+    // Judy with the trophy, in front of the receipt top
+    if (a.judy) {
+      var jw = 470, jh = a.judy.naturalHeight * jw / a.judy.naturalWidth, jx = ar ? 40 : W - 40 - jw, jy = Math.max(40, PY + 20 - jh);
+      if (ar) ctx.drawImage(a.judy, jx, jy, jw, jh);
+      else { ctx.save(); ctx.translate(jx + jw, jy); ctx.scale(-1, 1); ctx.drawImage(a.judy, 0, 0, jw, jh); ctx.restore(); }
+    }
+
+    // footer: «سو فاتورة سنتك مجانا: judymarketing.com» + logo
+    var fy = 1838;
+    var lw0 = a.logo ? a.logo.naturalWidth * 78 / a.logo.naturalHeight : 0, fs = 34, f1, f2;
+    for (; fs > 22; fs -= 2) { font(ctx, 700, fs, FA); f1 = ctx.measureText(C.foot).width; font(ctx, 800, fs, FA); f2 = ctx.measureText(C.site).width; if (f1 + f2 <= W - 180 - lw0 - 30) break; }
+    var fx = ar ? 990 : 90;
+    font(ctx, 700, fs, FA); ctx.fillStyle = NAVY; txt(ctx, C.foot, fx, fy, ar ? 'right' : 'left');
+    font(ctx, 800, fs, FA); ctx.fillStyle = VIO; ctx.direction = 'ltr'; ctx.textAlign = 'left';
+    ctx.fillText(C.site, ar ? fx - f1 - f2 : fx + f1, fy);
+    if (a.logo) { var lh = 78, lw2 = a.logo.naturalWidth * lh / a.logo.naturalHeight; ctx.drawImage(a.logo, ar ? 90 : W - 90 - lw2, fy - 58, lw2, lh); }
+    return cv;
+  };
+
+  /* ---------- state ---------- */
+  function sample() { var d = T('wrap.sampleData'); return { name: d.name, orders: d.orders, product: d.product, month: d.month, city: d.city, customers: d.customers, goal: d.goal, sample: true }; }
+  function empty(s) { return !s.name && !s.orders && !s.product && s.month < 0 && !s.city && !s.customers && !s.goal; }
+  function opts(s) { return empty(s) ? sample() : { name: s.name, orders: s.orders, product: s.product, month: s.month, city: s.city, customers: s.customers, goal: s.goal }; }
+
+  function save(blob, name) {
+    var url = URL.createObjectURL(blob), el = h('a', { href: url, download: name, style: 'display:none' });
+    document.body.appendChild(el); el.click();
+    setTimeout(function () { el.remove(); URL.revokeObjectURL(url); }, 4000);
+  }
+  function fileName(s) {
+    if (!s.name) return T('wrap.fileBlank');
+    return T('wrap.file', { n: s.name.replace(/[\\/:*?"<>|#%]+/g, '').replace(/\s+/g, '-').slice(0, 40) });
+  }
+  function makePng(s) {
+    return assets().then(function (a) {
+      var cv = document.createElement('canvas');
+      JT.wrapDraw(cv, W, opts(s), a);
+      return new Promise(function (ok, bad) {
+        if (cv.toBlob) cv.toBlob(function (b) { cv.width = cv.height = 1; b ? ok(b) : bad(); }, 'image/png');
+        else { try { var d = atob(cv.toDataURL('image/png').split(',')[1]), u = new Uint8Array(d.length); for (var i = 0; i < d.length; i++) u[i] = d.charCodeAt(i); ok(new Blob([u], { type: 'image/png' })); } catch (e) { bad(e); } }
+      });
+    });
+  }
+  JT.wrapPng = makePng;
+
+  function painter(fn) {
+    var q = false;
+    return function () { if (q) return; q = true; requestAnimationFrame(function () { q = false; fn(); }); };
+  }
+
+  /* ---------- the form ---------- */
+  function form(state, onChange) {
+    var name = JT.textField({ id: 'wr-name', label: T('wrap.name'), placeholder: T('wrap.namePh'), value: state.name, maxlength: 40, onInput: function () { state.name = name.get(); onChange(); } });
+    var orders = JT.field({ id: 'wr-orders', label: T('wrap.orders'), placeholder: T('wrap.ordersPh'), help: T('wrap.ordersHelp'), value: state.orders || '', min: 1, max: 100000000, onInput: function () { var v = JT.parse(orders.raw()); state.orders = isFinite(v) && v > 0 ? Math.round(v) : 0; onChange(); } });
+    orders.input.setAttribute('inputmode', 'numeric');
+    var product = JT.textField({ id: 'wr-prod', label: T('wrap.product'), placeholder: T('wrap.productPh'), value: state.product, maxlength: 40, onInput: function () { state.product = product.get(); onChange(); } });
+    // month: a native select (fast on phones)
+    var mid = 'jt-f-wr-month', sel = h('select', { id: mid, class: 'jt-in jt-wr__sel' }, [h('option', { value: '-1', text: T('wrap.monthPick') })].concat(T('wrap.months').map(function (mn, i) { return h('option', { value: String(i), text: mn }); })));
+    sel.value = String(state.month);
+    sel.addEventListener('change', function () { state.month = +sel.value; onChange(); });
+    var month = h('div', { class: 'jt-field' }, [h('label', { for: mid, class: 'jt-lab', text: T('wrap.month') }), sel]);
+    var city = JT.textField({ id: 'wr-city', label: T('wrap.city'), placeholder: T('wrap.cityPh'), value: state.city, maxlength: 24, onInput: function () { state.city = city.get(); onChange(); } });
+    var dl = h('datalist', { id: 'jt-wr-cities' }, T('wrap.cities').map(function (c) { return h('option', { value: c }); }));
+    city.input.setAttribute('list', 'jt-wr-cities'); city.el.appendChild(dl);
+    var cust = JT.field({ id: 'wr-cust', label: T('wrap.customers') + ' ' + T('wrap.opt'), placeholder: T('wrap.customersPh'), value: state.customers || '', optional: true, min: 0, max: 100000000, onInput: function () { var v = JT.parse(cust.raw()); state.customers = isFinite(v) && v > 0 ? Math.round(v) : 0; onChange(); } });
+    cust.input.setAttribute('inputmode', 'numeric');
+    // goal: one line, 60 letters, with ready examples to tap
+    var goal = JT.textField({ id: 'wr-goal', label: T('wrap.goal') + ' ' + T('wrap.opt'), placeholder: T('wrap.goalPh'), value: state.goal, maxlength: 60, onInput: function () { state.goal = goal.get(); left(); onChange(); } });
+    var cnt = h('p', { class: 'jt-help jt-wr__cnt', 'aria-live': 'polite' });
+    function left() { cnt.textContent = T('wrap.left', { n: 60 - goal.input.value.length }); chips.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.textContent === goal.input.value)); }); }
+    var chips = h('div', { class: 'jt-wr__chips', role: 'group', 'aria-label': T('wrap.goalsAria') }, T('wrap.goals').map(function (g) {
+      return h('button', { type: 'button', class: 'jt-wr__chip', 'aria-pressed': 'false', text: g, onclick: function () {
+        goal.set(g); state.goal = g; left(); onChange();
+        goal.input.focus(); try { goal.input.setSelectionRange(g.length, g.length); } catch (e) { }
+      } });
+    }));
+    goal.el.appendChild(chips); goal.el.appendChild(cnt); left();
+    return { name: name, orders: orders, product: product, month: month, city: city, cust: cust, goal: goal };
+  }
+
+  JT.tools.wrap = {
+    noLead: true,
+    preview: function () {
+      return h('div', { class: 'jt-pv__wrap' }, [h('span', { class: 'jt-pv__wrapn jt-num', text: '1,234' }), h('i', { text: T('wrap.card.total2') })]);
+    },
+    render: function (el) {
+      var root = h('div', { class: 'jt-wr' });
+      el.appendChild(root);
+      el.appendChild(JT.nextStep({ title: T('wrap.nextT'), text: T('wrap.nextP'), btn: T('wrap.nextBtn'), href: '/' + JT.lang + '/-/page-' + JT.CFG.svc.prices.page, wa: T('wrap.nextWa') }));
+      var wait = h('p', { class: 'jt-wr__wait', text: T('wrap.dlBusy') }); root.appendChild(wait);
+      var open = isOpen();
+      assets().then(function (a) {
+        wait.remove();
+        var cv = h('canvas', { class: 'jt-wr__cv', role: 'img', 'aria-label': T('wrap.cvAria') });
+        var frame = h('div', { class: 'jt-wr__frame' }, [cv]);
+        if (!open) {
+          // season over: the sample card + «نرجع آخر 2027»
+          root.appendChild(h('div', { class: 'jt-wr__closed' }, [
+            h('div', { class: 'jt-wr__closedtxt' }, [h('h2', { class: 'jt-h2', text: T('wrap.closedT') }), h('p', { class: 'jt-lead', text: T('wrap.closedP') }), JT.btn(T('wrap.closedBtn'), { href: JT.pageUrl('hub') })]),
+            frame
+          ]));
+          var dc = function () { JT.wrapDraw(cv, Math.min(1080, Math.round((cv.clientWidth || 300) * Math.min(2, window.devicePixelRatio || 1))), sample(), a); };
+          requestAnimationFrame(dc);
+          return;
+        }
+        var saved = JT.store.get('wrap') || {};
+        var state = { name: saved.name || '', orders: saved.orders || 0, product: saved.product || '', month: saved.month >= 0 && saved.month < 12 ? saved.month : -1, city: saved.city || '', customers: saved.customers || 0, goal: saved.goal || '' };
+        var note = h('p', { class: 'jt-wr__note' });
+        var draw = painter(function () {
+          var w = cv.clientWidth || 300;
+          JT.wrapDraw(cv, Math.min(1080, Math.round(w * Math.min(2, window.devicePixelRatio || 1))), opts(state), a);
+          note.textContent = empty(state) ? T('wrap.previewSample') : T('wrap.previewSub');
+          frame.classList.toggle('is-sample', empty(state));
+        });
+        var said = 0;
+        var f = form(state, function () {
+          JT.store.set('wrap', state); draw();
+          if (Date.now() - said > 4000) { said = Date.now(); JT.announce(T('wrap.liveSay')); }
+          if (!reduce) { frame.classList.remove('is-tick'); void frame.offsetWidth; frame.classList.add('is-tick'); }
+        });
+        var msg = h('p', { class: 'jt-wr__msg', role: 'status' });
+        var dlb = JT.btn(T('wrap.dl'), { icon: 'download', cls: 'jt-wr__dl' });
+        var shb = JT.btn(T('wrap.share'), { icon: 'share', kind: 'gold', cls: 'jt-wr__sh' });
+        var canShare = !!(navigator.share && navigator.canShare && window.File && (function () { try { return navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] }); } catch (e) { return false; } })());
+        if (!canShare) shb.hidden = true;
+        function guard() {
+          if (state.orders > 0) return true;
+          msg.textContent = T('wrap.needOrders'); f.orders.check(); f.orders.input.focus(); return false;
+        }
+        function busy(b, on, label) { b.disabled = on; b.classList.toggle('is-busy', on); b.querySelector('.jt-bl').textContent = label; }
+        dlb.addEventListener('click', function () {
+          if (dlb.disabled || !guard()) return;
+          msg.textContent = ''; busy(dlb, true, T('wrap.dlBusy'));
+          makePng(state).then(function (blob) {
+            save(blob, fileName(state)); if (JT.track) JT.track('png', 'wrap');
+            dlb.classList.add('is-done'); dlb.querySelector('.jt-bl').textContent = T('wrap.dlDone');
+            setTimeout(function () { dlb.classList.remove('is-done'); dlb.querySelector('.jt-bl').textContent = T('wrap.dl'); }, 3200);
+            dlb.disabled = false; dlb.classList.remove('is-busy');
+          }, function () { msg.textContent = T('wrap.dlFail'); busy(dlb, false, T('wrap.dl')); });
+        });
+        shb.addEventListener('click', function () {
+          if (shb.disabled || !guard()) return;
+          msg.textContent = ''; busy(shb, true, T('wrap.dlBusy'));
+          makePng(state).then(function (blob) {
+            var file = new File([blob], fileName(state), { type: 'image/png' });
+            return navigator.share({ files: [file], text: T('wrap.shareText') }).then(function () { if (JT.track) JT.track('share', 'wrap'); }, function () { });
+          }).catch(function () { msg.textContent = T('wrap.dlFail'); })
+            .then(function () { busy(shb, false, T('wrap.share')); });
+        });
+        var tips = h('div', { class: 'jt-wr__tips' }, [h('h3', { class: 'jt-wr__tt', text: T('wrap.tipsT') }), h('ol', {}, T('wrap.tips').map(function (t, i) { return h('li', {}, [h('b', { class: 'jt-num', text: String(i + 1) }), h('span', { text: t })]); }))]);
+        root.appendChild(h('div', { class: 'jt-wr__stage' }, [
+          h('div', { class: 'jt-wr__form' }, [
+            f.name.el, f.orders.el, f.product.el,
+            h('div', { class: 'jt-wr__two' }, [f.month, f.city.el]),
+            f.cust.el, f.goal.el,
+            h('p', { class: 'jt-wr__priv' }, [h('span', { class: 'jt-ic', html: JT.svg('lock'), 'aria-hidden': 'true' }), T('wrap.priv')])
+          ]),
+          h('div', { class: 'jt-wr__side' }, [
+            h('div', { class: 'jt-wr__ph' }, [h('p', { class: 'jt-wr__k', text: T('wrap.preview') }), frame, note]),
+            h('div', { class: 'jt-wr__act' }, [shb, dlb, msg]),
+            tips, JT.how(T('wrap.howT'), T('wrap.how'))
+          ])
+        ]));
+        draw();
+        var rw; window.addEventListener('resize', function () { clearTimeout(rw); rw = setTimeout(draw, 150); });
       });
     }
   };
